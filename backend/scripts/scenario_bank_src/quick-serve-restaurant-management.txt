@@ -1,0 +1,289 @@
+=== district | owner of BURGER BARN
+PIS:
+- OP:601
+- OP:604
+- OP:603
+- OP:609
+- OP:608
+SITUATION:
+You are to assume the role of shift manager for BURGER BARN, a quick-serve restaurant that serves about 900 customers a day from a drive-through, a counter and a delivery app. The owner (judge) has asked you to recommend how the restaurant should monitor and store food to meet safety standards after a health inspection.
+
+During a recent inspection, the health inspector found chicken that had been held at 118 degrees for more than two hours, a container of sliced tomatoes without a date label and a walk-in cooler that was running at 46 degrees. The restaurant received a warning and has 30 days to fix the problems before a second visit. Several new employees have told you that they were never shown how to check food temperatures.
+
+The restaurant employs 28 people on three shifts, and the turnover rate is high. Cooks are often busy during the lunch rush and skip the temperature logs, and the thermometers in the kitchen are old and sometimes missing. An employee who had been sick came to work last week, and a customer wrote that she felt ill after eating at the restaurant.
+
+The owner wants employees to understand why the rules matter, and also wants procedures that are simple enough to follow during a rush.
+
+The owner (judge) wants a plan that passes the next inspection. The recommendation should include:
+- How and when to monitor food temperatures and what to do when a food is out of range
+- How to mark, label and store foods properly
+- What the temperature danger zone is and which time and temperature control foods are at greatest risk
+- How to train new employees and keep the logs accurate during busy hours
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the restaurant's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should a cook do with chicken that has been in the danger zone for too long?
+- How would you make sure employees check temperatures during the lunch rush?
+- What should happen to an employee who comes to work sick?
+HOOK: A quick-serve restaurant has 30 days to fix chicken held too long and a cooler running at 46 degrees.
+
+=== district | general manager of DRIVE-UP DELI
+PIS:
+- CR:039
+- OP:617
+- OP:618
+- CR:065
+- CR:066
+SITUATION:
+You are to assume the role of assistant manager for DRIVE-UP DELI, a quick-serve restaurant that sells sandwiches, soups and salads through a counter and a drive-through lane. The general manager (judge) has asked you to recommend how to reduce wait times and keep service standards high during the lunch peak.
+
+DRIVE-UP DELI serves 40 percent of its daily sales between 11:30 a.m. and 1:30 p.m. In that period, the average drive-through wait is nine minutes, and the company's goal is four. Customers have complained about long lines, orders that are wrong and employees who seem rushed. A nearby competitor has added a second drive-through lane and advertises "your lunch in five minutes."
+
+The restaurant has seven employees on the lunch shift. Orders are taken at the speaker by one employee, assembled by three and handed out by two, and the manager has noticed that some employees stand idle while others are overwhelmed. The menu has expanded to 62 items over two years, and many of them are rarely ordered.
+
+The general manager has also noticed that customers who wait inside tend to be office workers who are in a hurry, while those in the drive-through lane are often families who want choices.
+
+The general manager (judge) wants a plan that cuts wait times without hurting quality. The recommendation should include:
+- The factors that affect wait time and which ones the restaurant can change
+- How to manage the flow of customers and the way tasks are assigned during peaks
+- How to maintain service standards when the restaurant is busy
+- How to manage customer dynamics and expectations in the line
+
+You will present your recommendation to the general manager (judge) in a role-play to take place in the manager's office. The general manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the general manager's (judge's) questions, the general manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which job at the lunch peak would you change first?
+- How would you handle a customer who has waited too long?
+- Which menu items would you consider removing, and why?
+HOOK: A sandwich drive-through averages a nine-minute lunch wait against a four-minute goal.
+
+=== district | marketing manager of TACO TIME EXPRESS
+PIS:
+- PM:308
+- PI:084
+- PM:313
+- PR:426
+- PR:425
+SITUATION:
+You are to assume the role of menu planner for TACO TIME EXPRESS, a chain of 11 quick-serve restaurants that sells tacos, burritos and bowls. The marketing manager (judge) has asked you to recommend how to redesign the menu for the fall season.
+
+TACO TIME EXPRESS has a menu with 48 items, and sales records show that 12 of them account for 70 percent of sales. Some of the lowest-selling items take the longest to make and have the highest cost. The company's printed menu board is crowded, and customers say that it is hard to choose, which slows the line. A competitor recently introduced a "build your own bowl" for $8.99 that has attracted younger customers.
+
+The chain's brand is described by customers as "fast and fresh," and the marketing manager would like new items to match. The company's food costs have risen about 7 percent, and the manager is considering raising prices on a few items instead of on all of them.
+
+The marketing manager has $6,000 for new menu boards, photographs and a promotion.
+
+The marketing manager (judge) wants a menu that sells more and moves faster. The recommendation should include:
+- The role of the menu as a management tool and how to decide what to keep, change or remove
+- How to set prices for meals, including which items to raise and which to hold
+- How the menu and the restaurant's branding should work together
+- How to design the menu board and write item descriptions that encourage sales
+
+You will present your recommendation to the marketing manager (judge) in a role-play to take place in the company's office. The marketing manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the marketing manager's (judge's) questions, the marketing manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which items would you remove first, and what would you keep?
+- How would you respond to the competitor's build-your-own bowl?
+- What would a good menu description for a new item include?
+HOOK: A taco chain's menu has 48 items but 12 produce 70 percent of its sales.
+
+=== district | owner of CLEAN SLICE PIZZA
+PIS:
+- OP:630
+- OP:632
+- OP:633
+- OP:634
+- OP:629
+SITUATION:
+You are to assume the role of kitchen supervisor for CLEAN SLICE PIZZA, a quick-serve pizzeria that is open until 1:00 a.m. and employs 22 people. The owner (judge) has asked you to recommend how to improve cleaning and sanitizing procedures after a series of complaints.
+
+Last month, a customer found a hair in her slice, and an inspector noted a greasy buildup on the oven hood and a sanitizing bucket that was too weak to test properly. Employees mix the cleaning solutions by guessing, and the spray bottles are not labeled. The late-night shift often skips closing duties because it is busy, and the morning shift has found dirty slicers and food on the floor.
+
+The pizzeria uses a cleaning checklist, but employees mark it complete without verifying each task. Waste is placed in a bin near the prep table, and a pest control company has noted evidence of flies.
+
+The owner wants customers to see a clean restaurant and wants the closing shift to take the work seriously, even when no manager is present.
+
+The owner (judge) wants procedures employees can follow. The recommendation should include:
+- The difference between cleaning, sterilizing and sanitizing and when each is needed
+- How to label and mix cleaning and sanitizing solutions correctly
+- How to follow sanitization procedures and determine cleaning requirements for each piece of equipment
+- How to dispose of food and food by-products so that pests are not attracted
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the pizzeria's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why is a clean-looking slicer not necessarily safe?
+- How would you make sure the late-night shift completes closing duties?
+- Where should food waste be kept during service?
+HOOK: A pizzeria's inspector found a weak sanitizing bucket and a closing shift that signs off unfinished work.
+
+=== state | owner of FRESH FLAME CHICKEN
+PIS:
+- FI:821
+- FI:822
+- FI:824
+- OP:622
+- OP:623
+SITUATION:
+You are to assume the role of operations manager for FRESH FLAME CHICKEN, a franchise restaurant that earns $1.9 million a year in sales and has a food cost of 36 percent. The owner (judge) has asked you to recommend how to control food costs and reduce waste.
+
+The restaurant's target food cost is 31 percent. Staff estimate that the restaurant throws away about $900 of food a week, mostly chicken that is cooked and not sold, fries that sit in the warmer and bread that goes stale. Portions are not measured, and some cooks add extra toppings. The price of chicken has risen 14 percent in a year.
+
+The owner has been told by the franchisor that the restaurant must be within 3 percentage points of the target or it may face a review. Employees receive meals, and some say that the amounts are not tracked. A supplier has offered a discount for larger orders of chicken, which would increase the amount in the freezer.
+
+The owner wants a plan that brings the cost down within three months without making portions look smaller.
+
+The owner (judge) wants numbers and actions. The recommendation should include:
+- How to calculate food product unit cost, total cost and per plate cost for the restaurant's top items
+- The common sources of food loss in this restaurant and strategies to reduce them
+- How standard recipes and portion control help
+- Whether to accept the supplier's offer and how to evaluate it
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the restaurant's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How much food cost would the restaurant save a year if it cut the $900 weekly waste in half?
+- How would you handle the employee meals?
+- Is the supplier's discount worth taking? Why or why not?
+HOOK: A chicken franchise's food cost is 36 percent against a 31 percent target and it throws out $900 a week.
+
+=== state | director of operations of ZIPPY BOWLS
+PIS:
+- NF:306
+- NF:307
+- NF:308
+- NF:309
+- NF:312
+SITUATION:
+You are to assume the role of restaurant technology consultant for ZIPPY BOWLS, a growing chain of 24 quick-serve restaurants that sells rice and noodle bowls. The director of operations (judge) has asked you to recommend how to use technology and customer trends to improve ordering and service.
+
+ZIPPY BOWLS receives 41 percent of its orders from its mobile app and from delivery companies, but each channel uses a separate tablet at the counter. Employees must enter some orders again by hand, and mistakes have increased. The app does not show items that are sold out, and customers have complained when orders are canceled. Delivery companies charge a commission of 25 percent.
+
+Customers are asking for vegetarian and gluten-free choices, and posts on social media show that many young diners prefer customizable bowls and spicy flavors. The director of operations has $350,000 for new technology and wants to avoid a system that employees find difficult to use.
+
+The director has also heard that a competitor is testing digital kiosks that reduce labor cost.
+
+The director of operations (judge) wants a recommendation that improves accuracy and growth. The recommendation should include:
+- The role of restaurant management systems and how they support daily operations
+- How online ordering and reservation systems should work and how to deal with system integration challenges
+- How to use a restaurant management system application to track sales and sold-out items
+- How to analyze trends in food habits and preferences to guide the menu
+
+You will present your recommendation to the director of operations (judge) in a role-play to take place in the director's office. The director of operations (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of operations (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What problem would you fix first in the order channels?
+- Should the company install kiosks? Why or why not?
+- How would you decide whether to add a vegetarian bowl?
+HOOK: A bowl chain's app, delivery and counter orders arrive on three tablets and employees retype them.
+
+=== state | safety director of RAPID WRAP CAFÉ
+PIS:
+- OP:592
+- OP:593
+- OP:594
+- OP:595
+- OP:596
+SITUATION:
+You are to assume the role of safety coordinator for RAPID WRAP CAFÉ, a quick-serve restaurant company with 17 locations and 360 employees. The safety director (judge) has asked you to recommend how to reduce accidents and prevent fires.
+
+During the last year, the company recorded 31 employee injuries, including burns from fryers, cuts from slicers and falls on wet floors. A grease fire in one restaurant caused $42,000 in damage and forced it to close for a week. An investigation found that the fire suppression system had not been inspected for 14 months and that some employees did not know where the extinguishers were.
+
+The company's insurance carrier has warned that premiums will rise 18 percent if injuries continue. Managers say that they are rarely told about near misses and that employees fear being blamed. Some equipment lacks safety guards, and one fryer is missing a shield that had been removed for cleaning.
+
+The safety director wants to bring injuries down by a third within a year and has a budget of $120,000.
+
+The safety director (judge) wants a plan that prevents harm, not only reacts to it. The recommendation should include:
+- How to identify physical hazards and assess fire hazards in a restaurant
+- Strategies for preventing fires
+- The equipment safety requirements and how to enforce them
+- How to analyze the cause of accidents and encourage reporting of near misses
+
+You will present your recommendation to the safety director (judge) in a role-play to take place in the director's office. The safety director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the safety director's (judge's) questions, the safety director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should happen to the fryer that is missing its shield?
+- How would you get employees to report near misses without fear?
+- Which hazard would you address first with the $120,000?
+HOOK: A restaurant company's 31 injuries and a grease fire show how long its fire system went uninspected.
+
+=== icdc | chief operating officer of MIDWAY CHICKEN HOLDINGS
+PIS:
+- SM:063
+- SM:064
+- SM:065
+- SM:066
+- HR:452
+SITUATION:
+You are to assume the role of management consultants for MIDWAY CHICKEN HOLDINGS, a company that owns 60 quick-serve restaurants and employs 1,500 people. The chief operating officer (judge) has asked you to recommend how to restructure management and respond to labor concerns after several restaurants lost workers.
+
+Turnover at MIDWAY CHICKEN HOLDINGS has risen to 120 percent a year, and managers say that they spend half their time covering shifts. Employees at four restaurants have asked their managers about forming a union, citing unpredictable schedules and low pay. A rival has begun offering $2 an hour more and flexible schedules.
+
+The company has a structure in which each manager reports to a district manager who oversees 15 restaurants, and district managers say that they cannot visit stores often. Planning is done once a year at headquarters, and managers feel that they do not control scheduling or hiring.
+
+The chief operating officer would like a recommendation that improves management planning, organization, staffing and direction and that treats labor issues lawfully.
+
+The chief operating officer (judge) wants a plan that stabilizes the workforce. The recommendation should include:
+- Managerial planning and how it should change so that managers have a role
+- How the company should be organized, including the span of control for district managers
+- Staffing considerations such as scheduling, hiring and pay
+- How to direct employees and respond to the labor-relations issues, including the union inquiries
+
+You will present your recommendation to the chief operating officer (judge) in a role-play to take place in the executive conference room. The chief operating officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief operating officer's (judge's) questions, the chief operating officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you respond to employees who ask about forming a union?
+- Is 15 restaurants too many for one district manager? Why or why not?
+- Which change would reduce turnover the fastest?
+HOOK: A restaurant company's turnover hit 120 percent and workers at four stores ask about a union.
+
+=== icdc | sustainability manager of GREEN GRILL FRANCHISE GROUP
+PIS:
+- OP:644
+- OP:645
+- OP:659
+- OP:489
+- PD:400
+SITUATION:
+You are to assume the role of sustainability advisors for GREEN GRILL FRANCHISE GROUP, a company with 140 franchised quick-serve restaurants. The sustainability manager (judge) has asked you to recommend how the franchise can reduce environmental impact and costs together.
+
+Each GREEN GRILL restaurant sends about 220 pounds of waste to landfill every day, including packaging, food scraps and used cooking oil. The company uses plastic cups, lids and straws, and some cities where it operates have introduced bans on single-use plastics. The restaurants' food suppliers are far away, and the cost of transport has increased.
+
+The franchise group has promised customers that it will become "carbon neutral" in five years, but it has not described how. Franchisees have said that they are worried about costs, and some have said that customers do not care about sustainability when they are in a hurry.
+
+The sustainability manager has $900,000 for programs and would like to start with pilots in 12 restaurants. Corporate leaders also expect results that can be reported to investors, so the pilots must produce numbers on waste, cost and customer reaction within six months.
+
+The sustainability manager (judge) wants a plan that is believable and affordable. The recommendation should include:
+- The sustainability factors that affect restaurant operations and how to identify them
+- Alternative sources for food products and how local sourcing could reduce cost or risk
+- Waste management opportunities and strategies to reduce the cost of waste
+- The ethical responsibility in making a "carbon neutral" claim
+
+You will present your recommendation to the sustainability manager (judge) in a role-play to take place in the manager's office. The sustainability manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the sustainability manager's (judge's) questions, the sustainability manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which pilot would you choose first, and how would you judge its success?
+- How would you convince a franchisee who is worried about cost?
+- Should the company keep the "carbon neutral" promise as it is? Why or why not?
+HOOK: A franchise sends 220 pounds of waste per restaurant a day and promises to be carbon neutral.
+
+=== icdc | general counsel of SPEEDY SUBS INTERNATIONAL
+PIS:
+- BL:172
+- BL:173
+- BL:174
+- BL:176
+- PD:386
+SITUATION:
+You are to assume the role of food safety and compliance advisors for SPEEDY SUBS INTERNATIONAL, a company with 380 restaurants in nine states. The general counsel (judge) has asked you to recommend how to respond to a foodborne illness outbreak linked to one of its restaurants.
+
+Twenty-three customers have reported illness after eating sandwiches with lettuce from one restaurant, and four were hospitalized. The county health department is investigating, and a local reporter has asked for comment. The restaurant's records show that a manager did not record temperature checks for two days and that an employee with symptoms worked a shift.
+
+Several customers have contacted lawyers. The restaurant's insurance may not cover all claims, and the company has been told that the supplier of the lettuce also serves other restaurants in its system. Franchise managers in other states are asking whether they should remove lettuce from their menus.
+
+The general counsel wants the company to protect customers and also to limit legal harm.
+
+The general counsel (judge) wants an approach that is lawful and responsible. The recommendation should include:
+- The regulations that affect the food industry and the role of government agencies in an outbreak
+- The liability issues a food establishment faces in this situation
+- The food-safety guidelines the restaurant failed to follow and how to prevent illness
+- What the company should say and do in the next 48 hours, including about other restaurants
+
+You will present your recommendation to the general counsel (judge) in a role-play to take place in the counsel's office. The general counsel (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the general counsel's (judge's) questions, the general counsel (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should lettuce be removed from all restaurants now? Why or why not?
+- What should the company say to the customers who became ill?
+- How would you handle the missing temperature records?
+HOOK: A sandwich chain's lettuce sickened 23 customers and the restaurant skipped two days of temperature logs.

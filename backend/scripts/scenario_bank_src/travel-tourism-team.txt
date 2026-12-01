@@ -1,0 +1,287 @@
+=== district | owner of TRAILBLAZER TOURS
+PIS:
+- SE:516
+- SE:513
+- SE:514
+- SE:511
+- SE:508
+SITUATION:
+You are to assume the role of tour consultants, working with your teammate, for TRAILBLAZER TOURS, a travel company that sells guided trips in the American West. The owner (judge) has asked your team to recommend an itinerary for a client who has asked for a week-long family trip.
+
+The client, the MARTINEZ family, includes two parents, a 16-year-old, a 12-year-old and a grandmother who walks slowly and cannot hike on steep trails. They have asked for a trip in June that includes national parks, some adventure and time to relax. Their budget is $11,000, and they have told the company that they have never traveled in this region.
+
+The owner has noticed that new consultants often propose trips that are crowded with activities and do not consider the preferences of each family member. Last month, a family complained that their itinerary included six hours of driving in one day and a hike that was too difficult for their child.
+
+The owner wants your team to show how to research the options, match them to the client's motives and put forward a plan.
+
+The owner (judge) wants an itinerary that fits the family and the budget. The recommendation should include:
+- How to conduct pre-trip research and identify the family's motives for traveling
+- How to research tourism options that fit the needs of each family member
+- How to recommend group travel arrangements and attractions for the family
+- How to propose an itinerary and explain it to the client
+
+Both members of the team should take part in the presentation. You will present your recommendation to the owner (judge) in a role-play to take place in the company's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What questions would you ask the family before planning anything?
+- How would you plan a day that suits both the teenagers and the grandmother?
+- What would you do if the budget turned out to be too small?
+HOOK: A travel company's family of five includes teenagers who want adventure and a grandmother who cannot hike.
+
+=== district | guest experience manager of SUMMIT ADVENTURE CO.
+PIS:
+- CR:070
+- CR:071
+- CR:072
+- CR:073
+- CR:068
+SITUATION:
+You are to assume the role of tour guide supervisors, working with your teammate, for SUMMIT ADVENTURE CO., a company that runs day tours, such as boat trips, hikes and food tours for visitors in a coastal town. The guest experience manager (judge) has asked your team to recommend how to improve the service guides give to visitors.
+
+SUMMIT ADVENTURE CO. receives about 600 visitors a week in summer, and its reviews are strong for scenery and weaker for service. Guests have said that guides rushed groups, did not respond to a woman who used a wheelchair and gave little information beyond the route. After a recent boat tour, a group of eight guests was disappointed that nobody explained that the tour would not stop at the island they expected.
+
+The company's guides are mostly seasonal workers who receive a one-day training. Visitors come from many places, and some have limited English. A competitor has recently begun offering small-group tours that include a local guide who shares stories about the town.
+
+The guest experience manager wants guides who meet each guest's needs and create memorable days.
+
+The guest experience manager (judge) wants service standards that are clear. The recommendation should include:
+- How to provide interesting and enlightening information and offer sightseeing advice
+- How to provide service to customers with special needs, including those with disabilities
+- How to respond to customer feedback during and after a tour
+- How to adapt service to meet each group's needs and organize excursions that suit the group
+
+Both members of the team should take part in the presentation. You will present your recommendation to the guest experience manager (judge) in a role-play to take place in the manager's office. The guest experience manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the guest experience manager's (judge's) questions, the guest experience manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How should a guide prepare for a guest who uses a wheelchair?
+- What would you say to the group that expected to visit the island?
+- How would you train seasonal guides in one day?
+HOOK: A tour company's guests praise the scenery and criticize guides who rush groups and ignore needs.
+
+=== district | marketing director of GOLDEN COAST VISITORS BUREAU
+PIS:
+- PR:431
+- PR:432
+- PR:433
+- PR:436
+- PR:437
+SITUATION:
+You are to assume the role of tourism promotion specialists, working with your teammate, for the GOLDEN COAST VISITORS BUREAU, an organization that promotes a coastal city of 90,000 people to tourists. The marketing director (judge) has asked your team to recommend how to promote the city for the fall season, when visitor numbers are low.
+
+The city welcomes 1.4 million visitors a year, but hotel occupancy drops from 88 percent in summer to 51 percent in October and November. The bureau has a promotion budget of $120,000 for the fall and wants to attract couples, retirees and visitors who can travel in the middle of the week. The city has food festivals, a lighthouse, whale watching and cooler weather, which many people prefer.
+
+The bureau's visitor center is open only from 10:00 a.m. to 4:00 p.m., and its displays have not changed in years. A recent campaign used one slogan and did not tell a story about what visitors would do. The bureau has also not worked with hotels and restaurants on joint promotions.
+
+The marketing director wants a plan that tells visitors why fall is the best time to come.
+
+The marketing director (judge) wants promotion that fills rooms. The recommendation should include:
+- The purpose of tourism promotion and the communication channels the bureau should use
+- How to use information points of contact, such as the visitor center, to reach travelers
+- The promotional displays and materials that would suit the fall season
+- How to use storytelling to describe the experience of visiting in autumn
+
+Both members of the team should take part in the presentation. You will present your recommendation to the marketing director (judge) in a role-play to take place in the bureau's office. The marketing director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the marketing director's (judge's) questions, the marketing director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What story would you tell about visiting the city in October?
+- How would you improve the visitor center for fall visitors?
+- Which group of travelers would you target first, and why?
+HOOK: A coastal city's hotels drop from 88 percent full in summer to 51 percent in October.
+
+=== district | operations manager of PASSPORT TRAVEL AGENCY
+PIS:
+- OP:661
+- OP:662
+- OP:663
+- OP:664
+- OP:665
+SITUATION:
+You are to assume the role of travel agents, working with your teammate, for PASSPORT TRAVEL AGENCY, a company with four offices that books flights, hotels and cruises. The operations manager (judge) has asked your team to recommend how to improve the way the agency handles bookings before and after a customer buys a trip.
+
+A recent complaint came from a customer who booked a flight to Italy using a name that did not match her passport, and the airline would not let her board. Another client was not told that a ticket could not be refunded, and a third traveler arrived overseas with no local currency. The agency uses several different systems to confirm bookings, and agents do not always send a final reminder before the trip.
+
+The agency handles 1,200 bookings a month, and about 8 percent need to be changed or canceled. Last month, a hotel in Spain closed unexpectedly, and the agency did not learn about it until the traveler called from the airport.
+
+The operations manager wants a process that prevents these mistakes and makes travelers feel supported.
+
+The operations manager (judge) wants a checklist that every agent can follow. The recommendation should include:
+- How to take and confirm reservations for travel, including checking names and documents
+- How to book tickets and manage the pre-booking process, including explaining refund rules
+- How to manage the post-booking process, including reminders and changes
+- How to manage currency exchange and advise travelers about money
+
+Both members of the team should take part in the presentation. You will present your recommendation to the operations manager (judge) in a role-play to take place in the manager's office. The operations manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the operations manager's (judge's) questions, the operations manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should an agent verify before issuing a ticket?
+- How would you learn about a hotel closing before the traveler does?
+- What should travelers be told about currency before they leave?
+HOOK: A traveler's ticket name did not match her passport and another found her hotel closed from the airport.
+
+=== state | director of sustainability at GREEN HORIZON TRAVEL
+PIS:
+- OP:670
+- OP:671
+- PD:409
+- PD:417
+- EC:143
+SITUATION:
+You are to assume the role of sustainable tourism consultants, working with your teammate, for GREEN HORIZON TRAVEL, a company that sells trips to coastal and mountain destinations. The director of sustainability (judge) has asked your team to recommend how to make the company's tours more sustainable and still profitable.
+
+GREEN HORIZON TRAVEL takes about 9,000 travelers a year to a small island that has seen visitor numbers triple in a decade. Local residents have complained about crowded beaches, rising housing costs and damage to a coral reef. A recent survey showed that 62 percent of the company's clients say sustainability matters, but fewer than a fifth will pay more for it.
+
+The island's economy depends on tourism, which provides about 70 percent of jobs, and the local government has threatened to cap the number of visitors. The company's trips use a diesel boat and an international flight, and its largest hotel partner has been criticized for water use.
+
+The director of sustainability has been asked to present a plan to the board that responds to residents and keeps the business healthy.
+
+The director of sustainability (judge) wants a plan that is honest and workable. The recommendation should include:
+- The principles of sustainable tourism and how they differ from traditional tourism
+- How to assess the environmental impact of the company's tours on the island
+- The effect of tourism on the community and how the company should respond to residents
+- The relationship between tourism and the economy, and how to keep the community's benefit
+
+Both members of the team should take part in the presentation. You will present your recommendation to the director of sustainability (judge) in a role-play to take place in the director's office. The director of sustainability (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of sustainability (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the company accept a cap on visitor numbers? Why or why not?
+- What would you change about the diesel boat and the hotel partner?
+- How would you answer residents who say that tourism is driving up housing costs?
+HOOK: A travel company's island trips tripled in a decade and residents now blame them for crowded beaches.
+
+=== state | digital manager of ROAMING SPIRIT TRAVEL
+PIS:
+- PR:365
+- PR:393
+- PR:458
+- PR:417
+- PM:290
+SITUATION:
+You are to assume the role of social media strategists, working with your teammate, for ROAMING SPIRIT TRAVEL, a company that sells adventure trips to travelers aged 22 to 40. The digital manager (judge) has asked your team to recommend how to use social media to build the company's brand and sales.
+
+ROAMING SPIRIT TRAVEL has 85,000 followers across three platforms, and about 3 percent of its bookings come from social media. Travelers share photographs and videos from the trips, and the company reposts some of them without asking permission. A traveler recently wrote that the company used her photograph in an advertisement without telling her, and comments on a post about a delayed trip have been left unanswered for a week.
+
+The company has a team of two people who post when they have time. A competitor is using short videos and a hashtag that has been used 40,000 times. The digital manager has a budget of $48,000 and wants a plan that includes a way to handle comments, use travelers' content properly and create a brand identity.
+
+The digital manager (judge) wants a strategy that earns bookings and trust. The recommendation should include:
+- How to use social media for digital marketing and which platforms to focus on
+- How to monitor user-generated content and use it with permission
+- How to manage comments on digital channels, including complaints
+- How to write and repurpose content and create a social-media brand identity
+
+Both members of the team should take part in the presentation. You will present your recommendation to the digital manager (judge) in a role-play to take place in the manager's office. The digital manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the digital manager's (judge's) questions, the digital manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should the company do about the photograph used without permission?
+- How quickly should the company answer comments, and who should do it?
+- Which platform would you put most of the budget into?
+HOOK: A travel brand reposts customers' photos without asking and leaves delay complaints unanswered for a week.
+
+=== state | research director of COASTLINE CRUISES
+PIS:
+- IM:490
+- IM:491
+- IM:492
+- IM:486
+- IM:488
+SITUATION:
+You are to assume the role of visitor research analysts, working with your teammate, for COASTLINE CRUISES, a company that operates seven-day cruises for 2,200 passengers per sailing. The research director (judge) has asked your team to recommend how to measure traveler satisfaction and behavior.
+
+COASTLINE CRUISES has an average satisfaction score of 4.1 out of 5, but repeat bookings have fallen from 34 to 27 percent in two years. Surveys are sent by email a week after the cruise, and only 9 percent of passengers answer. The company's staff say that the responses are mostly from passengers who were very happy or very unhappy.
+
+The company does not track what passengers do on board, such as which restaurants they use, which excursions they buy or how long they wait for service. A competitor has recently introduced a mobile app that allows passengers to give feedback during the trip. Coastline Cruises has also been criticized in the news for how it treats ports it visits, and the research director would like to learn how local residents feel.
+
+The research director has $85,000 for research.
+
+The research director (judge) wants research that points to action. The recommendation should include:
+- How to administer a visitor experience survey and conduct surveys of traveler perceptions
+- How to monitor traveler behavior on board and use the information
+- How to track attitude changes among local populations in ports and public perceptions of the company
+- How to improve the response rate and reduce bias in the results
+
+You will present your recommendation to the research director (judge) in a role-play to take place in the director's office. The research director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the research director's (judge's) questions, the research director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why is a 9 percent response rate a problem?
+- What would you measure on board that the survey does not capture?
+- How would you learn what residents of the ports think?
+HOOK: A cruise line's satisfaction score is 4.1 but repeat bookings fell from 34 to 27 percent.
+
+=== icdc | chief marketing officer of AZURE ISLANDS TOURISM AUTHORITY
+PIS:
+- MP:007
+- MP:008
+- MP:013
+- MP:046
+- PI:091
+SITUATION:
+You are to assume the role of destination marketing strategists, working with your teammate, for the AZURE ISLANDS TOURISM AUTHORITY, an agency that promotes a group of islands with 230,000 residents. The chief marketing officer (judge) has asked your team to develop a marketing plan for the next three years.
+
+Visitors to the AZURE ISLANDS rose from 600,000 to 1.1 million in five years, but spending per visitor fell 12 percent, because many visitors are on short cruise stops. The authority's goal is to raise spending per visitor by 20 percent and increase the share of travelers who stay for at least four nights from 22 to 35 percent. The marketing budget is $14 million a year.
+
+Airlines have raised prices on routes to the islands by about 15 percent, and a neighboring destination has started to market itself as more affordable. The islands' hotels are 78 percent full, and residents have asked for fewer cruise ships and more high-value visitors.
+
+The chief marketing officer has asked your team to prepare a plan that the authority's board can approve in 60 days.
+
+The chief marketing officer (judge) wants a plan that changes the kind of visitor, not only the number. The recommendation should include:
+- A situation analysis of the market, competitors and the islands' strengths
+- A forecast of visitors and spending and the assumptions behind it
+- The types of travel market segments to target and the factors that affect the price of travel
+- A marketing plan with objectives, a budget and measures of success
+
+Both members of the team should take part in the presentation. You will present your recommendation to the chief marketing officer (judge) in a role-play to take place in the executive conference room. The chief marketing officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief marketing officer's (judge's) questions, the chief marketing officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which segments would you target first to raise spending per visitor?
+- How would you respond to the airline price increases?
+- What would you say to residents who want fewer cruise ships?
+HOOK: An island group doubled its visitors in five years while spending per visitor fell 12 percent.
+
+=== icdc | chief information officer of GLOBALGATE TRAVEL TECHNOLOGIES
+PIS:
+- NF:314
+- NF:317
+- NF:316
+- NF:319
+- NF:321
+SITUATION:
+You are to assume the role of travel technology consultants, working with your teammate, for GLOBALGATE TRAVEL TECHNOLOGIES, a company that provides booking software to 3,000 travel agencies. The chief information officer (judge) has asked your team to recommend how to change the company's technology as travelers change how they plan trips.
+
+GLOBALGATE TRAVEL TECHNOLOGIES connects agencies to global distribution systems that list flights, hotels and rental cars. About 40 percent of travelers now book directly on airline and hotel websites or through apps, and agencies' bookings have fallen 6 percent a year. Travelers also use mobile apps for maps, translation and local recommendations, and some airlines have begun using radio-frequency tags to track luggage.
+
+The company's software is slow and difficult to use on phones. A competitor has launched a tool that uses data on travel patterns to recommend trips to individual customers and has signed 400 agencies in a year. The company has $5 million to invest.
+
+The chief information officer has asked your team to describe the changes that matter most and to recommend priorities.
+
+The chief information officer (judge) wants a plan the board can fund. The recommendation should include:
+- Ways that technology affects the travel and tourism industry and the issues and trends that matter
+- The role of global distribution systems and how agencies use them
+- The use of travel apps and radio-frequency technology and where they add value
+- How to monitor travel patterns and the popularity of destinations to guide the product
+
+You will present your recommendation to the chief information officer (judge) in a role-play to take place in the executive office. The chief information officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief information officer's (judge's) questions, the chief information officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which investment would you make first with the $5 million?
+- What value can agencies offer that direct booking cannot?
+- How would you respond to the competitor's recommendation tool?
+HOOK: A travel software company's agencies lose 6 percent of bookings a year as travelers book direct.
+
+=== icdc | partnerships director of HIGHLAND VALLEY DESTINATION COUNCIL
+PIS:
+- CM:021
+- CM:026
+- PR:440
+- PR:434
+- PR:341
+SITUATION:
+You are to assume the role of destination partnership consultants, working with your teammate, for the HIGHLAND VALLEY DESTINATION COUNCIL, an organization that represents 160 hotels, restaurants and attractions in a mountain region. The partnerships director (judge) has asked your team to recommend how to build partnerships that increase visitor spending.
+
+The region has a ski resort that dominates winter, a state park that draws summer hikers and a small town with shops that are quiet on weekdays. Many businesses compete rather than cooperate, and an attempt to create a regional pass last year failed because three large attractions refused to share revenue. The state government has announced a program that will match funds for tourism projects that involve three or more partners.
+
+A national credit card company has offered to promote the region to its customers in exchange for the council's recommendation on dining and attractions, and some members worry that this will favor businesses that pay. A group of residents wants to make sure tourism does not crowd out local life.
+
+The partnerships director has a budget of $400,000 and 90 days to prepare an application for the state program.
+
+The partnerships director (judge) wants partnerships that last. The recommendation should include:
+- The nature of affinity partner relationships and how to identify affinity relationship opportunities
+- How to develop community partnerships that include residents and local government
+- How to support government initiatives for hospitality and tourism and apply for the matching funds
+- How to respond to the credit card company and how the council should involve the community through outreach
+
+You will present your recommendation to the partnerships director (judge) in a role-play to take place in the director's office. The partnerships director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the partnerships director's (judge's) questions, the partnerships director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why did the regional pass fail, and how would you fix it?
+- Should the council accept the credit card company's offer? Why or why not?
+- How would you involve residents in the plan?
+HOOK: A mountain region's pass failed when three attractions refused to share revenue and state matching funds await.

@@ -109,6 +109,8 @@ def eligible(event: dict, level: str) -> list[dict]:
     """Every PI this event/level may assess."""
     tags = set(_doc()["event_tags"].get(event["id"], []))
     levels = _LEVELS.get((event.get("kind", "individual"), level), {"CS", "SP"})
+    if event.get("id") == "personal-financial-literacy" and level == "district":
+        levels = levels | {"PQ"}  # the consumer-money basics (pay stubs, taxes, records) are prerequisite level
     return [p for p in _doc()["pis"] if p["level"] in levels and tags & set(p["tags"])]
 
 

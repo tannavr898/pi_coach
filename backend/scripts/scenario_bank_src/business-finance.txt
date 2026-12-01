@@ -1,0 +1,289 @@
+=== district | owner of CRESTLINE MACHINE WORKS
+PIS:
+- FI:739
+- FI:505
+- FI:513
+- FI:741
+- FI:359
+SITUATION:
+You are to assume the role of financial analyst for CRESTLINE MACHINE WORKS, a manufacturer of metal parts with 85 employees and $14 million in annual sales. The owner (judge) has asked you to recommend how to manage the company's cash after two months of tight balances.
+
+CRESTLINE MACHINE WORKS sells to large customers who pay in 60 to 75 days, but the company pays its suppliers in 30 days and its employees every week. In March, the company's checking balance fell to $11,000 just before payroll of $96,000, and the owner borrowed $80,000 on a credit line at 11 percent. The company has never prepared a cash budget, and the owner relies on the bank balance to decide whether to buy materials.
+
+Sales are growing, and the owner has accepted a large order that requires $310,000 in materials to be bought before the customer will pay. A staff member has suggested offering customers a 2 percent discount for paying within ten days, while another has proposed asking suppliers for longer payment terms. The bank has said that it will review the credit line in 90 days and wants to see a plan.
+
+The owner is worried that growth could cause the company to run out of cash even though it is profitable.
+
+The owner (judge) wants a plan that keeps the company solvent. The recommendation should include:
+- The nature of cash flows and why profit and cash can differ
+- How to use a cash budget to forecast needs over the next six months
+- What cash management procedures and short-term financial management tools to use
+- Which trade credit policies, such as discounts, to set for customers and suppliers
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the owner's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the company offer the 2 percent discount for early payment? Why or why not?
+- How would the large order change the cash budget?
+- What would you do about the company's reliance on the credit line?
+HOOK: A profitable machine shop nearly missed payroll because customers pay in 75 days and suppliers want 30.
+
+=== district | chief financial officer of HIGHLAND DAIRY COOPERATIVE
+PIS:
+- FI:345
+- FI:740
+- FI:641
+- FI:449
+- FI:343
+SITUATION:
+You are to assume the role of staff accountant for HIGHLAND DAIRY COOPERATIVE, an organization that processes milk and sells cheese and butter. The chief financial officer (judge) has asked you to recommend whether the cooperative should lease or buy a new packaging machine and how to account for its equipment.
+
+The packaging machine costs $420,000 and is expected to last ten years, but the manufacturer releases improved models every four years. A leasing company has offered a five-year lease for $98,000 a year. The cooperative's older machines have been depreciated on a straight-line basis, and one of them, which cost $260,000 nine years ago, is slow and frequently breaks down.
+
+The cooperative's accountant has noticed that some purchases of small equipment were recorded as expenses, while others of similar size were recorded as assets. A recent review also found that two employees could order, receive and approve payment for the same equipment without anyone else checking.
+
+The chief financial officer wants a decision that protects cash and gives accurate records.
+
+The chief financial officer (judge) wants a recommendation that is sound and clearly explained. The recommendation should include:
+- The nature of depreciation and how it applies to the new and old machines
+- How to evaluate whether to lease or buy and what factors to compare
+- How obsolescence affects the value and useful life of equipment
+- How to analyze equipment transactions and strengthen the controls around them
+
+You will present your recommendation to the chief financial officer (judge) in a role-play to take place in the executive office. The chief financial officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief financial officer's (judge's) questions, the chief financial officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why might a four-year model cycle favor a lease?
+- What would you do about the nine-year-old machine?
+- Which internal control would you add first?
+HOOK: A dairy cooperative must choose between a $420,000 machine and a $98,000-a-year lease on equipment that becomes obsolete.
+
+=== district | treasurer of ORCHID BAY RESORTS
+PIS:
+- FI:523
+- FI:526
+- FI:528
+- FI:524
+- FI:360
+SITUATION:
+You are to assume the role of corporate finance associate for ORCHID BAY RESORTS, a company with four hotels that plans to build a fifth property. The treasurer (judge) has asked you to recommend how to raise $24 million for the project.
+
+ORCHID BAY RESORTS earns $5.1 million a year after interest and has $18 million in existing bonds that carry an interest rate of 6.5 percent. Its stock is held by about 60 investors, and the company has never sold shares to the public. Bankers have offered two options: a new bond issue at 7.8 percent interest or the sale of new common stock, which would reduce the ownership share of current owners by about 30 percent.
+
+The treasurer understands that bonds must be repaid with interest and that stock investors expect dividends and growth. The company's founder prefers not to lose control, but a rise in debt could make lenders nervous.
+
+Capital markets have recently been unstable, and bond interest rates have risen by about one percentage point since January. The founder has said that she would accept a smaller project before she would give up a large share of the company.
+
+The treasurer (judge) wants a recommendation the board can understand. The recommendation should include:
+- The nature of corporate bonds and the cost of issuing them
+- The issuance of stock and the cost of common stock
+- How the role of capital markets affects when and how to raise the money
+- A recommendation on the mix of bonds and stock
+
+You will present your recommendation to the treasurer (judge) in a role-play to take place in the treasurer's office. The treasurer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the treasurer's (judge's) questions, the treasurer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What is the biggest risk of financing the whole project with bonds?
+- How would you explain the dilution of current owners?
+- Would you wait for interest rates to fall? Why or why not?
+HOOK: A resort company needs $24 million and must choose between 7.8 percent bonds and giving up 30 percent ownership.
+
+=== district | controller of SUNSET FRESH MARKETS
+PIS:
+- FI:733
+- FI:734
+- FI:735
+- FI:637
+- FI:633
+SITUATION:
+You are to assume the role of treasury analyst for SUNSET FRESH MARKETS, a regional grocery company with 19 stores and 70 suppliers. The controller (judge) has asked you to recommend improvements to the way the company collects, pays and holds money.
+
+SUNSET FRESH MARKETS holds accounts at three banks and pays most suppliers by paper check, which takes about five days to arrive and clear. Store deposits are made by an armored service once a day. The company's wholesale customers, such as restaurants and school cafeterias, are billed monthly, and about 22 percent pay more than 15 days late.
+
+An analysis of accounts payable shows that the company pays some suppliers on the due date and others early, without a schedule. The controller has learned that other grocery companies use electronic payments and lockbox services and that they negotiate lower bank fees. Sunset Fresh Markets pays $210,000 a year in bank fees. Store managers also say that depositing cash late in the week leaves money idle over weekends, and two suppliers have asked for faster payment.
+
+The controller wants a plan that frees cash and lowers cost without hurting supplier relationships.
+
+The controller (judge) wants specific recommendations. The recommendation should include:
+- The components of a payment system and how to improve it
+- The components of a collection system and how to speed up customer payments
+- How to manage bank accounts, including the services to use and fees to negotiate
+- How a payables schedule and receivables collection affect the company's cash
+
+You will present your recommendation to the controller (judge) in a role-play to take place in the controller's office. The controller (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the controller's (judge's) questions, the controller (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the company pay suppliers early? Why or why not?
+- How would you reduce the number of late-paying wholesale customers?
+- Which bank accounts could be combined?
+HOOK: A grocery chain pays $210,000 a year in bank fees while 22 percent of wholesale customers pay late.
+
+=== state | vice president of finance at TITAN LOGISTICS
+PIS:
+- FI:078
+- FI:745
+- FI:748
+- FI:492
+- FI:646
+SITUATION:
+You are to assume the role of capital budgeting analyst for TITAN LOGISTICS, a freight company with 180 trucks and $96 million in annual revenue. The vice president of finance (judge) has asked you to recommend whether to invest in a new warehouse.
+
+The warehouse would cost $12 million and could be built in 14 months. It is expected to produce additional cash flows of $2.9 million a year for ten years, after which it could be sold for about $4 million. The company's required rate of return is 11 percent. A competing project, a fleet of electric trucks, would cost $7 million and produce cash flows of $1.8 million a year for eight years.
+
+The company can raise only $14 million this year, so the two projects cannot both be funded. Some managers favor the warehouse because it is bigger, while others note that the electric trucks pay back faster. The vice president also worries that the cash flows for the warehouse depend on one large customer.
+
+The vice president has asked for a clear explanation of the methods used to compare the projects.
+
+The vice president of finance (judge) wants a decision that can withstand questions from the board. The recommendation should include:
+- The nature of capital investment and how it differs from day-to-day spending
+- The methods used to analyze capital investments, such as payback period and net present value
+- How to calculate the cash flows associated with each investment
+- How the time value of money affects the comparison and which project to choose
+
+You will present your recommendation to the vice president of finance (judge) in a role-play to take place in the vice president's office. The vice president of finance (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the vice president's (judge's) questions, the vice president of finance (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why is the payback period alone not enough to choose between the projects?
+- What happens to the warehouse decision if the large customer leaves?
+- Which project would you choose, and what would you check first?
+HOOK: A freight company can fund a $12 million warehouse or $7 million of electric trucks, but not both.
+
+=== state | treasurer of PRAIRIE WIND ENERGY
+PIS:
+- FI:746
+- FI:747
+- FI:528
+- FI:524
+- FI:526
+SITUATION:
+You are to assume the role of corporate finance analyst for PRAIRIE WIND ENERGY, a company that owns eight wind farms and plans to build a ninth. The treasurer (judge) has asked you to calculate and explain the company's cost of capital and recommend how it should be used.
+
+PRAIRIE WIND ENERGY is financed with $210 million of debt at an average interest rate of 6 percent and $140 million of equity. The company's shareholders expect a return of about 12 percent. The company pays tax at a rate of 25 percent, and interest is tax deductible. The new wind farm would cost $85 million and is expected to earn a return of 9.4 percent.
+
+The treasurer is concerned that interest rates are rising and that new debt will cost 8 percent. A shareholder has also asked the company to sell new shares to fund the project, which would change the mix of financing. A debate has begun about whether to use the company's overall cost of capital or a different rate for the new project, which is riskier.
+
+The treasurer wants an answer that can be explained to managers who do not specialize in finance.
+
+The treasurer (judge) wants analysis and a decision. The recommendation should include:
+- The impact of the cost of capital on capital investment decisions
+- How to calculate the cost of capital and its components, including the effect of taxes on debt
+- The cost of common stock and the cost of new bonds
+- Whether the new wind farm should be built and how to finance it
+
+You will present your recommendation to the treasurer (judge) in a role-play to take place in the treasurer's office. The treasurer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the treasurer's (judge's) questions, the treasurer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What is the after-tax cost of the company's current debt?
+- Should the new project be judged against the company's overall cost of capital? Why or why not?
+- How would the decision change if new debt costs 8 percent?
+HOOK: A wind energy company expects a 9.4 percent return on a new farm while its capital costs about 9 percent.
+
+=== state | director of planning at REDSTONE BREWING
+PIS:
+- FI:502
+- FI:509
+- FI:503
+- FI:507
+- FI:508
+SITUATION:
+You are to assume the role of financial planning analyst for REDSTONE BREWING, a craft brewery that sells beer in 11 states and plans to double its production. The director of planning (judge) has asked you to recommend how to build the financial plan for the next two years.
+
+REDSTONE BREWING earned $2.9 million in sales last year and $210,000 in profit. The expansion would require new tanks and a larger building costing $4.6 million and would increase sales by an estimated 90 percent over two years. The brewery's lender has asked for pro forma financial statements before approving a loan of $3 million.
+
+The brewery's earlier budget missed its cash forecast by $180,000 in one quarter because of seasonal sales and a delayed shipment of equipment. The brewery's sales are strongest from May to August, and the cost of hops and grain has been unstable. The director has no formal process for comparing the forecast with actual results.
+
+The director wants a financial plan that earns the lender's confidence.
+
+The director of planning (judge) wants a plan that is detailed and believable. The recommendation should include:
+- The financial planning process and the steps the brewery should follow
+- How to prepare pro forma statements for the lender
+- How to build short-term operating financing needs into a cash flow budget and forecast
+- How to analyze variances between the forecast and actual cash and respond to them
+
+You will present your recommendation to the director of planning (judge) in a role-play to take place in the director's office. The director of planning (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of planning (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What assumptions in the pro forma statements would the lender question first?
+- How would you handle the seasonal swings in the cash forecast?
+- How often should the brewery compare actual results with the plan?
+HOOK: A craft brewery planning to double output missed its last cash forecast by $180,000.
+
+=== icdc | chief executive officer of QUANTUM HEALTH DEVICES
+PIS:
+- FI:347
+- FI:536
+- FI:772
+- FI:548
+- FI:547
+SITUATION:
+You are to assume the role of corporate development analyst for QUANTUM HEALTH DEVICES, a medical technology company with $780 million in annual revenue. The chief executive officer (judge) has asked you to recommend how to respond to an unsolicited takeover bid and whether to sell a division.
+
+A larger competitor, MERIDIAN BIOSYSTEMS, has offered $56 a share for the company, which is a 27 percent premium over the current price of $44. The board is divided, and some directors believe that the offer undervalues a new device that has just received regulatory approval. The competitor has said that it will appeal directly to shareholders if the board does not negotiate.
+
+The company is also considering selling its diagnostic equipment division, which earns lower margins and accounts for 22 percent of revenue, through a spin-off or sale to another firm. Interest rates are rising, and the stock market has fallen 8 percent in three months.
+
+The chief executive officer wants a plan that serves shareholders and can be explained clearly.
+
+The chief executive officer (judge) wants a recommendation that is well reasoned. The recommendation should include:
+- The nature of hostile takeovers and the defenses and responses available to the board
+- How to compare a merger or acquisition with staying independent
+- Divestiture concepts such as spin-offs and sales, and how they apply to the diagnostic division
+- How value is created for a company and how outside forces affect the decision
+
+You will present your recommendation to the chief executive officer (judge) in a role-play to take place in the executive conference room. The chief executive officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief executive officer's (judge's) questions, the chief executive officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the board negotiate with the bidder? Why or why not?
+- Would you spin off or sell the diagnostic division?
+- How would the new device's approval affect the price you would accept?
+HOOK: A medical device maker faces a $56-a-share hostile bid just after its new device wins approval.
+
+=== icdc | chief risk officer of NORTHSTAR AIRLINES
+PIS:
+- RM:086
+- RM:047
+- RM:048
+- RM:077
+- PD:218
+SITUATION:
+You are to assume the role of financial risk analyst for NORTHSTAR AIRLINES, a regional carrier with 62 aircraft and $1.9 billion in annual revenue. The chief risk officer (judge) has asked you to recommend how to manage the company's exposure to financial risks.
+
+NORTHSTAR AIRLINES spends about $520 million a year on jet fuel, and last year a 30 percent increase in fuel prices reduced operating profit by $140 million. The company also borrows at variable interest rates on about $600 million of its debt, and it buys aircraft parts from suppliers in Europe and Asia that are priced in euros and yen. The dollar has fallen 8 percent against the euro in a year.
+
+The company hedges only 15 percent of its fuel needs. Some executives would prefer to hedge more, while others say that hedging locks in prices and could leave the company at a disadvantage when fuel prices fall. The board has asked for a policy that explains how risks are identified, measured and managed.
+
+The chief risk officer is also aware that the risk management function has no staff dedicated to it.
+
+The chief risk officer (judge) wants a policy the board can adopt. The recommendation should include:
+- The types of financial risk the airline faces and how each should be identified
+- How financial risk is measured and the relationship between risk management and the company's strategy
+- How to decide how much of the fuel exposure to hedge and the arguments on each side
+- The role and responsibilities of the risk manager and where the function should report
+
+You will present your recommendation to the chief risk officer (judge) in a role-play to take place in the executive office. The chief risk officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief risk officer's (judge's) questions, the chief risk officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What share of fuel would you hedge, and why?
+- How would you reduce the risk from variable interest rates?
+- Who should the risk manager report to, and why?
+HOOK: An airline hedges 15 percent of its $520 million fuel bill and a price spike cost it $140 million.
+
+=== icdc | chief financial officer of LUMINA SOFTWARE
+PIS:
+- FI:730
+- FI:729
+- FI:346
+- FI:530
+- FI:367
+SITUATION:
+You are to assume the role of equity capital markets analyst for LUMINA SOFTWARE, a private company with 1,400 employees and $310 million in annual revenue. The chief financial officer (judge) has asked you to recommend whether the company should go public and how it should structure its equity.
+
+LUMINA SOFTWARE has been owned by its founders and venture investors. An initial public offering could raise about $400 million, which would fund acquisitions and allow early investors to sell some shares. The company has never paid dividends and instead reinvests its profits, and many employees hold stock options that would become valuable after a public listing.
+
+Bankers have said that the market is receptive to software companies, but several recent offerings have fallen in price after the first day. The company would have to provide detailed public financial reports, and a competitor has said that it will review the company's disclosures closely. Some employees have asked whether the company will pay dividends or offer a plan to reinvest them.
+
+The chief financial officer wants a recommendation the board can vote on next month.
+
+The chief financial officer (judge) wants analysis of the choices. The recommendation should include:
+- The nature of initial public offerings and the reasons the company might or might not proceed
+- How stock options work and how they affect employees and current owners
+- Which dividend policy fits the company and how dividend reinvestment plans work
+- How to calculate stock-related values to assess the price range the bankers propose
+
+You will present your recommendation to the chief financial officer (judge) in a role-play to take place in the executive conference room. The chief financial officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief financial officer's (judge's) questions, the chief financial officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the company go public this year? Why or why not?
+- How would going public change the value of employees' stock options?
+- Would you recommend paying dividends? Why or why not?
+HOOK: A software company weighs a $400 million public offering after similar listings dropped on day one.

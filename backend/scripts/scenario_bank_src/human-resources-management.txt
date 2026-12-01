@@ -1,0 +1,289 @@
+=== district | hiring manager of BLUE RIVER LOGISTICS
+PIS:
+- HR:413
+- HR:416
+- HR:523
+- HR:423
+- HR:431
+SITUATION:
+You are to assume the role of human resources coordinator for BLUE RIVER LOGISTICS, a delivery company with 140 employees that needs to hire 30 drivers and warehouse workers before the holiday season. The hiring manager (judge) has asked you to recommend how to plan and manage the hiring process.
+
+BLUE RIVER LOGISTICS has hired people in a hurry in past years. Last year, 40 percent of seasonal hires left within a month, and two drivers were found to have license problems after they started. Applications arrive by email, by text and in person, and managers keep their own lists. Candidates have complained that they were not told whether they had been hired, and one applicant sent a complaint after he was asked questions that were not related to the job.
+
+The company has six weeks to fill the positions and a budget of $18,000 for recruiting. The hiring manager would like to use a structured process that treats applicants fairly, checks qualifications and prepares new employees to succeed.
+
+Some warehouse jobs require lifting 50 pounds, and drivers must hold a valid license and pass a safety check. The company is also competing against two other employers that are offering signing bonuses.
+
+The hiring manager (judge) wants a process that is fast and fair. The recommendation should include:
+- The functions of human resources management and the factors that affect the company's hiring plan
+- How to plan the number and type of positions needed
+- How to track applicants and administer selection tools such as interviews and checks
+- How to complete the steps after a job offer is accepted
+
+You will present your recommendation to the hiring manager (judge) in a role-play to take place in the manager's office. The hiring manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the hiring manager's (judge's) questions, the hiring manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you do to keep seasonal hires from leaving within a month?
+- Which questions should an interviewer avoid asking, and why?
+- How would you keep every applicant informed?
+HOOK: A delivery company lost 40 percent of its seasonal hires within a month and must hire 30 more.
+
+=== district | director of HR of SUNRISE SENIOR LIVING
+PIS:
+- HR:460
+- HR:454
+- HR:450
+- CO:187
+- HR:515
+SITUATION:
+You are to assume the role of employee relations specialist for SUNRISE SENIOR LIVING, a company with three care facilities and 210 employees. The director of human resources (judge) has asked you to recommend how to set and enforce work rules after several problems on the night shift.
+
+On the night shift, three employees have been reported for sleeping on duty, and another employee has shared photographs of residents in a group message. The company's rules are in a handbook that was last updated seven years ago, and some supervisors apply them differently. A supervisor warned one employee verbally and fired another for the same behavior, and the fired employee has said that the decision was unfair.
+
+The company has employees from many backgrounds, and a few have said that they feel they are treated differently because of their language or age. The director of human resources has asked for a plan to update the rules, document problems properly and handle sensitive information.
+
+The facilities are subject to regulations on resident privacy, and a violation could cause fines and a loss of trust.
+
+The director of human resources (judge) wants rules that are clear and fair. The recommendation should include:
+- How to assist with the establishment of work rules and communicate them
+- How to document employee issues, including what a supervisor should write down
+- How to assess whether the company's employee-relations efforts are working
+- How to maintain confidentiality and handle issues related to a diverse workplace
+
+You will present your recommendation to the director of human resources (judge) in a role-play to take place in the director's office. The director of human resources (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of human resources (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you make sure that two employees who break the same rule are treated alike?
+- What should a supervisor record after a conversation with an employee?
+- What should the company do about the photographs shared in the group message?
+HOOK: A care company's night-shift employees broke the same rule and one was warned while another was fired.
+
+=== district | benefits manager of COPPER CANYON MANUFACTURING
+PIS:
+- HR:475
+- HR:467
+- HR:476
+- HR:482
+- HR:465
+SITUATION:
+You are to assume the role of benefits analyst for COPPER CANYON MANUFACTURING, a company with 380 employees that is trying to keep workers in a tight labor market. The benefits manager (judge) has asked you to recommend how to explain and improve the company's total rewards.
+
+COPPER CANYON MANUFACTURING pays average wages for its area, and its turnover is 24 percent a year. Exit interviews show that workers think that the benefits are not as good as those of a competitor that offers more paid time off and a retirement match. The company has a health plan, a 401(k) with no match and a small wellness program that only 12 percent of employees use.
+
+Employees say that they do not understand their pay stubs or what the company contributes to their benefits. The company calculates that benefits cost about 31 percent of payroll. The benefits manager has $140,000 to add or improve benefits next year, and she would like each change to be understood and valued.
+
+The company processes payroll weekly with software, and a recent error caused 17 employees to receive incorrect overtime pay.
+
+The benefits manager (judge) wants a plan that gets the most value from the budget. The recommendation should include:
+- The components of a total rewards system and how to explain them to employees
+- The nature of benefit plans and retirement plans and what to improve first
+- How to use fitness and wellness programs to increase participation
+- How payroll functions should be handled so that errors are avoided
+
+You will present your recommendation to the benefits manager (judge) in a role-play to take place in the manager's office. The benefits manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the benefits manager's (judge's) questions, the benefits manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which benefit would you add first with the $140,000, and why?
+- Why do only 12 percent of employees use the wellness program?
+- How would you help employees understand the value of their total rewards?
+HOOK: A manufacturer with 24 percent turnover has $140,000 for benefits and employees who cannot read their pay stubs.
+
+=== district | safety director of RIVERSIDE FOUNDRY
+PIS:
+- OP:212
+- OP:213
+- OP:481
+- OP:482
+- NF:272
+SITUATION:
+You are to assume the role of safety and compliance coordinator for RIVERSIDE FOUNDRY, a metal-casting company with 95 employees. The safety director (judge) has asked you to recommend how to improve health and safety practices after an injury.
+
+An employee suffered a burn last month when molten metal splashed onto his arm, and he missed three weeks of work. The company's safety records were incomplete, and the OSHA forms were filed late. A review found that the employee had not been trained on the machine, that a protective shield was missing and that two coworkers had reported the problem to a supervisor, who did nothing.
+
+The foundry has had four injuries in the last two years, and the company's insurance premium has risen by 22 percent. A recent test found that a worker on the second shift had used drugs on the job, and managers are unsure how to respond lawfully. Emergency plans are posted in the break room but have not been practiced.
+
+The safety director wants to prevent injuries and handle problems fairly.
+
+The safety director (judge) wants a plan that can be put in place in 60 days. The recommendation should include:
+- General health and safety practices that the foundry should follow
+- How to prepare for incidents and emergencies, including drills
+- How to conduct an accident investigation and use the findings
+- How to monitor drug and alcohol testing and process the OSHA documentation
+
+You will present your recommendation to the safety director (judge) in a role-play to take place in the director's office. The safety director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the safety director's (judge's) questions, the safety director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should the investigation of the burn look at first?
+- How would you handle the worker who tested positive?
+- What would you change about how supervisors respond to safety reports?
+HOOK: A foundry worker was burned at a machine with a missing shield after coworkers reported it.
+
+=== state | training director of NORTHPOINT FINANCIAL
+PIS:
+- HR:440
+- HR:527
+- HR:528
+- HR:529
+- HR:532
+SITUATION:
+You are to assume the role of learning and development specialist for NORTHPOINT FINANCIAL, a company with 600 employees that is introducing a new customer account system. The training director (judge) has asked you to recommend how to plan and evaluate training for the new system.
+
+NORTHPOINT FINANCIAL will switch 220 customer service representatives to the new system in ten weeks. Pilot tests showed that employees took 30 percent longer to complete a call, and some did not know how to find customer histories. The company's past training for software changes was a two-hour presentation, and few employees remembered it later. A previous system change caused call wait times to double for a month.
+
+Employees range from new hires to people who have worked for the company for 20 years, and some work remotely. The training director has $75,000 and wants training that is practical, measurable and fast enough to prepare employees before the switch.
+
+The company also wants to know whether the training works in the weeks after the change.
+
+The training director (judge) wants a plan that prepares employees. The recommendation should include:
+- How to assess the company's learning needs and employees' skills
+- How to determine learning objectives and choose learning methods that fit employees with different experience
+- How to prepare a training plan and design a learning module
+- How to evaluate whether employees learned and whether results improve
+
+You will present your recommendation to the training director (judge) in a role-play to take place in the director's office. The training director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the training director's (judge's) questions, the training director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What learning objective would you write for the first module?
+- How would you train remote employees and long-time employees differently?
+- What would you measure two weeks after the switch?
+HOOK: A financial company's pilot showed calls on a new system run 30 percent longer and training is two hours.
+
+=== state | director of people analytics at CLEARVIEW HEALTH SYSTEMS
+PIS:
+- NF:159
+- NF:160
+- NF:161
+- NF:276
+- NF:277
+SITUATION:
+You are to assume the role of human resources information analyst for CLEARVIEW HEALTH SYSTEMS, a company with 3,400 employees at eight clinics. The director of people analytics (judge) has asked you to recommend how to use the company's human resources data to reduce turnover among nurses.
+
+The annual turnover rate for nurses is 31 percent, which costs the company an estimated $9 million a year in recruiting and training. The company has a human resource information system, but data are entered inconsistently, and exit reasons are recorded in free text that nobody analyzes. Managers say that the system is hard to use and that they keep their own spreadsheets.
+
+An initial look at the data shows that turnover is highest among nurses with two to four years of experience and at two clinics with long commute times. Several nurses who left said that scheduling was the reason, but the company has not tested whether this is true.
+
+The director wants to use the data well and to protect employees' privacy.
+
+The director of people analytics (judge) wants a plan that produces action. The recommendation should include:
+- The nature of a human resource information system and how data should be captured and stored
+- How to mine the data and determine the turnover rate and its causes
+- How to identify and report factors that negatively influence retention
+- How to protect privacy and make sure that managers use the data responsibly
+
+You will present your recommendation to the director of people analytics (judge) in a role-play to take place in the director's office. The director of people analytics (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of people analytics (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you do with the free-text exit reasons?
+- How would you test whether scheduling is really the cause?
+- Who should be allowed to see individual employees' data?
+HOOK: A health system loses 31 percent of its nurses a year and its exit reasons sit unread in free text.
+
+=== state | compensation director of ATLAS BUILDING GROUP
+PIS:
+- BL:120
+- HR:469
+- HR:472
+- HR:552
+- HR:480
+SITUATION:
+You are to assume the role of compensation analyst for ATLAS BUILDING GROUP, a construction company with 520 employees and 12 executives. The compensation director (judge) has asked you to recommend how to review pay practices after a complaint.
+
+A group of female project coordinators has said that they are paid about 11 percent less than male colleagues who have the same job. The company's pay decisions have been made by individual managers without a written structure. At the same time, the company's chief executive has a pay package that includes a bonus of $1.4 million, which has been criticized by employees and a local newspaper. A competitor has recently raised wages by 8 percent to attract workers.
+
+The company must follow laws on pay and benefits, including overtime for some employees who have been classified as exempt. The compensation director has also heard that some employees are required to work off the clock.
+
+The director has a budget of $500,000 for adjustments and wants a fair and defensible approach.
+
+The compensation director (judge) wants a review that meets the law and builds trust. The recommendation should include:
+- How to comply with compensation and benefit laws and check classifications
+- How to analyze pay data for differences between groups and benchmark total rewards against others
+- The nature of executive compensation and the questions it raises
+- How to address emerging compensation issues and respond to the complaint
+
+You will present your recommendation to the compensation director (judge) in a role-play to take place in the director's office. The compensation director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the compensation director's (judge's) questions, the compensation director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you test whether the 11 percent difference is justified?
+- How would you respond to the criticism of the executive bonus?
+- What would you do about employees who say they work off the clock?
+HOOK: A builder's women project coordinators say they earn 11 percent less than men in the same job.
+
+=== icdc | vice president of labor relations at GREAT LAKES STEEL
+PIS:
+- HR:452
+- BL:119
+- HR:453
+- HR:454
+- HR:450
+SITUATION:
+You are to assume the role of labor relations advisors for GREAT LAKES STEEL, a company with 1,900 employees at two plants, 70 percent of whom belong to a union. The vice president of labor relations (judge) has asked you to recommend how to respond to a dispute that could lead to a strike.
+
+The union contract expires in 60 days. Negotiations have stalled over wages, a proposal to change health benefits and the company's plan to close one of the plants' units and move 140 jobs. The union has filed a complaint that a supervisor threatened workers who attended a union meeting, and the company has learned that a manager removed union flyers from a break room.
+
+The company is also considering layoffs if the units close, and it has not decided what help to offer to the employees who would lose their jobs. A strike would cost about $2.6 million a day in lost production.
+
+The vice president wants to avoid a strike, respect the law and treat employees fairly.
+
+The vice president of labor relations (judge) wants an approach that is lawful and practical. The recommendation should include:
+- The labor-relations issues in the dispute and how to approach negotiations
+- What unfair labor practices are and how to respond to the union's complaint
+- The out-placement procedures and activities the company should offer to employees affected by the closure
+- How to document issues and assess whether employee-relations efforts are working
+
+You will present your recommendation to the vice president of labor relations (judge) in a role-play to take place in the executive office. The vice president of labor relations (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the vice president's (judge's) questions, the vice president of labor relations (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should the company do about the supervisor's threat and the removed flyers?
+- Which issue would you try to settle first to avoid a strike?
+- What help would you offer the 140 employees who might lose their jobs?
+HOOK: A steel company's union contract ends in 60 days and a supervisor is accused of threatening workers.
+
+=== icdc | director of global mobility at NORTHERN SKY ENGINEERING
+PIS:
+- HR:433
+- HR:434
+- HR:435
+- HR:432
+- HR:543
+SITUATION:
+You are to assume the role of global mobility consultants for NORTHERN SKY ENGINEERING, a company with 4,200 employees that is opening offices in three countries. The director of global mobility (judge) has asked you to recommend how to manage employees who are moved from one country to another.
+
+NORTHERN SKY ENGINEERING plans to send 45 employees abroad for two to three years and to hire local employees in each new location. A previous assignment failed when an engineer returned early because his spouse could not work and his children struggled at a new school. Employees who came back from earlier assignments said that no one knew how to use their new skills, and several left within a year.
+
+The cost of an assignment is about three times the employee's salary. The company has no standard relocation practice, and managers make offers individually, which has led to complaints about fairness. Employment contracts differ among the countries and do not address what happens if the assignment ends early.
+
+The director has $3 million for the first year and would like to attract skilled people and keep them.
+
+The director of global mobility (judge) wants a program that is fair and sustainable. The recommendation should include:
+- Standard relocation practices and how to assist employees with moving
+- The nature of expatriation and repatriation and the issues in each
+- How employment contracts should address length, benefits and early termination
+- Talent management issues for employees who return and for those hired locally
+
+You will present your recommendation to the director of global mobility (judge) in a role-play to take place in the director's office. The director of global mobility (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of global mobility (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What support would you offer the families of employees who relocate?
+- How would you use the skills of employees who come back?
+- What should every assignment contract say about ending early?
+HOOK: An engineering firm sends 45 employees abroad at triple their salary cost and lost one when his family struggled.
+
+=== icdc | director of corporate security of CENTRAL STATES BANCORP
+PIS:
+- OP:223
+- OP:317
+- OP:318
+- OP:320
+- OP:214
+SITUATION:
+You are to assume the role of workplace safety consultants for CENTRAL STATES BANCORP, a bank holding company with 70 branches and 1,100 employees. The director of corporate security (judge) has asked you to recommend how to prevent workplace violence and prepare for emergencies.
+
+A former employee came to a branch last month and shouted at a manager about being laid off, and staff felt threatened. Two other incidents involved customers who threatened tellers. A review found that no branch had a written response plan, and that employees do not know whom to call when they feel unsafe. Some employees have said that they were afraid to report a coworker who made violent statements.
+
+The company has an employee assistance program, but only 4 percent of employees have used it. The director's budget is $400,000, and the board has asked for a plan in 60 days that includes security improvements and training.
+
+Managers are also concerned that increased security could make branches feel unwelcoming to customers.
+
+The director of corporate security (judge) wants a plan that protects employees and customers. The recommendation should include:
+- How to identify potential workplace violence concerns and signs to watch for
+- How to recommend an emergency response plan and an incident response plan
+- How to recommend a security plan for a bank branch that balances safety and service
+- How to use the employee assistance program and encourage employees to speak up
+
+You will present your recommendation to the director of corporate security (judge) in a role-play to take place in the director's office. The director of corporate security (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of corporate security (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you tell employees who are afraid to report a coworker?
+- Which security measure would you install first?
+- Why do so few employees use the assistance program, and how would you change it?
+HOOK: A bank's laid-off employee shouted at a manager and no branch had a written response plan.
