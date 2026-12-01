@@ -41,13 +41,14 @@ import { ONBOARDING_SCENARIO } from "./onboardingData";
 import { PreSessionScreen } from "./onboarding";
 import { AuthModal, useAuth } from "./auth";
 import { AccountSettings } from "./account";
-import { adminListChapters, adminSetChapterStatus, clearSamples, confirmScenarioSeen, fetchUsage, getMessages, getMyPlan, getPosts, getProgress, getRoster, getSession, getSessions, getThreads, markStudy, messagesKey, myCourseOrNull, planKey, saveSession, scoreVideo, seedSamples, type AdminChapter, type ChapterPost, type SaveSessionBody, type SessionDetail } from "./progress";
+import { adminListChapters, adminSetChapterStatus, clearSamples, confirmScenarioSeen, fetchUsage, getMessages, getMyPlan, getPosts, getProgress, getRoster, getSession, getSessions, getThreads, markStudy, messagesKey, myCourseOrNull, planKey, reportPlanTask, saveSession, scoreVideo, seedSamples, type AdminChapter, type ChapterPost, type PlanTask, type SaveSessionBody, type SessionDetail } from "./progress";
 import { prefetch, setCacheScope, useCached } from "./cache";
 import { ChapterTab, NameModal, unreadTotal, useMe } from "./chapter";
 import { CAN_CAPTURE_VIDEO, GazeAnchor, VideoIndicator, VideoOptIn, VideoPanel, useFrameSampler, type VideoGate } from "./video";
 import { HomePage } from "./home";
 import { Flashcards } from "./flashcards";
 import { MasteryBlitz } from "./blitz";
+import { TaskClock, type Sitting } from "./taskClock";
 import { KnowledgeCheck, type Scope as QuizScope } from "./quiz";
 import { StudyTab } from "./studytab";
 import { DiagnosticModal, useDiagnostic } from "./diagnostic";
@@ -483,6 +484,24 @@ export default function App() {
   // true of Blitz results too, not just flips.
   const [studyEpoch, setStudyEpoch] = useState(0);
   const endStudy = () => setStudyEpoch((n) => n + 1);
+  // A sitting on a study-plan task: its clock runs over the flashcards or Blitz
+  // opened from it, and is reported when that screen closes.
+  const [sitting, setSitting] = useState<Sitting | null>(null);
+  // Cards to Blitz once the student has re-read terms they set aside twice.
+  const [blitzAfterCards, setBlitzAfterCards] = useState<Term[] | null>(null);
+  function openSitting(task?: PlanTask) {
+    setSitting(task ? { task, seconds: 0, results: [] } : null);
+  }
+  async function closeStudy() {
+    const done = sitting;
+    setSitting(null);
+    if (done && (done.seconds > 0 || done.results.length)) {
+      // Best effort: a failed report only means the clock didn't move.
+      await reportPlanTask({ task_id: done.task.id, seconds: Math.min(done.seconds, 3600), results: done.results })
+        .catch(() => {});
+    }
+    endStudy();
+  }
   const flags = useFlags(authUser?.id ?? null);
 
   // Refresh the allowance when auth settles and after each completed session, so
@@ -1391,10 +1410,23 @@ export default function App() {
           startId={flashcard.startId}
           title={flashcard.title}
           flags={flags}
-          onClose={() => { setFlashcard(null); endStudy(); }}
+          onClose={() => {
+            setFlashcard(null);
+            if (blitzAfterCards) {
+              setBlitzCards(blitzAfterCards);
+              setBlitzAfterCards(null);
+            } else void closeStudy();
+          }}
         />
       )}
-      {blitzCards && <MasteryBlitz cards={blitzCards} onClose={() => { setBlitzCards(null); endStudy(); }} />}
+      {blitzCards && (
+        <MasteryBlitz
+          cards={blitzCards}
+          onResults={(results) => sitting?.results.push(...results.map((r) => ({ term_id: r.term_id, verdict: r.verdict })))}
+          onClose={() => { setBlitzCards(null); void closeStudy(); }}
+        />
+      )}
+      {sitting && (flashcard || blitzCards) && <TaskClock sitting={sitting} />}
       {diagnosticOpen && (
         <DiagnosticModal
           authed={!!authUser}
@@ -1521,8 +1553,15 @@ export default function App() {
             // Following a public deck link means "show me THIS deck", which is the
             // browser, whatever mode was last remembered.
             initialMode={handoffDeck ? "domains" : undefined}
-            onStudy={(cards, startId, title) => setFlashcard({ cards, startId, title })}
-            onBlitz={(cards, title) => startBlitz(cards, { from: "course", unit: title })}
+            onStudy={(cards, startId, title, task) => { openSitting(task); setFlashcard({ cards, startId, title }); }}
+            onBlitz={(cards, title, task) => {
+              openSitting(task);
+              const reread = cards.filter((c) => task?.reteach_ids?.includes(c.id));
+              if (reread.length) {
+                setBlitzAfterCards(cards);
+                setFlashcard({ cards: reread, title: "Read these before the Blitz" });
+              } else startBlitz(cards, { from: "course", unit: title });
+            }}
             onQuiz={(cards, title, opts) => startQuiz(cards, title, opts)}
             onPractice={(name) => (name ? practiceCriterion(name) : enterPractice())}
             onSignup={() => openAuth("signup", "Create a free account to save your study plan and track it day by day.")}

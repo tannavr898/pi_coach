@@ -310,7 +310,7 @@ export type PlanInputs = {
   goal: PlanGoal;
 };
 
-export type PlanTaskKind = "learn" | "weak" | "review" | "roleplay" | "mock" | "quiz" | "live";
+export type PlanTaskKind = "learn" | "weak" | "retry" | "review" | "roleplay" | "mock" | "quiz" | "live";
 export type PlanTask = {
   id: string;
   kind: PlanTaskKind;
@@ -326,6 +326,13 @@ export type PlanTask = {
   progress_done: number;
   progress_total: number;
   seen: number;
+  // The soft clock and set-aside state (see taskClock.tsx).
+  spent_seconds?: number;
+  deferred_ids?: string[];
+  reteach_ids?: string[];
+  stuck_ids?: string[];
+  time_up?: boolean;
+  can_set_aside?: boolean;
 };
 
 export type PlanPhase = "learn" | "sharpen" | "taper" | "competition" | "done";
@@ -390,6 +397,25 @@ function localDayQuery(): string {
   const pad = (n: number) => String(n).padStart(2, "0");
   const local = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
   return `local_date=${local}&tz_offset=${d.getTimezoneOffset()}`;
+}
+
+export type PlanTaskResult = { term_id: string; verdict: "correct" | "partial" | "missed" };
+
+// Report a study sitting on one of today's tasks, and optionally save its
+// unfinished terms for the next study day ("all" needs the clock to have run out,
+// "stuck" saves only the terms missed twice).
+export async function reportPlanTask(body: {
+  task_id: string;
+  seconds?: number;
+  results?: PlanTaskResult[];
+  set_aside?: "" | "all" | "stuck";
+}): Promise<boolean> {
+  const r = await authFetch<{ ok: boolean }>(`/api/plan/task?${localDayQuery()}`, {
+    method: "POST",
+    body: JSON.stringify(body),
+  });
+  invalidate("/api/plan");
+  return r.ok;
 }
 
 // Anyone can preview: seeing your season laid out is the pitch for saving it.

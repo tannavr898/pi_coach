@@ -393,3 +393,171 @@ def test_live_role_plays_survive_the_response_model():
     assert r.status_code == 200, r.text
     assert r.json()["live_target"] >= 6
     assert any(t["kind"] == "live" for d in r.json()["days"] for t in d["tasks"])
+
+
+# --- task clock and second tries ------------------------------------------------
+
+
+def _learn_task(minutes=30, day=TODAY):
+    p = plan.build_plan(inputs(minutes=minutes), {}, [], day)
+    return next(t for t in p["today"]["tasks"] if t["kind"] == "learn" and len(t["term_ids"]) > 1)
+
+
+def test_nothing_can_be_set_aside_before_the_clock_or_two_misses():
+    task = _learn_task()
+    tid = task["term_ids"][0]
+    once = plan.record_study(task, 60, [{"term_id": tid, "verdict": "missed"}])
+    assert not plan.task_status(once, {}, 0, TODAY)["can_set_aside"]
+    assert plan.set_aside(once, {}, TODAY)["deferred_ids"] == []
+
+
+def test_two_misses_set_aside_only_that_term():
+    task = _learn_task()
+    tid = task["term_ids"][0]
+    for verdict in ("missed", "partial"):
+        task = plan.record_study(task, 30, [{"term_id": tid, "verdict": verdict}])
+    status = plan.task_status(task, {}, 0, TODAY)
+    assert status["can_set_aside"] and status["stuck_ids"] == [tid] and not status["time_up"]
+    after = plan.set_aside(task, {}, TODAY)
+    assert after["deferred_ids"] == [tid]
+    assert not plan.task_status(after, {}, 0, TODAY)["done"]  # the rest still to do
+
+
+def test_time_up_sets_aside_the_unproven_terms_and_counts_the_task_done():
+    task = _learn_task()
+    proven = task["term_ids"][0]
+    prog = {proven: {"status": "known", "correct_count": 1, "last_seen": TODAY}}
+    task = plan.record_study(task, task["minutes"] * 60, [])
+    after = plan.set_aside(task, prog, TODAY)
+    assert after["deferred_ids"] == task["term_ids"][1:]
+    status = plan.task_status(after, prog, 0, TODAY)
+    assert status["done"] and status["progress_done"] == 1  # done, but not called proven
+    assert not status["can_set_aside"]
+
+
+def test_reported_seconds_are_capped_and_foreign_terms_ignored():
+    task = plan.record_study(_learn_task(), 10**9, [{"term_id": "nope", "verdict": "missed"}])
+    assert task["spent_seconds"] == plan.MAX_REPORT_SECONDS and task["misses"] == {}
+
+
+def test_set_aside_terms_lead_the_next_study_day_as_a_second_try():
+    task = _learn_task()
+    task = plan.set_aside(plan.record_study(task, task["minutes"] * 60, []), {}, TODAY)
+    prog = {t: {"status": "learning", "correct_count": 0, "last_seen": TODAY} for t in task["term_ids"]}
+    carry = plan.carry_over([task], {}, prog)
+    assert set(carry) == set(task["term_ids"]) and set(carry.values()) == {1}
+
+    tomorrow = TODAY + timedelta(days=1)
+    p = plan.build_plan(inputs(), prog, [], tomorrow, carry=carry)
+    first = p["today"]["tasks"][0]
+    assert first["kind"] == "retry" and set(first["term_ids"]) <= set(carry)
+    assert first["reteach_ids"] == []
+    assert p["today"]["planned"] <= p["today"]["budget"]
+    # second tries never take much more than half the day
+    retry_minutes = sum(t["minutes"] for t in p["today"]["tasks"] if t["kind"] == "retry")
+    assert retry_minutes <= max(plan._learn_cost(1), p["today"]["budget"] // 2)
+    # and none of those terms is also scheduled as new material
+    retried = {t for x in p["today"]["tasks"] if x["kind"] == "retry" for t in x["term_ids"]}
+    new = {t for x in p["today"]["tasks"] if x["kind"] == "learn" for t in x["term_ids"]}
+    assert not retried & new
+
+
+def test_a_second_set_aside_asks_for_a_re_read():
+    task = _learn_task()
+    tid = task["term_ids"][0]
+    p = plan.build_plan(inputs(), {}, [], TODAY + timedelta(days=1), carry={tid: 2})
+    first = p["today"]["tasks"][0]
+    assert first["kind"] == "retry" and first["reteach_ids"] == [tid]
+
+
+def test_second_tries_survive_a_rest_day():
+    rest = inputs(day_minutes=[0, 30, 30, 30, 30, 30, 30])  # Sundays off
+    sunday = TODAY + timedelta(days=6)
+    tid = _learn_task()["term_ids"][0]
+    p = plan.build_plan(rest, {}, [], sunday, carry={tid: 1})
+    stored = plan.pack_day(p["today"]["tasks"], {tid: 1})
+    tasks, carry = plan.unpack_day(stored)
+    assert carry == {tid: 1}
+    assert plan.carry_over(tasks, carry, {}) == {tid: 1}
+    monday = plan.build_plan(rest, {}, [], sunday + timedelta(days=1), carry=carry)
+    assert monday["today"]["tasks"][0]["term_ids"][0] == tid
+
+
+def test_proven_terms_drop_out_of_the_second_try_list():
+    tid = _learn_task()["term_ids"][0]
+    assert plan.carry_over([], {tid: 1}, {tid: {"status": "known"}}) == {}
+
+
+def test_frozen_today_forecasts_set_aside_terms_for_tomorrow():
+    p = plan.build_plan(inputs(), {}, [], TODAY)
+    frozen = p["today"]["tasks"]
+    i = next(i for i, t in enumerate(frozen) if t["kind"] == "learn")
+    frozen[i] = plan.set_aside(plan.record_study(frozen[i], frozen[i]["minutes"] * 60, []), {}, TODAY)
+    again = plan.build_plan(inputs(), {}, [], TODAY, frozen_today=frozen)
+    tomorrow = again["days"][1]["tasks"][0]
+    assert tomorrow["kind"] == "retry" and set(tomorrow["term_ids"]) <= set(frozen[i]["deferred_ids"])
+
+
+def test_old_snapshots_without_the_new_fields_still_load():
+    old = [{"id": "x", "kind": "learn", "term_ids": ["a"], "minutes": 7, "title": "t"}]
+    assert plan.unpack_day(old) == (old, {})
+    s = plan.task_status(old[0], {}, 0, TODAY)
+    assert not s["done"] and not s["can_set_aside"]
+
+
+def test_a_previewed_second_try_survives_the_response_model():
+    from app.schemas import PlanResponse
+
+    tid = _learn_task()["term_ids"][0]
+    built = plan.build_plan(inputs(), {}, [], TODAY, carry={tid: 1})
+    assert PlanResponse(**built, saved=True, history=[]).today.tasks[0].kind == "retry"
+
+
+def test_endpoints_carry_a_set_aside_term_to_the_next_day(monkeypatch):
+    """Load today, study past the clock, set the rest aside, then load tomorrow."""
+    from fastapi.testclient import TestClient
+
+    from app import config, db
+    from app.auth import current_user
+    from app.main import app
+
+    today = date.today()
+    row = {**inputs(), "stages": [{"name": "District", "date": (today + timedelta(days=90)).isoformat()}],
+           "today_date": None, "today_tasks": None, "history": []}
+
+    async def get_plan(_uid):
+        return dict(row)
+
+    async def upsert(_uid, fields):
+        row.update(fields)
+
+    async def nothing(*_a, **_k):
+        return []
+
+    monkeypatch.setattr(config, "has_supabase", lambda: True)
+    for name, fn in (("get_study_plan", get_plan), ("upsert_study_plan", upsert),
+                     ("list_study_progress", nothing), ("list_sessions", nothing),
+                     ("list_activity", nothing), ("list_diagnostics", nothing)):
+        monkeypatch.setattr(db, name, fn)
+    app.dependency_overrides[current_user] = lambda: {"id": "u1"}
+    try:
+        client = TestClient(app)
+        q = {"local_date": today.isoformat()}
+        first = client.get("/api/plan", params=q).json()["today"]["tasks"]
+        task = next(t for t in first if t["kind"] == "learn")
+        body = {"task_id": task["id"], "seconds": task["minutes"] * 60, "set_aside": "all",
+                "results": [{"term_id": task["term_ids"][0], "verdict": "missed"}]}
+        assert client.post("/api/plan/task", params=q, json=body).json() == {"ok": True}
+        again = client.get("/api/plan", params=q).json()["today"]["tasks"]
+        mine = next(t for t in again if t["id"] == task["id"])
+        assert mine["done"] and mine["deferred_ids"] == task["term_ids"]
+
+        tomorrow = {"local_date": (today + timedelta(days=1)).isoformat()}
+        nxt = client.get("/api/plan", params=tomorrow).json()
+        lead = nxt["today"]["tasks"][0]
+        assert lead["kind"] == "retry" and set(lead["term_ids"]) <= set(task["term_ids"])
+        assert nxt["history"][-1]["done"] >= 1  # the set-aside task counted
+        # yesterday's list can no longer be changed
+        assert client.post("/api/plan/task", params=q, json=body).json() == {"ok": False}
+    finally:
+        app.dependency_overrides.pop(current_user, None)
