@@ -1,0 +1,289 @@
+=== district | founder of ROLLING FORK FOOD TRUCK
+PIS:
+- PR:001
+- PR:002
+- PR:003
+- PR:007
+- PR:247
+SITUATION:
+You are to assume the role of marketing manager for ROLLING FORK FOOD TRUCK, a new business that sells gourmet grilled cheese sandwiches from a truck in a mid-sized city. The founder (judge) has asked you to recommend how to promote the business during its first three months.
+
+ROLLING FORK FOOD TRUCK opened five weeks ago and serves about 70 customers on a typical weekday and 140 on weekends. The founder has invested $48,000 in the truck, equipment and permits and needs to reach 180 customers a day to cover costs. The truck parks at an office park at lunch and near a brewery on weekends, and its social media pages have 310 followers.
+
+Competing food trucks have established followings, and one has a well-known logo painted across its truck. Customers who tried the sandwiches say that they are excellent, but many did not know the truck's schedule. The founder has $2,500 for promotion and little time, since the truck is open six days a week.
+
+The founder is also concerned about the promotional mix, since the company's sandwiches are priced at $11, which is higher than other lunch options nearby.
+
+The founder (judge) wants a promotion plan that builds a following quickly. The recommendation should include:
+- The role of promotion as a marketing function for a new business and the types of promotion to use
+- The elements of the promotional mix and how to combine them within the budget
+- Which advertising media to use and why, including how to share the truck's schedule
+- How to use word-of-mouth channels to turn first-time customers into promoters
+
+You will present your recommendation to the founder (judge) in a role-play to take place at the truck. The founder (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the founder's (judge's) questions, the founder (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you make sure customers always know where the truck will be?
+- What would you do to justify the higher price?
+- Which promotion would you spend on first, and why?
+HOOK: A new food truck needs 180 customers a day and has 310 followers and $2,500.
+
+=== district | founder of NIGHTLIGHT CANDLE CLUB
+PIS:
+- PI:001
+- PI:002
+- SE:017
+- IM:010
+- IM:012
+SITUATION:
+You are to assume the role of business development lead for NIGHTLIGHT CANDLE CLUB, a start-up that plans to sell a monthly subscription of hand-poured candles. The founder (judge) has asked you to recommend how to research the market and set a price before launching.
+
+The founder has made 400 candles in her kitchen and sold them at craft fairs for $18 each. She wants to launch a subscription of two candles a month for $34 but does not know whether customers would pay that much or what scents they would want. The cost of materials, packaging and shipping is $14 per month for each subscriber, and the founder expects to spend 12 hours a week on production.
+
+The founder has limited time and $1,800 for the launch. A friend has said that competitors sell similar subscriptions for $26 to $45, while another has suggested a lower price to attract subscribers early. The founder believes that selling is mostly about telling people about the product.
+
+The founder wants to learn what customers need and how to price the subscription fairly.
+
+The founder (judge) wants a recommendation that uses evidence. The recommendation should include:
+- The need for marketing data and how the founder can find out what customers want
+- The nature of marketing research that fits a business with a small budget
+- The nature and scope of the pricing function and the factors that affect the subscription price
+- The selling function and how to present the subscription to customers
+
+You will present your recommendation to the founder (judge) in a role-play to take place at the founder's kitchen workshop. The founder (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the founder's (judge's) questions, the founder (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What is the monthly profit on each subscriber at $34?
+- What is a low-cost way to learn whether customers would pay $34?
+- How would you answer a customer who says the price is too high?
+HOOK: A candle maker wants to launch a $34 subscription and has not yet asked a single customer.
+
+=== district | owner of NORTHFIELD CABINET WORKS
+PIS:
+- OP:303
+- OP:477
+- OP:327
+- OP:474
+- OP:475
+SITUATION:
+You are to assume the role of operations analyst for NORTHFIELD CABINET WORKS, a family business with 18 employees that makes custom kitchen cabinets for builders. The owner (judge) has asked you to recommend how to analyze the business's processes and supply chain after a year of late orders.
+
+NORTHFIELD CABINET WORKS delivered 31 percent of its orders late last year, compared with 12 percent the year before. Customers have reported that cabinets arrived with the wrong hinges or colors, and two builders have switched to a competitor. The owner believes that suppliers are the cause, because the price of lumber has changed often and a hardware supplier changed its delivery date three times.
+
+Orders are written by hand and passed from sales to the shop, where employees often ask questions that delay production. The owner recently bought new equipment that has not improved speed. A sales employee has suggested keeping more lumber on hand, but that would require cash that the company needs for payroll.
+
+The owner has heard the term business process thinking but is not sure what it means.
+
+The owner (judge) wants a diagnosis before the next purchase. The recommendation should include:
+- The nature of business analysis and how it applies to the late orders
+- Business process thinking and the factors that influence how a process works
+- The causes of business process change and when a business should change a process
+- The impact of the supply chain on the business and how to manage supply chain relationships
+
+You will present your recommendation to the owner (judge) in a role-play to take place at the shop. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you map first to find where the delays begin?
+- Should the company buy more lumber? Why or why not?
+- What would you ask the hardware supplier that changed delivery dates?
+HOOK: A cabinet maker's late orders jumped from 12 to 31 percent and two builders have left.
+
+=== district | co-owner of HARVEST HOUSE BAKERY
+PIS:
+- FI:541
+- PD:213
+- PD:302
+- PD:214
+- QM:001
+SITUATION:
+You are to assume the role of business advisor for HARVEST HOUSE BAKERY, a family-owned bakery that has grown from one shop to three in four years. The co-owner (judge) has asked you to recommend how to manage cash and organize the business as it grows.
+
+HARVEST HOUSE BAKERY earns $1.6 million a year, but the owners say they are always short of cash. The cash flow statement shows that the bakery is profitable but spent $240,000 last year on a new oven, a van and a lease for the third shop. The co-owners are two siblings who disagree on decisions, and a cousin who manages one shop has begun making purchases without telling them.
+
+The owners have never written down who is responsible for what, and employees receive instructions from three different people. A customer complained that cakes from the new shop are not as good as those from the original shop. The co-owners want the quality to be the same in all shops and to reduce disagreement.
+
+A banker has said that the bakery would qualify for a loan only if it can show clear management and records.
+
+The co-owner (judge) wants practical steps. The recommendation should include:
+- How to read the cash flow statement and why profitable businesses can run short of cash
+- The importance of governance and the components of a well-governed family business
+- The factors that affect the way the bakery is governed and the employee's role in meeting governance objectives
+- The nature of quality management and how to keep quality the same in all three shops
+
+You will present your recommendation to the co-owner (judge) in a role-play to take place at the original shop. The co-owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the co-owner's (judge's) questions, the co-owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why is a profitable bakery short of cash?
+- Who should have the authority to approve purchases, and why?
+- How would you make cakes from all three shops equally good?
+HOOK: A family bakery with three shops is profitable and still always short of cash.
+
+=== state | founder of PULSE HEALTH APP
+PIS:
+- PM:129
+- PM:204
+- PM:136
+- PM:138
+- PM:003
+SITUATION:
+You are to assume the role of product strategist for PULSE HEALTH APP, a start-up with six employees that has built a mobile app to help people track sleep and stress. The founder (judge) has asked you to recommend how to test and improve the product before spending money on advertising.
+
+PULSE HEALTH APP has been downloaded 14,000 times, but only 9 percent of users open it after two weeks. Surveys show that users like the idea but find the setup confusing, and the free version lacks features that a paid version offers at $6 a month. The company has $140,000 left, and the founder has been offered a partnership with a employer wellness program that would put the app in front of 20,000 workers.
+
+The founder disagrees with a developer who wants to add several new features and believes that the company should instead fix the problems that users mention. The company has not set up a way to learn from customers on a regular basis, and the product mix has a free plan, a paid plan and a corporate plan that no one has used.
+
+The founder must decide how to use the money over the next six months.
+
+The founder (judge) wants a plan that improves the product and uses the funds well. The recommendation should include:
+- How to determine the feasibility of product ideas and what to test before building
+- How to adjust the idea so that it becomes a product that works for users
+- How to create processes for ongoing identification of opportunities from user behavior
+- How to evaluate the customer experience and plan the product mix
+
+You will present your recommendation to the founder (judge) in a role-play to take place in the start-up's office. The founder (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the founder's (judge's) questions, the founder (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which problem would you fix first, the confusing setup or the missing features?
+- Should the company accept the employer wellness partnership now? Why or why not?
+- How would you find out why 91 percent of users stop using the app?
+HOOK: A health app has 14,000 downloads and only 9 percent of users still open it after two weeks.
+
+=== state | owner of SPOKE & CHAIN BICYCLE REPAIR
+PIS:
+- MP:009
+- MP:010
+- MP:012
+- MP:004
+- MP:005
+SITUATION:
+You are to assume the role of market analyst for SPOKE & CHAIN BICYCLE REPAIR, a shop that repairs and sells bicycles in a city of 220,000 people. The owner (judge) has asked you to recommend how to choose which customers to focus on over the next year.
+
+SPOKE & CHAIN BICYCLE REPAIR earns $410,000 a year, mostly from repairs, with a small amount from used bike sales. A new store of a national chain has opened four miles away and offers lower prices on new bikes and fast repairs on weekends. Several of the owner's regular customers have said they are shopping there.
+
+The owner has noticed that three groups visit the shop: college students who need low-cost repairs, commuters who want quick service and a smaller group of serious riders who spend $800 or more a year. The city has begun building protected bike lanes, and an electric bike company has opened a showroom nearby.
+
+The owner can invest $25,000 in one direction, such as electric bike service, a mobile repair van or a shop for students, and wants evidence for the choice.
+
+The owner (judge) wants a decision based on analysis. The recommendation should include:
+- A market analysis that estimates the market's size and growth, including the effect of the new bike lanes
+- A SWOT analysis for the shop
+- A competitive analysis of the national chain and the electric bike showroom
+- Market segments, the target market to select and a recommendation on the $25,000
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the shop. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which of the three customer groups would you focus on, and why?
+- What can a small shop offer that the national chain cannot?
+- How would you test the idea of an electric bike service before spending the whole $25,000?
+HOOK: A bike shop's customers drift to a national chain while bike lanes and e-bikes change its market.
+
+=== state | co-founder of ROOTED GREENS
+PIS:
+- FI:339
+- FI:340
+- FI:334
+- FI:335
+- FI:542
+SITUATION:
+You are to assume the role of financial advisor for ROOTED GREENS, a company that grows lettuce and herbs in indoor farms and sells them to restaurants and grocery stores. The co-founder (judge) has asked you to recommend how to finance the company's growth and read its financial statements.
+
+ROOTED GREENS has revenue of $1.2 million and a loss of $140,000. The company wants to build a second farm for $900,000 that would double its output. The co-founder is considering three sources of money: a bank loan at 9 percent that requires collateral, an investor who wants 30 percent ownership and a grant of $150,000 that must be matched.
+
+The company's financial statements show that gross margin has risen but that its energy bill has doubled in two years. The accountant has noted that inventory is recorded at cost even though lettuce spoils in ten days. The co-founder has also heard that a large grocery chain would buy all of the second farm's output at a fixed price.
+
+The co-founder wants to understand the numbers well enough to choose.
+
+The co-founder (judge) wants clear advice. The recommendation should include:
+- The financial needs of the business and the factors to consider in choosing a source of financing
+- The types of financial statement analysis that apply to this company and their limitations
+- How to spot problems in the statements, including those related to energy and spoilage
+- How to monitor profitability and which financing option you recommend
+
+You will present your recommendation to the co-founder (judge) in a role-play to take place in the company's office. The co-founder (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the co-founder's (judge's) questions, the co-founder (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which of the three sources of financing would you choose, and why?
+- What problem do the energy costs create for the second farm?
+- How reliable is the grocery chain's promise to buy all of the output?
+HOOK: An indoor farm with a $140,000 loss weighs a $900,000 expansion and three ways to pay for it.
+
+=== icdc | founder of SKYBRIDGE DRONE SERVICES
+PIS:
+- RM:094
+- RM:056
+- RM:059
+- RM:045
+- RM:044
+SITUATION:
+You are to assume the role of risk consultant for SKYBRIDGE DRONE SERVICES, a company with 24 employees that uses drones to inspect roofs, cell towers and farms. The founder (judge) has asked you to recommend how to assess and manage the business's risks as it grows.
+
+SKYBRIDGE DRONE SERVICES earns $3.1 million a year and has contracts with 40 customers, including two utility companies that provide 45 percent of its revenue. A drone recently crashed into a customer's greenhouse and caused $22,000 in damage that the company's insurance did not fully cover. A regulation about flights over people is expected to change, and the company's pilots use drones that depend on a single manufacturer.
+
+The founder has been offered a large contract with a company that wants inspections of power lines at night, which is more dangerous and would require special permits. The founder is aware that taking on this contract would increase revenue by 60 percent but would also raise the chance of an accident.
+
+The founder wants a risk program that supports growth and has asked how to decide which risks to accept.
+
+The founder (judge) wants a program that can be put in place within 90 days. The recommendation should include:
+- How to identify business risks and ways to assess the risks that matter most
+- The relationship between risk and reward and how it applies to the night-inspection contract
+- How to develop a risk management program with owners and measures for each risk
+- How to assess risks across the whole business, including customer concentration and supplier dependence
+
+You will present your recommendation to the founder (judge) in a role-play to take place in the company's office. The founder (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the founder's (judge's) questions, the founder (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the company accept the night-inspection contract? Why or why not?
+- Which of the company's risks would you address first?
+- How would you reduce the company's reliance on the two utility customers?
+HOOK: A drone company's two utility customers make up 45 percent of revenue and a night contract adds risk.
+
+=== icdc | founder of COASTAL CRAFT SPIRITS
+PIS:
+- CM:009
+- CM:010
+- CM:011
+- PM:272
+- PM:209
+SITUATION:
+You are to assume the role of distribution and brand consultant for COASTAL CRAFT SPIRITS, a distillery with 14 employees that makes rum and gin. The founder (judge) has asked you to recommend how to select distribution channels and build the brand beyond the local market.
+
+COASTAL CRAFT SPIRITS sells 70 percent of its bottles in its tasting room and at local stores, and the rest through two distributors in other states. The founder is deciding between three paths: signing with a large national distributor that would require a lower price and exclusive rights, selling directly to customers online where the law allows or opening a second tasting room in a tourist city.
+
+The brand is known for its story of using local ingredients and a recipe from the founder's grandfather. A large competitor has recently launched a "craft style" gin in a similar bottle, and customers cannot always tell the two apart. The founder has noticed that the two distributors in other states promote the products differently, and one has stopped placing orders.
+
+The founder wants growth that does not weaken the brand and has $300,000 to invest.
+
+The founder (judge) wants a channel and brand strategy that fits the company. The recommendation should include:
+- The nature of channel strategies for a small producer and how to select channels of distribution
+- How to evaluate channel members, including the distributor that stopped ordering
+- The company's unique selling proposition and how it differs from the competitor's lookalike
+- How to build the brand as the company grows
+
+You will present your recommendation to the founder (judge) in a role-play to take place at the distillery. The founder (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the founder's (judge's) questions, the founder (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which of the three paths would you choose, and why?
+- How would you decide whether to keep the distributor that stopped ordering?
+- What would you do about the competitor's lookalike gin?
+HOOK: A craft distillery weighs a national distributor against going direct while a rival copies its bottle.
+
+=== icdc | founder of BRIGHT STEPS LEARNING
+PIS:
+- MP:014
+- MP:015
+- MP:018
+- MP:020
+- MP:021
+SITUATION:
+You are to assume the role of marketing planner for BRIGHT STEPS LEARNING, a company that provides after-school tutoring in four locations and online. The founder (judge) has asked you to develop a marketing plan for the next year.
+
+BRIGHT STEPS LEARNING has 520 students and earns $1.4 million a year. The founder wants to reach 800 students and $2.1 million in revenue and has a marketing budget of $140,000. A recent survey showed that parents find the company through friends, and that the main reason they leave is that their child's goals were met or that the schedule did not fit. Competition is increasing from online tutoring companies that charge $15 less an hour.
+
+The company has no marketing plan and has measured only how many students enroll each month. The founder believes that enrollment is higher in the fall and in January and lower in summer, but the data have not been used to forecast sales.
+
+The founder has been asked by a lender whether the plan connects marketing results to financial goals. The lender has also said that it will review the plan again in six months, so the founder needs targets that can be checked at that point and revised if the results fall short.
+
+The founder (judge) wants a plan the lender can believe. The recommendation should include:
+- A forecast of sales for the marketing plan, including seasonal swings
+- Marketing goals and objectives that are specific and measurable
+- The marketing plan with strategies, a budget and a timeline
+- How performance measures will be linked to financial results
+
+You will present your recommendation to the founder (judge) in a role-play to take place in the company's office. The founder (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the founder's (judge's) questions, the founder (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What marketing goal would you set for the first quarter?
+- How would you show the lender that marketing results lead to revenue?
+- How would you respond to online tutoring companies that charge $15 less an hour?
+HOOK: A tutoring company wants to grow from 520 to 800 students with $140,000 and a lender watching.

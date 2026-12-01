@@ -136,6 +136,12 @@ def build(only: list[str]) -> None:
                 "hook": s["hook"],
                 "words": words,
             })
+            if len(s["hook"].split()) > 20:
+                print(f"  !! {eid}#{n} hook is {len(s['hook'].split())} words (max 20)")
+                bad += 1
+            if words < 300 and ev["kind"] != "principles":
+                print(f"  !! {eid}#{n} situation is {words} words (series need 300+)")
+                bad += 1
             for ch in ("—", "–"):
                 if ch in s["situation"] or any(ch in q for q in s["questions"]):
                     print(f"  !! {eid}#{n} contains a dash character")

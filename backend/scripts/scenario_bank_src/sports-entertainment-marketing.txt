@@ -1,0 +1,289 @@
+=== district | general manager of RIVERCITY RAPIDS
+PIS:
+- PI:001
+- PI:002
+- PI:015
+- PI:017
+- PI:016
+SITUATION:
+You are to assume the role of ticket operations coordinator for the RIVERCITY RAPIDS, a minor league baseball team that plays 70 home games a season in a stadium with 8,500 seats. The general manager (judge) has asked you to recommend how the team should price tickets for next season.
+
+The team averaged 3,900 fans per game last year, and weekday games filled less than a third of the seats. The team currently charges $14 for all seats on every night. Competing entertainment options include a minor league hockey team and a movie theater that offers $6 tickets on Tuesdays.
+
+The general manager is considering variable pricing, with higher prices for weekends and fireworks nights and lower prices for weekday games. A concern is that fans may think the team is raising prices unfairly. The team has also heard that a ticket reseller has been selling its tickets online for twice the face value, and the manager has asked whether this is allowed.
+
+The team's ticket system is old, and changing prices requires the staff to edit each game by hand.
+
+The general manager (judge) wants a pricing plan that fills more seats and earns more revenue. The recommendation should include:
+- The factors that should shape ticket prices for different games and seats
+- Whether to use variable pricing and how to explain it to fans
+- The legal and ethical considerations of pricing and reselling tickets
+- How technology could help the team set and change prices
+
+You will present your recommendation to the general manager (judge) in a role-play to take place in the team's office. The general manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the general manager's (judge's) questions, the general manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What price would you set for a Tuesday game, and why?
+- How would you respond to fans who say variable pricing is unfair?
+- What would you do about the reseller selling tickets at twice the price?
+HOOK: A minor league team charges $14 every night and fills less than a third of its seats on weekdays.
+
+=== district | promotions manager of SUMMIT CITY SKATE PARK
+PIS:
+- PR:001
+- PR:002
+- PR:003
+- PR:249
+- PR:247
+SITUATION:
+You are to assume the role of marketing assistant for SUMMIT CITY SKATE PARK, an indoor skate park and event space that hosts competitions, lessons and birthday parties. The promotions manager (judge) has asked you to recommend how to promote the park's new weekend competition series.
+
+The competition series begins in five weeks and will include eight events, each with a $15 entry fee and prizes from local shops. The park has room for 300 spectators at each event. Last year's only competition drew 90 people, most of whom were already regulars. The park has a promotion budget of $3,000 and five employees who are willing to help.
+
+The park's customers are mostly between 10 and 25 years old, and many of them find out about events through friends and short videos. The park has a small email list and a sign at its entrance. A competing park across town has begun offering free lessons on Saturdays.
+
+The promotions manager wants a plan that brings in new visitors and not only regulars.
+
+The promotions manager (judge) wants a plan that fits the budget. The recommendation should include:
+- The role of promotion in building attendance and the types of promotion to use
+- The elements of the promotional mix that suit this audience
+- Communication channels that can be used for sales promotion, such as offers and giveaways
+- How the park can use word of mouth to spread the news
+
+You will present your recommendation to the promotions manager (judge) in a role-play to take place in the park's office. The promotions manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the promotions manager's (judge's) questions, the promotions manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you attract people who have never visited the park?
+- How could the park use the local shops that provide the prizes?
+- Which promotion would you test first, and what would success look like?
+HOOK: A skate park's only competition drew 90 people, almost all regulars, and rivals now offer free lessons.
+
+=== district | operations manager of ARENA ONE
+PIS:
+- SE:076
+- SE:017
+- SE:048
+- CR:009
+- CR:010
+SITUATION:
+You are to assume the role of guest services supervisor for ARENA ONE, an indoor arena that hosts basketball games, concerts and family shows for up to 14,000 guests. The operations manager (judge) has asked you to recommend how to improve customer service on event nights.
+
+ARENA ONE has received an increasing number of complaints in surveys, including long lines at food stands, confusion about seat locations and a few angry exchanges between guests and employees. After a recent concert, one guest wrote that she was ignored for 20 minutes when she asked about a seating problem. The arena employs about 350 part-time workers on event nights, many of whom are teenagers and college students.
+
+Guest services staff have said that they do not know what they are allowed to do for a guest, such as offering a seat change or a refund, and that they fear being blamed if they make the wrong choice. The arena also sells upgrades and food, and employees are encouraged to suggest them.
+
+The operations manager is also aware that the arena's reputation affects how many tickets it can sell, and a major tour will visit next month.
+
+The operations manager (judge) wants a plan that treats guests well on busy nights. The recommendation should include:
+- How the arena should explain customer service as part of its selling and relationships with guests
+- How employees should deal with difficult guests and respond to complaints
+- How the selling process, such as suggesting upgrades, should be done without annoying guests
+- How to give employees clear authority and training before the next big event
+
+You will present your recommendation to the operations manager (judge) in a role-play to take place in the arena's office. The operations manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the operations manager's (judge's) questions, the operations manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What decisions should part-time employees be allowed to make for guests?
+- How would you respond to the guest who waited 20 minutes?
+- When is suggesting an upgrade helpful, and when is it pushy?
+HOOK: An arena's guest who asked about a seating problem waited 20 minutes for an answer.
+
+=== district | merchandise manager of GOLDEN STATE GRIZZLIES
+PIS:
+- PM:003
+- PM:041
+- PM:021
+- PM:042
+- PM:277
+SITUATION:
+You are to assume the role of merchandise analyst for the GOLDEN STATE GRIZZLIES, a professional hockey team with a team store, an online shop and stands at the arena. The merchandise manager (judge) has asked you to recommend how to organize the team's product mix and bundles for the coming season.
+
+The team sells more than 400 items, including jerseys, hats, toys and gifts. Jerseys account for about 45 percent of revenue, and fans often say that they cost too much. Fewer than 10 percent of visitors to the team store buy anything, and many leave after looking at jerseys. Customers rarely buy items from more than one category in a visit.
+
+The team is considering bundles, such as a jersey with a hat or a family pack with a shirt for each member. It also wants to reinforce its brand, which fans describe as "tough but friendly." A new rival team in the same league has launched a bright line of casual clothing.
+
+The merchandise manager has asked for ideas that fit the brand and make it easier for fans to buy more than one item.
+
+The merchandise manager (judge) wants a plan that raises revenue per visit. The recommendation should include:
+- How the product mix should be organized and where to add or remove items
+- Which bundles to offer and the reasons they would appeal to fans
+- How the brand should guide what the team sells and how it is presented
+- How the team can identify the points where fans come into contact with the brand and improve them
+
+You will present your recommendation to the merchandise manager (judge) in a role-play to take place in the team office. The merchandise manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the merchandise manager's (judge's) questions, the merchandise manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which bundle would you test first, and with which fans?
+- How would you attract buyers who do not want an expensive jersey?
+- What would you do about the rival team's casual line?
+HOOK: A hockey team's jerseys make up 45 percent of sales and fewer than 10 percent of store visitors buy.
+
+=== state | director of fan insights at CAPITAL CITY KNIGHTS
+PIS:
+- IM:010
+- IM:282
+- IM:285
+- IM:292
+- IM:293
+SITUATION:
+You are to assume the role of market research manager for the CAPITAL CITY KNIGHTS, a professional basketball team with an arena of 17,000 seats. The director of fan insights (judge) has asked you to design a study to understand why season ticket holders are not renewing.
+
+The team has 6,200 season ticket holders, but only 71 percent renewed last year, down from 82 percent. The team's winning record was similar in both years. Some staff think the cause is price, others think it is parking and traffic, and others believe that younger fans prefer to watch games online.
+
+The team has an email list for every account holder and has attended the games of a small group of fans who volunteered to give feedback. That group has 45 people, and it is mostly older fans. The team has a budget of $25,000 and wants answers before the renewal period begins in ten weeks.
+
+The director has a rule that no research should begin before the team is clear on the problem to be solved and how the findings will be used.
+
+The director of fan insights (judge) wants research the team can trust. The recommendation should include:
+- A statement of the research problem and the issues that need to be explored
+- A sampling plan that explains who will be asked, how many and how they will be chosen
+- The method of collecting information and how to avoid the errors that could mislead the team
+- The questionnaire design and how the questions should be written and ordered
+
+You will present your recommendation to the director of fan insights (judge) in a role-play to take place in the director's office. The director of fan insights (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of fan insights (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why is the volunteer group of 45 fans not enough?
+- How would you reach fans who did not renew?
+- What would you do if the answers contradict each other?
+HOOK: A basketball team's renewals fell from 82 to 71 percent and nobody knows why.
+
+=== state | community relations director of HARBORFRONT FC
+PIS:
+- PR:315
+- PR:347
+- PR:341
+- PR:253
+- PR:252
+SITUATION:
+You are to assume the role of community relations coordinator for HARBORFRONT FC, a professional soccer club that plays in a city of 400,000 people. The community relations director (judge) has asked you to recommend how the club should be involved in the community and how to promote that involvement.
+
+HARBORFRONT FC has a stadium in an area where many neighbors say that game days create noise, traffic and litter. The club donates tickets to a few schools but has no organized program. A survey found that 48 percent of residents have a neutral or negative view of the club, and many do not know that it gives anything back.
+
+The club has $60,000 for community programs and would like to choose two or three that fit the team's strengths. Ideas from employees include youth clinics, a program to clean the neighborhood after each game and a partnership with the food bank.
+
+The director also knows that the club's audiences are different. Season ticket holders, the neighbors, the city council and the sponsors all want different things from the club.
+
+The community relations director (judge) wants activities that are genuine and noticed. The recommendation should include:
+- Why company involvement in the community matters for a sports organization
+- How to identify and propose community issues for the club's involvement
+- The types of public relations activities that suit each internal and external audience
+- How employees and players will take part in outreach and how the club will report on it
+
+You will present your recommendation to the community relations director (judge) in a role-play to take place in the club's office. The community relations director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the community relations director's (judge's) questions, the community relations director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which program would you start with, and why?
+- How would you respond to neighbors who complain about game-day noise and litter?
+- How will the club know that the community programs are working?
+HOOK: A soccer club's neighbors complain about game days while 48 percent of residents feel neutral or negative.
+
+=== state | digital director of NORTHERN LIGHTS ESPORTS
+PIS:
+- PR:100
+- PR:089
+- PR:247
+- NF:094
+- IM:374
+SITUATION:
+You are to assume the role of digital marketing manager for NORTHERN LIGHTS ESPORTS, a professional gaming organization with teams in four games and 380,000 followers. The digital director (judge) has asked you to recommend how to grow the organization's audience and revenue through digital promotion.
+
+NORTHERN LIGHTS ESPORTS earns money through sponsorships, merchandise and ticket sales for live events. Its video streams reach an average of 7,000 viewers at a time, but the sponsors want proof that the audience is growing and buying. The organization has a mailing list of 12,000 people and a mobile app that few fans use.
+
+The organization has a budget of $90,000 for the next six months. A rival has introduced a subscription that gives fans exclusive videos and early access to merchandise, and its audience has grown 30 percent. Fans of the organization say that they discover news through other fans and creators, not through the team's own posts.
+
+The digital director would like to understand how technology has changed what fans expect and how the organization's audience size should be measured and reported to sponsors.
+
+The digital director (judge) wants a plan that proves value. The recommendation should include:
+- How technology has changed marketing and what that means for the organization's promotion
+- The technology and direct channels, such as email and mobile, that should be used
+- How to use word of mouth and fan communities
+- How to measure the media audience in a way sponsors will trust
+
+You will present your recommendation to the digital director (judge) in a role-play to take place in the organization's office. The digital director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the digital director's (judge's) questions, the digital director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the organization copy the rival's subscription? Why or why not?
+- What numbers would you give sponsors, and what would you avoid showing them?
+- How would you use fan creators without losing control of the brand?
+HOOK: A gaming organization with 380,000 followers averages 7,000 live viewers and sponsors want proof.
+
+=== icdc | chief marketing officer of METRO UNITED
+PIS:
+- MP:006
+- MP:007
+- MP:008
+- MP:013
+- PR:073
+SITUATION:
+You are to assume the role of senior marketing planner for METRO UNITED, a professional basketball franchise in a large city. The chief marketing officer (judge) has asked you to develop the marketing plan for next season, which will include the opening of a new arena.
+
+METRO UNITED sold 11,200 tickets per game in its old arena, which had 12,500 seats. The new arena has 18,500 seats, and the team has set a goal of 15,500 average attendance in the first year. Ticket prices will rise by 22 percent, and the team has not yet sold half of its premium suites. A large share of the new seats are in areas with views that many fans consider poor.
+
+A recent survey of fans showed that 58 percent plan to attend the same number of games or fewer next year. The franchise has a marketing budget of $6.2 million, and three other teams in the city compete for sponsors and fans. The team's performance has been average, and its biggest star is a free agent.
+
+The chief marketing officer wants a plan that the team's owners can approve in three weeks.
+
+The chief marketing officer (judge) wants a plan that fills the arena. The recommendation should include:
+- A situation analysis that includes the market, competitors, fans and the new arena
+- A forecast of attendance and revenue and the assumptions behind it
+- The marketing plan with objectives, a budget and a timeline
+- The promotional plan and the measures that will show whether the plan is working
+
+You will present your recommendation to the chief marketing officer (judge) in a role-play to take place in the executive conference room. The chief marketing officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief marketing officer's (judge's) questions, the chief marketing officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you do if the star player leaves?
+- Which groups of fans would you target for the new seats?
+- How would you change the plan after the first month if attendance is below the goal?
+HOOK: A basketball team moves into an arena with 6,000 more seats and a 22 percent price increase.
+
+=== icdc | partnerships director of BLUE RIDGE BROADCASTING NETWORK
+PIS:
+- CM:007
+- CM:008
+- CM:021
+- CM:005
+- CM:006
+SITUATION:
+You are to assume the role of channel and partnerships manager for BLUE RIDGE BROADCASTING NETWORK, a regional television and streaming network that carries games for six college and professional teams. The partnerships director (judge) has asked you to recommend how to manage the network's relationships with teams, advertisers and distributors.
+
+BLUE RIDGE BROADCASTING NETWORK pays teams for the right to broadcast games and sells advertising during them. About 70 percent of its viewers come through cable companies, which pay a fee for each subscriber, and the rest through the network's own streaming service. Two cable companies have said that they may drop the network because of its fee, which has risen 18 percent.
+
+A national streaming company has offered to carry the games of three teams exclusively for a large payment. The teams are tempted because the offer is larger than their current agreement, but fans have said that they would not pay for another subscription. The network's own streaming service has lost viewers since the offer was announced.
+
+An advertiser has also asked for exclusive rights to a category, such as automobiles, in all broadcasts, and the network's sales team is unsure whether to agree.
+
+The partnerships director (judge) wants relationships that last. The recommendation should include:
+- How to coordinate decisions about distribution with the network's other marketing activities
+- What each partner needs and how the network should build trust with the teams, the cable companies and advertisers
+- The legal and ethical considerations of exclusive agreements and fees
+- How to respond to the streaming company's offer and to the advertiser's request
+
+You will present your recommendation to the partnerships director (judge) in a role-play to take place in the director's office. The partnerships director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the partnerships director's (judge's) questions, the partnerships director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you offer the teams to keep them from leaving?
+- How would you answer the cable companies that threaten to drop the network?
+- What conditions would you set before agreeing to the advertiser's exclusive?
+HOOK: A regional sports network faces cable companies dropping it and a streamer offering its teams exclusivity.
+
+=== icdc | data director of CORNERSTONE ARENA GROUP
+PIS:
+- IM:472
+- IM:473
+- NF:205
+- OP:429
+- IM:025
+SITUATION:
+You are to assume the role of customer data manager for CORNERSTONE ARENA GROUP, a company that operates five arenas and sells tickets, food and parking to about 3.4 million guests a year. The data director (judge) has asked you to recommend how to use guest data to personalize offers while protecting privacy.
+
+The company's ticketing system holds records for 1.9 million customers, including purchase history, seat locations and how they pay. Offers currently go to everyone on the email list, and about 1.5 percent of recipients buy. A test that offered parking and food bundles to guests who had attended three or more events produced a purchase rate of 5.8 percent. During the test, a guest complained that he was sent an offer for a family package after buying tickets for a surprise event.
+
+The company's records are stored by each arena separately, and a security review found that two systems allow every employee to see payment details. A state law will soon require clear consent before using personal data for marketing.
+
+The data director (judge) has $750,000 for the next phase.
+
+The data director (judge) wants a plan that improves sales and protects guests. The recommendation should include:
+- How guest data should be used to recommend personalized offers and when to customize in real time
+- Which analytics tools the company should use to track behavior and results
+- How to secure the marketing data and who should have access
+- How to prepare for the new consent law and communicate with guests
+
+You will present your recommendation to the data director (judge) in a role-play to take place in the director's office. The data director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the data director's (judge's) questions, the data director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What kinds of inferences about guests would you refuse to make?
+- Who should be able to see payment details, and why?
+- How would you measure whether the personalized offers are worth the cost?
+HOOK: An arena group's personalized bundles lifted purchases from 1.5 to 5.8 percent and offended a guest.

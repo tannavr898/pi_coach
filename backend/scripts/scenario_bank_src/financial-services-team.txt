@@ -1,0 +1,289 @@
+=== district | branch manager of LAKEWOOD COMMUNITY BANK
+PIS:
+- OP:277
+- OP:278
+- CR:033
+- PD:155
+- OP:279
+SITUATION:
+You are to assume the role of loan officers, working with your teammate, for LAKEWOOD COMMUNITY BANK, a bank with four branches and $620 million in assets. The branch manager (judge) has asked your team to explain how the bank should handle a loan application from a young couple who want to buy their first car.
+
+The couple, TOM and AVA, earn a combined $64,000 a year. They want to borrow $22,000 to buy a new car and have saved $3,000 for a down payment. Their credit scores are 640 and 702, and they have a credit card balance of $4,100. The bank offers three loan products with different rates and terms, and the couple has said that they are confused about the difference between them.
+
+The branch manager has noticed that new loan officers sometimes explain loan terms too quickly and focus on the monthly payment, and that applications are sometimes returned for missing documents. Last quarter, a customer complained that the bank had not explained why her interest rate was higher than the rate in an advertisement.
+
+The branch manager would like the explanation to show the process from application to decision.
+
+The branch manager (judge) wants a thorough and clear plan. The recommendation should include:
+- The steps of the loan application process and the information the bank needs
+- How the bank analyzes credit and what in the couple's situation would raise or lower the rate
+- The factors that affect loan pricing and how to interpret the loan terms for the couple
+- The nature of the loan products the bank offers and which one fits TOM and AVA
+
+Both members of the team should take part in the presentation. You will present your recommendation to the branch manager (judge) in a role-play to take place in the manager's office. The branch manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the branch manager's (judge's) questions, the branch manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you tell the couple about their credit card balance before they apply?
+- Why might the couple's rate be higher than the advertised rate?
+- Which loan would you recommend, and what are the risks?
+HOOK: A young couple wants a $22,000 car loan and cannot tell the bank's three products apart.
+
+=== district | agency owner of SAFEHARBOR INSURANCE
+PIS:
+- OP:453
+- OP:454
+- PD:336
+- PD:321
+- PD:319
+SITUATION:
+You are to assume the role of insurance advisors, working with your teammate, for SAFEHARBOR INSURANCE, an independent agency that sells auto, home and life policies. The agency owner (judge) has asked your team to recommend how to determine the insurance needs of a new client.
+
+The client, MR. BRENNAN, is 34 and has just bought a house for $310,000 with a mortgage. He is married with a one-year-old daughter, owns two cars and earns $78,000 a year, while his wife earns $34,000. He carries only the minimum liability insurance on his cars and has no life insurance. He also keeps a $9,000 collection of tools in the garage and a $15,000 motorcycle that is not covered.
+
+He has told the agency that he wants the cheapest coverage available. The agency owner has noticed that clients who buy the cheapest coverage sometimes discover gaps when they file a claim and then leave negative reviews.
+
+The agency owner would like your team to demonstrate how to interview a client, learn his situation and give advice that protects his family.
+
+The agency owner (judge) wants a needs-based approach. The recommendation should include:
+- How to interview the client and what questions to ask
+- How to determine his insurance needs and evaluate his existing coverage
+- The components of homeowners insurance and automobile insurance he should consider
+- How to explain the choice between low cost and complete coverage
+
+Both members of the team should take part in the presentation. You will present your recommendation to the agency owner (judge) in a role-play to take place in the agency's office. The agency owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the agency owner's (judge's) questions, the agency owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What three questions would you ask MR. BRENNAN first?
+- What would you say to a client who wants only the cheapest coverage?
+- Which gap in his coverage worries you the most, and why?
+HOOK: A new homeowner with a baby wants the cheapest insurance and has no life coverage.
+
+=== district | investment representative of CLEARWATER INVESTMENTS
+PIS:
+- FI:348
+- FI:349
+- FI:350
+- PD:304
+- PD:309
+SITUATION:
+You are to assume the role of investment representatives, working with your teammate, for CLEARWATER INVESTMENTS, a brokerage that serves individual investors. The investment representative's manager (judge) has asked your team to explain the basics of investing to a new client.
+
+The client, MS. PATEL, is 27 and has $12,000 in a savings account earning 0.5 percent interest. She has just started a job that offers a retirement plan, but she has not joined it. She tells you that her friends have made money in a single popular stock, and she is thinking of putting the entire amount into it. She says that she wants her money to grow but cannot afford to lose it, since she may need it for a down payment in five years.
+
+The firm requires its representatives to match investments to a client's goals and to explain risk plainly. A recent client complaint said that a representative had spoken only about returns and not about the chance of losing money.
+
+The manager would like your team to show how to help a beginner make a sensible decision.
+
+The manager (judge) wants an explanation the client can understand. The recommendation should include:
+- The types of investment objectives MS. PATEL might have and how her time frame affects them
+- The nature of investment risk and how it should be explained
+- How diversification can reduce risk
+- The nature of stocks and mutual funds and how each might fit her plan
+
+Both members of the team should take part in the presentation. You will present your recommendation to the manager (judge) in a role-play to take place in the manager's office. The manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the manager's (judge's) questions, the manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why is a single stock a poor fit for money needed in five years?
+- How would you explain diversification to someone who has never invested?
+- What would you recommend she do about the retirement plan at work?
+HOOK: A 27-year-old with $12,000 wants to put it all in one popular stock and may need it in five years.
+
+=== district | security officer of ALPINE CREDIT UNION
+PIS:
+- OP:217
+- OP:218
+- OP:219
+- OP:220
+- OP:274
+SITUATION:
+You are to assume the role of bank security trainers, working with your teammate, for ALPINE CREDIT UNION, a financial institution with six branches and 38 tellers. The security officer (judge) has asked your team to recommend how to train tellers to handle cash and checks securely and to detect fraud.
+
+Last quarter, a teller accepted a forged check for $4,800, and another teller's drawer was short by $620 with no explanation. A customer also gave a teller a check that had been altered, and the teller did not notice until the next day. Tellers say that they do not have a clear procedure and that busy periods make them feel pressure to hurry.
+
+The credit union is also concerned about robbery, and a recent holdup at another institution in the region has made employees nervous. The branch where the forged check was accepted is on a busy street with limited staff.
+
+The security officer would like a one-hour training that teaches tellers what to do and why.
+
+The security officer (judge) wants a training plan that is practical. The recommendation should include:
+- Procedures for the secure handling of cash and checks
+- How to detect and report suspicious transactions, such as forged or altered checks
+- The crimes to which a financial institution could fall victim and how to respond to each
+- How tellers should handle differences in the cash received and deposited
+
+Both members of the team should take part in the presentation. You will present your recommendation to the security officer (judge) in a role-play to take place in the officer's office. The security officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the security officer's (judge's) questions, the security officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What are the warning signs of an altered check?
+- What should a teller do first if the drawer is short at the end of the day?
+- How should a teller behave during a robbery?
+HOOK: A credit union's teller accepted a $4,800 forged check and another drawer came up $620 short.
+
+=== state | trust officer of HERITAGE TRUST COMPANY
+PIS:
+- OP:282
+- OP:364
+- OP:365
+- OP:366
+- OP:368
+SITUATION:
+You are to assume the role of trust and estate advisors, working with your teammate, for HERITAGE TRUST COMPANY, a bank department that manages trusts and estates. The trust officer (judge) has asked your team to recommend how to help a family set up and administer a trust.
+
+The client, MRS. HOLLOWAY, is 71 and has an estate of about $2.8 million that includes a home, a small business, investments and a vacation property. She has three adult children who do not agree about how her property should be divided. One child lives abroad, and another has a history of financial problems. She has a will that was written 19 years ago and no trust.
+
+She wants her assets to be managed for her grandchildren's education and wants to avoid a long court process. The trust officer is aware that the family has already argued about a smaller gift, and that a poorly handled trust could lead to a lawsuit.
+
+The trust department's policies require careful records of every receipt and payment and clear communication with beneficiaries.
+
+The trust officer (judge) wants a plan that serves the client and protects the bank. The recommendation should include:
+- The estate planning process and the steps for MRS. HOLLOWAY
+- The functions and responsibilities of a trust department and trust policies and procedures
+- The administrative duties of a trustee after the trust is created
+- How to manage receipts and payments for the trust and keep records that beneficiaries can review
+
+Both members of the team should take part in the presentation. You will present your recommendation to the trust officer (judge) in a role-play to take place in the officer's office. The trust officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the trust officer's (judge's) questions, the trust officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you handle the disagreement among her three children?
+- Who should serve as trustee, and why?
+- How would you update a will that is 19 years old?
+HOOK: A client with a $2.8 million estate and three quarreling children has a 19-year-old will.
+
+=== state | claims director of PATRIOT MUTUAL INSURANCE
+PIS:
+- OP:289
+- OP:372
+- OP:187
+- OP:285
+- PD:290
+SITUATION:
+You are to assume the role of claims investigators, working with your teammate, for PATRIOT MUTUAL INSURANCE, a company that insures homes and small businesses. The claims director (judge) has asked your team to recommend how to handle a large claim that may involve fraud.
+
+The claim is from the owner of a restaurant, MR. DELGADO, who reports that a kitchen fire caused $340,000 in damage and lost income. The fire occurred two nights after the restaurant's insurance coverage was raised from $180,000 to $400,000. The restaurant had been losing money for a year, and the owner has two prior claims with other companies. A fire investigator has found that the fire began near a stove, but has not ruled out other causes.
+
+The insurance company must pay valid claims fairly and promptly, but also protect the other customers whose premiums fund the claims. The claims director is aware that a claim denied without good reason could lead to a lawsuit and damage the company's reputation.
+
+The claims director would like your team to show how to move forward fairly.
+
+The claims director (judge) wants a recommendation that is thorough and ethical. The recommendation should include:
+- How to process the claim, including interviewing the claimant and inspecting the damage
+- How to assign a value to the claim
+- The nature of insurance fraud, the warning signs in this case and how to investigate without accusing the claimant unfairly
+- The ethical issues that apply and how to treat MR. DELGADO while the claim is investigated
+
+Both members of the team should take part in the presentation. You will present your recommendation to the claims director (judge) in a role-play to take place in the director's office. The claims director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the claims director's (judge's) questions, the claims director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which facts in this case raise a concern, and which are only coincidence?
+- How should the company treat MR. DELGADO while it investigates?
+- What would make you pay the claim in full?
+HOOK: A restaurant's $340,000 fire claim came two nights after its coverage more than doubled.
+
+=== state | managing director of LEGACY SECURITIES
+PIS:
+- PD:306
+- PD:307
+- FI:283
+- FI:279
+- BL:105
+SITUATION:
+You are to assume the role of financial planning representatives, working with your teammate, for LEGACY SECURITIES, a brokerage firm that serves families. The managing director (judge) has asked your team to recommend how to help a client plan for retirement and education savings.
+
+The client, MR. and MRS. OKONKWO, are 41 and 39. They earn $134,000 together and have $48,000 in a retirement account and $6,000 in savings. They have two children, ages 8 and 11, and want to pay for college. They also want to retire at 62 and have been told that they are behind. They are nervous about the stock market after a recent decline and have asked whether they should hold cash until things settle.
+
+The firm requires that all investment recommendations comply with securities laws and that representatives explain the reasons for each recommendation. A client of the firm recently made a complaint that an investment was unsuitable.
+
+The managing director would like your team to show how to design a plan that balances both goals.
+
+The managing director (judge) wants a suitable and lawful plan. The recommendation should include:
+- The nature of retirement investment plans and how the couple should use them
+- The nature of education savings plans and how much to save for each child
+- Strategies for selecting investments and factors to consider when choosing among them
+- The laws and regulations that apply to the recommendation and how to document the reasoning
+
+Both members of the team should take part in the presentation. You will present your recommendation to the managing director (judge) in a role-play to take place in the director's office. The managing director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the managing director's (judge's) questions, the managing director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you respond to the couple who want to hold cash until the market settles?
+- Should the family prioritize retirement or college savings? Why?
+- What would make an investment unsuitable for this couple?
+HOOK: A couple behind on retirement also wants to fund two college educations and fears the market.
+
+=== icdc | chief compliance officer of MERIDIAN FINANCIAL GROUP
+PIS:
+- BL:148
+- BL:092
+- BL:105
+- BL:101
+- RM:075
+SITUATION:
+You are to assume the role of regulatory compliance consultants, working with your teammate, for MERIDIAN FINANCIAL GROUP, a company that owns a bank, a brokerage and an insurance agency. The chief compliance officer (judge) has asked your team to recommend how to organize compliance across the three businesses after a regulator criticized the company.
+
+A regulator found that the bank had not explained certain lending terms clearly, that the brokerage had sold a complex product to several retirees without documenting suitability and that the insurance agency had delayed filing required reports. The company faces possible fines of $3.2 million and has been told to submit a corrective plan in 60 days.
+
+Each business has its own compliance staff, and they do not share information. Employees of the brokerage and the bank sometimes discuss customers' finances, and a recent internal review found that records of training are incomplete. The company also plans to introduce an app that will let customers move money among the three businesses.
+
+The chief compliance officer must present a plan to the board and to the regulator.
+
+The chief compliance officer (judge) wants a plan that fixes the problem and prevents others. The recommendation should include:
+- The nature and scope of compliance in the finance industry and how it should be organized across the three businesses
+- Federal regulation of lending and securities and insurance regulation that apply to each business
+- The role of operations and compliance in managing risk, including training and records
+- How the new app should be reviewed before it is launched
+
+Both members of the team should take part in the presentation. You will present your recommendation to the chief compliance officer (judge) in a role-play to take place in the executive conference room. The chief compliance officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief compliance officer's (judge's) questions, the chief compliance officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the company have one compliance team or three? Why?
+- What should be done first for the retirees who were sold the complex product?
+- How would you review the app before launch?
+HOOK: A financial group faces $3.2 million in fines after its bank, broker and insurer each drew criticism.
+
+=== icdc | chief risk officer of KEYSTONE FINANCIAL HOLDINGS
+PIS:
+- RM:062
+- RM:058
+- OP:448
+- RM:066
+- RM:042
+SITUATION:
+You are to assume the role of enterprise risk consultants, working with your teammate, for KEYSTONE FINANCIAL HOLDINGS, a company with a bank, an insurance subsidiary and an asset manager and $9 billion in assets. The chief risk officer (judge) has asked your team to recommend how to build an enterprise risk management program.
+
+KEYSTONE FINANCIAL HOLDINGS has grown by buying smaller firms, and each one manages risk separately. The bank has strong credit controls but weak controls over operations, the insurer relies on a single vendor for claims processing and the asset manager stores client data with a third party that has had two outages. A cyberattack on a vendor last year exposed the information of 14,000 customers.
+
+The board has asked how the company will know about risks across the whole organization and not only in each business. The company uses spreadsheets to track its risks, and managers have said that the lists are out of date. The company has a budget of $2.6 million for a new program and for technology.
+
+The chief risk officer wants a plan the board can approve in 60 days.
+
+The chief risk officer (judge) wants a program that is complete and practical. The recommendation should include:
+- The nature of enterprise risk management and how it differs from managing risks one business at a time
+- The nature of risk control, including internal and external controls, and operational risk management
+- How to monitor third-party relationships for potential risk
+- The use of technology in risk management and how to choose it
+
+Both members of the team should take part in the presentation. You will present your recommendation to the chief risk officer (judge) in a role-play to take place in the executive office. The chief risk officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief risk officer's (judge's) questions, the chief risk officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which risk would you address first, and why?
+- How would you monitor vendors that hold customer data?
+- What would you ask the board to approve in the first 90 days?
+HOOK: A financial holding company tracks its risks in spreadsheets while a vendor attack exposed 14,000 customers.
+
+=== icdc | director of sales ethics at COMPASS FINANCIAL SERVICES
+PIS:
+- PD:300
+- PD:192
+- CR:024
+- PD:290
+- CR:033
+SITUATION:
+You are to assume the role of ethics and sales practice consultants, working with your teammate, for COMPASS FINANCIAL SERVICES, a bank that also sells insurance and investments to its customers. The director of sales ethics (judge) has asked your team to recommend how to handle pressure on employees to sell products to customers.
+
+COMPASS FINANCIAL SERVICES has set a goal that every customer have five products with the bank. Branch employees receive bonuses based on the number of products sold, and some have opened accounts that customers did not request, while others have sold insurance policies to customers who already had coverage. A teller who raised a concern was told to focus on her numbers. A customer complained that she was charged fees on an account she did not know she had.
+
+The bank has a customer relationship management system that shows which products each customer has, and sales managers use it to create daily lists of customers to call. The director of sales ethics has begun an internal review, and a state regulator has asked about the practices.
+
+The director would like your team to separate honest cross-selling from practices that harm customers.
+
+The director of sales ethics (judge) wants a plan that protects customers and the bank. The recommendation should include:
+- The role of cross-selling banking products and services and when it benefits customers
+- The ethical issues in banking and insurance that the review has uncovered
+- How the customer relationship management system should be used responsibly
+- How to interpret loan and account terms for customers and change the incentive plan
+
+Both members of the team should take part in the presentation. You will present your recommendation to the director of sales ethics (judge) in a role-play to take place in the director's office. The director of sales ethics (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of sales ethics (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you change the bonus plan, and what would you measure instead?
+- What should happen to the accounts that customers did not request?
+- How would you protect the teller who raised a concern?
+HOOK: A bank's five-products-per-customer goal led staff to open accounts nobody asked for.
