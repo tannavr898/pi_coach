@@ -1,0 +1,289 @@
+=== district | owner of FRESHSTART JUICE CO.
+PIS:
+- PM:001
+- PM:134
+- PM:128
+- PM:246
+- PM:021
+SITUATION:
+You are to assume the role of product development consultants, working with your teammate, for FRESHSTART JUICE CO., a company that makes cold-pressed juices sold in 220 grocery stores and cafés. The owner (judge) has asked your team to recommend a new product to add to the line.
+
+FRESHSTART JUICE CO. earns $3.8 million a year and sells six flavors, all priced at $6.50 a bottle. Sales have grown by 4 percent over two years, while the market for functional drinks has grown by 15 percent. Customer comments mention interest in drinks that support sleep, energy and digestion, and several cafés have asked for a smaller bottle that costs less.
+
+The owner's staff has proposed three ideas: a line of wellness shots in small bottles, a sparkling juice and a refill program in which customers bring their own bottles. Each would cost between $70,000 and $160,000 to develop, and the company has a budget of $200,000. A national brand has just introduced a similar wellness shot at a lower price.
+
+The owner has not yet decided which method to use to compare ideas, and an employee has suggested simply choosing the product that tastes best.
+
+The owner (judge) wants a recommendation the company can act on within a month. The recommendation should include:
+- The role of the product management function and how it should guide this decision
+- How the team can identify product opportunities and generate more ideas than the three proposed
+- How to judge each idea's competitive advantage against the national brand
+- How the chosen product's name and brand should fit with the existing line
+
+Both members of the team should take part in the presentation. You will present your recommendation to the owner (judge) in a role-play to take place in the company's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which of the three ideas would you drop first, and why?
+- How would you test the idea before spending the full budget?
+- What would make a refill program part of the brand?
+HOOK: A juice company grows 4 percent in a market growing 15 percent and has $200,000 for one new idea.
+
+=== district | owner of PRIME TIME FITNESS
+PIS:
+- PI:001
+- PI:002
+- PI:016
+- PI:017
+- PI:015
+SITUATION:
+You are to assume the role of pricing consultants, working with your teammate, for PRIME TIME FITNESS, a gym with 1,400 members that charges $59 a month. The owner (judge) has asked your team to recommend a pricing structure for the new year.
+
+PRIME TIME FITNESS lost 190 members last year, mostly after a budget gym opened nearby at $24 a month with no contract. The gym's costs have risen by about 9 percent, and the owner is worried about both losing more members and failing to cover costs. Members have said that they like the classes and the staff but think the price is high for people who visit twice a week.
+
+The owner is considering three structures: a basic tier at $35 without classes, the current $59 plan and a premium plan at $89 with personal training once a month. The gym's software can change prices, but it has no way to limit who can switch plans. A staff member also proposed adding a $25 annual fee to all members, and several members have complained that the contract auto-renews without a clear reminder.
+
+The owner wants the pricing to be lawful, easy to understand and likely to keep members.
+
+The owner (judge) wants a plan that protects both revenue and trust. The recommendation should include:
+- The factors that should shape the gym's prices and the nature of the pricing function
+- Whether to offer the three tiers and what to include in each
+- The legal and ethical considerations, including fees and automatic renewals
+- How technology can support pricing and communication with members
+
+Both members of the team should take part in the presentation. You will present your recommendation to the owner (judge) in a role-play to take place in the owner's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you say to members who say the gym costs too much?
+- Why might an annual fee be a problem?
+- How could the gym keep members from downgrading and leaving?
+HOOK: A gym lost 190 members to a $24 competitor and wants a price that keeps the rest.
+
+=== district | sales manager of DRIVEWAY AUTO GROUP
+PIS:
+- SE:017
+- SE:076
+- SE:932
+- SE:048
+- CR:010
+SITUATION:
+You are to assume the role of customer experience consultants, working with your teammate, for DRIVEWAY AUTO GROUP, a used-car dealer with two lots and a service department. The sales manager (judge) has asked your team to recommend how to improve the sales process and customer service to earn repeat business.
+
+DRIVEWAY AUTO GROUP sells about 90 cars a month. Online reviews say that the cars are fairly priced, but that customers feel pressured and that complaints about problems after a sale are not answered quickly. Last month, a customer who bought a car with a faulty air conditioner was told that the sale was final and left a one-star review that has been shared widely.
+
+The dealer has written policies that give buyers a three-day exchange period and a 30-day limited warranty, but salespeople do not explain them clearly and do not agree on what they mean. The company pays sales staff mostly by commission, and the manager is worried that this encourages pressure.
+
+The dealer would like to reach customers who buy a car every five to seven years and who may buy again from a business that treats them well.
+
+The sales manager (judge) wants a plan that improves the process and the reputation. The recommendation should include:
+- The nature and scope of selling and how customer service fits into selling relationships
+- The steps of the selling process the dealer should follow with each customer
+- How salespeople should explain company selling policies, including the exchange period and warranty
+- How the dealer should handle customer complaints, including the faulty air conditioner
+
+Both members of the team should take part in the presentation. You will present your recommendation to the sales manager (judge) in a role-play to take place in the manager's office. The sales manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the sales manager's (judge's) questions, the sales manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you do for the customer with the faulty air conditioner?
+- How would you change the commission plan to encourage better service?
+- What should every customer be told before they sign?
+HOOK: A used-car dealer's customer was told a sale was final and the review is spreading.
+
+=== district | marketing manager of HILLSIDE FAMILY PARK
+PIS:
+- PR:003
+- PR:007
+- PR:249
+- PR:073
+- PR:076
+SITUATION:
+You are to assume the role of promotion planners, working with your teammate, for HILLSIDE FAMILY PARK, an amusement park with a pool, small rides and a mini-golf course. The marketing manager (judge) has asked your team to recommend a promotional plan for the first month of summer.
+
+HILLSIDE FAMILY PARK drew 61,000 visitors last summer. Attendance in June was 25 percent lower than in July, mostly because many schools close later and families are not yet planning trips. The park has a promotion budget of $14,000 for June. Past promotions include a radio ad, a banner on the highway and flyers at a local grocery store, which were not connected to one another.
+
+A new indoor trampoline center has opened nearby and is advertising to families on social media and through schools. The park's season passes, which cost $79, have sold fewer than 400 so far, compared with 700 last year.
+
+The marketing manager wants a plan in which each activity supports the others and results can be tracked.
+
+The marketing manager (judge) wants a plan that fits the budget. The recommendation should include:
+- The elements of the promotional mix and how each should be used for the June plan
+- The types of advertising media that fit the family audience
+- How to use sales promotion channels, such as passes and group offers, to build attendance
+- How to coordinate the activities in a single promotional plan and track the results
+
+Both members of the team should take part in the presentation. You will present your recommendation to the marketing manager (judge) in a role-play to take place in the park's office. The marketing manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the marketing manager's (judge's) questions, the marketing manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which promotion would you spend the most on, and why?
+- How could the park use schools or local businesses?
+- How would you know which activity brought the most visitors?
+HOOK: An amusement park's June attendance trails July by 25 percent while a new rival courts its families.
+
+=== state | director of research at MERIDIAN SPECIALTY RETAIL
+PIS:
+- IM:010
+- IM:281
+- IM:285
+- IM:289
+- IM:418
+SITUATION:
+You are to assume the role of marketing research consultants, working with your teammate, for MERIDIAN SPECIALTY RETAIL, a company with 35 stores that sells kitchen tools and cooking supplies. The director of research (judge) has asked your team to design a study to decide whether to open stores in a new region.
+
+The company is considering opening five stores in a metropolitan area that it has never served. The investment would be about $6 million. Management has some sales data from online customers in the region, a trade report that describes cooking trends nationally and a map of competing stores, but it has no information about the shopping habits of local residents.
+
+The company has $45,000 and ten weeks for research. An employee has proposed telephone interviews, while another suggests an online panel and a third wants to interview shoppers in the parking lots of competing stores. The director is worried about collecting data that is cheap but misleading.
+
+A board member has also asked why the company should not simply open one store as a test and learn from the results.
+
+The director of research (judge) wants research that supports a firm decision. The recommendation should include:
+- The options the company has for obtaining marketing research data, including data it already holds
+- The data-collection methods that suit the question and the characteristics of an effective collection instrument
+- A sampling plan that states who will be included, how many and how they will be selected
+- How the company should compare the research option with the idea of opening one test store
+
+Both members of the team should take part in the presentation. You will present your recommendation to the director of research (judge) in a role-play to take place in the director's office. The director of research (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of research (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What can the online sales data in the region tell the company, and what can it not?
+- Which of the three data-collection ideas would you use, and why?
+- What result would convince you not to open any stores?
+HOOK: A kitchenware chain weighs a $6 million expansion with only online sales data from the new region.
+
+=== state | vice president of marketing at ASHFORD OUTDOOR CO.
+PIS:
+- PM:042
+- PM:228
+- PM:246
+- IM:184
+- MP:008
+SITUATION:
+You are to assume the role of strategy consultants, working with your teammate, for ASHFORD OUTDOOR CO., a company that sells backpacks, tents and jackets in 300 stores and online. The vice president of marketing (judge) has asked your team to recommend how to position a new line of lightweight camping gear.
+
+ASHFORD OUTDOOR CO. is known for durable gear that lasts for years, but it is also known to be heavy and expensive. Two competitors sell lightweight gear that appeals to younger hikers, and one has grown 28 percent a year. The new line will be priced 15 percent above comparable products, and the company's research shows that customers are not sure that the brand can make gear that is both light and strong.
+
+The vice president has collected information on competitors' offerings. One offers a lifetime guarantee, one sells mostly online at lower prices and one relies on endorsements from well-known hikers. A situation analysis from the planning team lists the company's strengths as quality and loyalty and its weaknesses as weight and price.
+
+The company will launch the line in six months and has a budget of $2.3 million.
+
+The vice president of marketing (judge) wants positioning that is clear and believable. The recommendation should include:
+- The role of situation analysis and what it shows about the company and the market
+- An analysis of the competitors' offerings and where the new line can differ
+- A positioning concept for the new line and its competitive advantage
+- How the company should express the positioning without confusing existing customers
+
+Both members of the team should take part in the presentation. You will present your recommendation to the vice president of marketing (judge) in a role-play to take place in the vice president's office. The vice president of marketing (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the vice president's (judge's) questions, the vice president of marketing (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How believable is it for a durable brand to claim lightweight gear?
+- Which competitor is the greatest threat to the new line, and why?
+- What would you say to loyal customers worried that the brand is changing?
+HOOK: A durable-gear brand known for weight and price must launch a lightweight line against faster rivals.
+
+=== state | channel director of BRIGHTWAY BEVERAGES
+PIS:
+- CM:007
+- CM:008
+- CM:005
+- CM:006
+- CM:021
+SITUATION:
+You are to assume the role of channel management consultants, working with your teammate, for BRIGHTWAY BEVERAGES, a company that makes sparkling water and iced tea. The channel director (judge) has asked your team to recommend how to manage a conflict among the company's distribution partners.
+
+BRIGHTWAY BEVERAGES sells through 14 regional distributors, which deliver to grocery stores, restaurants and vending companies. A large grocery chain has asked to buy directly from the company at a lower price, which would bypass the distributors in that region. The distributor that serves the area supplies $5 million a year of the company's sales and has said that it would stop promoting the brand if the company sells directly.
+
+The company has also formed a partnership with a fitness-app company that will offer discounts on BRIGHTWAY BEVERAGES products to its members. Distributors say that they were not told about the partnership, and some believe that it competes with their own promotions. A distributor in a different region has been reselling products to retailers outside its territory at a discount.
+
+The channel director is also aware that a few of the company's agreements have exclusivity terms that may restrict how the company can sell, and legal staff have asked for a review.
+
+The channel director (judge) wants relationships that stay strong. The recommendation should include:
+- How channel management should be coordinated with other marketing activities
+- What the company and its partners owe one another, including the affinity partner
+- The legal and ethical considerations of exclusivity, territory and direct sales
+- How to respond to the grocery chain's request and to the distributor's threat
+
+Both members of the team should take part in the presentation. You will present your recommendation to the channel director (judge) in a role-play to take place in the director's office. The channel director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the channel director's (judge's) questions, the channel director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Would you sell directly to the grocery chain? Why or why not?
+- How should the company communicate the fitness-app partnership to distributors?
+- What would you do about the distributor selling outside its territory?
+HOOK: A beverage maker's biggest grocery customer wants to buy direct, and its distributor threatens to quit.
+
+=== icdc | chief marketing officer of TERRAFORM HOME SERVICES
+PIS:
+- MP:006
+- MP:007
+- MP:008
+- MP:013
+- PR:073
+SITUATION:
+You are to assume the role of marketing planning consultants, working with your teammate, for TERRAFORM HOME SERVICES, a company with 11 locations that provides lawn care, pest control and home maintenance. The chief marketing officer (judge) has asked your team to develop the annual marketing plan.
+
+TERRAFORM HOME SERVICES earns $48 million a year but has seen its customer retention fall from 81 to 73 percent over three years. A review of customer data shows that customers who buy two or more services stay far longer than those who buy one. Competitors are advertising online and offering discounts to new customers, and the company's share of new customers in its markets has dropped.
+
+The company has set a goal of 8 percent revenue growth and a marketing budget of $3.9 million. Seasonal demand is strong in spring and weak in winter, and the company has struggled to forecast how many customers it will serve. The sales team forecasts a 12 percent increase, while the finance team predicts 5 percent.
+
+The chief marketing officer has to present the plan to the executive team in a month and has asked your team to reconcile the forecasts.
+
+The chief marketing officer (judge) wants a plan that connects strategy, budget and results. The recommendation should include:
+- A situation analysis that explains why retention fell and what the company can do about it
+- A sales forecast that reconciles the sales and finance estimates
+- A marketing plan with objectives, strategies, budget and timeline
+- A promotional plan that supports both new customers and existing ones
+
+Both members of the team should take part in the presentation. You will present your recommendation to the chief marketing officer (judge) in a role-play to take place in the executive conference room. The chief marketing officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief marketing officer's (judge's) questions, the chief marketing officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which forecast is more believable, and how would you test it?
+- How would you use the finding that multi-service customers stay longer?
+- What would you cut first if the budget were reduced?
+HOOK: A home services company's retention fell from 81 to 73 percent while its teams disagree on the forecast.
+
+=== icdc | compliance officer of CLEARPATH FINANCIAL SERVICES
+PIS:
+- IM:025
+- IM:419
+- PR:099
+- PR:101
+- PD:137
+SITUATION:
+You are to assume the role of marketing ethics advisors, working with your teammate, for CLEARPATH FINANCIAL SERVICES, a company that offers personal loans and credit cards through an app. The compliance officer (judge) has asked your team to recommend changes to the company's marketing after complaints about its advertising and data practices.
+
+CLEARPATH FINANCIAL SERVICES has advertised "approval in minutes with no hidden fees." Customers have complained that an origination fee of up to 6 percent is mentioned only after they apply. The company's marketing team also buys lists of people who have visited debt-help websites and sends them targeted offers, and a customer said that this made her feel watched.
+
+A regulator has written to the company to ask about the advertising, and a journalist has published a story about the lists. The marketing team says that competitors do the same things, and the head of acquisitions has said that stopping would cost 20 percent of new customers.
+
+The compliance officer has been told to prepare a plan within three weeks.
+
+The compliance officer (judge) wants a plan that fixes the problem and restores trust. The recommendation should include:
+- The role of ethics in managing marketing information and what rules apply to the use of purchased lists
+- How to bring the advertising into line with regulations on promotion
+- The professional and ethical standards the marketing team should follow
+- How to explain the changes to customers, the regulator and employees
+
+Both members of the team should take part in the presentation. You will present your recommendation to the compliance officer (judge) in a role-play to take place in the officer's office. The compliance officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the compliance officer's (judge's) questions, the compliance officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you change in the ad that says "no hidden fees"?
+- Should the company keep using purchased lists of debt-help visitors? Why or why not?
+- How would you answer the argument that competitors do the same thing?
+HOOK: A lender's "no hidden fees" ad hides a 6 percent fee until the customer applies.
+
+=== icdc | brand director of HOLLOWAY HOSPITALITY GROUP
+PIS:
+- PM:206
+- PM:207
+- PM:276
+- PM:021
+- PR:315
+SITUATION:
+You are to assume the role of brand strategists, working with your teammate, for HOLLOWAY HOSPITALITY GROUP, a company that owns 18 restaurants and hotels under seven different names. The brand director (judge) has asked your team to recommend a corporate brand strategy after reviews suggested that customers do not know that the properties belong to the same company.
+
+HOLLOWAY HOSPITALITY GROUP has grown by acquiring local businesses, and each property has kept its own name and style. Guest research shows that fewer than 10 percent of customers know that the group owns more than one property. A recent incident, in which an employee at one hotel was accused of discrimination, led to negative posts that named the group and affected bookings at its other properties.
+
+The company is considering unifying the brand under one name, creating a loyalty program that spans all properties or keeping the local names and adding a small line that identifies the group. It has also been asked by community groups to be more involved in local causes, and its employees have said that the company's values are unclear.
+
+The brand director's budget is $1.1 million, and the board wants a decision within two months.
+
+The brand director (judge) wants a strategy that strengthens trust and value. The recommendation should include:
+- The nature of corporate branding and how it differs from the branding of a single property
+- The factors used to position a corporate brand and how they apply to the group
+- How the company should listen to customers' voices and use their experience in defining the brand
+- How company involvement in the community can support the brand, and how to respond to the incident
+
+Both members of the team should take part in the presentation. You will present your recommendation to the brand director (judge) in a role-play to take place in the director's office. The brand director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the brand director's (judge's) questions, the brand director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which of the three options would you choose, and why?
+- How would you respond publicly to the discrimination incident?
+- What would you do to make employees feel the company's values are clear?
+HOOK: A hospitality group with seven names learns that under 10 percent of guests know they are related.

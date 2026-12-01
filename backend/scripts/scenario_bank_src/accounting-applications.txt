@@ -1,0 +1,289 @@
+=== district | owner of CORNER CAFÉ & BAKERY
+PIS:
+- FI:113
+- FI:396
+- FI:676
+- FI:677
+- FI:678
+SITUATION:
+You are to assume the role of accounting clerk for CORNER CAFÉ & BAKERY, a café with two registers and a petty cash box that is used for small purchases. The owner (judge) has asked you to recommend how the café should control and record its cash.
+
+CORNER CAFÉ & BAKERY takes in about $2,600 in cash on a typical day. Employees count their own drawers at the end of each shift, and the owner deposits the money when time allows, sometimes two days later. Last month, the bank statement showed $340 less in deposits than the register tapes, and nobody could explain the difference. The petty cash box holds $200, and employees take money for supplies and leave handwritten notes, which are sometimes missing.
+
+The owner has discovered that the café's cash records and its bank statement have not been compared in four months. The café's accountant has said that the books cannot be trusted until the differences are explained.
+
+The owner is worried about honest mistakes and also about theft, and wants methods that are simple enough for a small staff to follow every day.
+
+The owner (judge) wants controls that fit a small business. The recommendation should include:
+- Cash control procedures, such as counting, depositing and separating duties
+- How to reconcile cash and what to do about the $340 difference
+- How to account for petty cash and keep it in balance
+- How to record cash receipts and cash payments correctly in the books
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the café's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Who should count the cash and who should make the deposit, and why?
+- What would you do first to find the $340 difference?
+- How often should the petty cash box be checked?
+HOOK: A café's bank deposits came up $340 short of its register tapes and nobody can explain it.
+
+=== district | controller of BRIGHTWATER PLUMBING SUPPLY
+PIS:
+- FI:342
+- FI:383
+- FI:384
+- FI:385
+- FI:386
+SITUATION:
+You are to assume the role of accounting assistant for BRIGHTWATER PLUMBING SUPPLY, a wholesaler that sells pipes and fittings to contractors. The controller (judge) has asked you to explain the steps of the accounting cycle that must be completed to close the books for the year.
+
+BRIGHTWATER PLUMBING SUPPLY keeps its books on accounting software, but the staff are used to entering transactions and not to completing year-end steps. Last year, the books were not closed until March, and the company's bank asked for statements twice before they were ready. The company's trial balance did not balance by $1,180, and it took two weeks to find that a payment had been posted to the wrong account.
+
+At year end, the company has unpaid utility bills, prepaid insurance, supplies that were used but not recorded and equipment that has lost value. Without adjustments, the income statement would show a profit that is $14,000 higher than the true amount.
+
+The controller wants to finish the close within ten days of the year end and has asked you to explain the sequence to two new employees.
+
+The controller (judge) wants steps that employees can follow. The recommendation should include:
+- The nature of the accounting cycle and where year-end work fits in it
+- How to prepare a trial balance and what to do when it does not balance
+- How to journalize and post adjusting entries and why they are needed
+- How to journalize and post closing entries and prepare a post-closing trial balance
+
+You will present your recommendation to the controller (judge) in a role-play to take place in the controller's office. The controller (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the controller's (judge's) questions, the controller (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Why would profit look $14,000 too high without adjusting entries?
+- How would you find the cause of a trial balance that does not balance?
+- Which accounts are closed at year end and which are not?
+HOOK: A supplier's trial balance missed by $1,180 and its books were not closed until March.
+
+=== district | owner of ROUND TABLE RESTAURANT
+PIS:
+- FI:638
+- FI:134
+- FI:438
+- FI:439
+- FI:442
+SITUATION:
+You are to assume the role of payroll clerk for ROUND TABLE RESTAURANT, a restaurant with 26 hourly employees who are paid every two weeks. The owner (judge) has asked you to explain how payroll should be prepared and checked.
+
+ROUND TABLE RESTAURANT has had mistakes in payroll. Two servers were paid for fewer hours than they worked, and a cook's paycheck did not show overtime. A new employee asked why her paycheck was smaller than her hourly rate multiplied by her hours, and no one could explain the deductions. The restaurant records hours on paper timecards, and some of them are filled out by managers at the end of the week.
+
+The restaurant must withhold income taxes and Social Security and Medicare from each employee and also pay its own share of payroll taxes. The owner has also learned that tax deposits were made three days late last quarter and that the restaurant may owe a penalty.
+
+An employee's pay of $15.50 an hour plus tips and 42 hours in a week is a typical example, since overtime is paid at one and a half times the regular rate after 40 hours.
+
+The owner (judge) wants payroll that is accurate and on time. The recommendation should include:
+- The nature of payroll expenses and what the restaurant owes in addition to wages
+- How to keep employee earnings records and use timecards accurately
+- How to calculate earnings, including overtime, and employee deductions
+- How to calculate payroll taxes and when they must be paid
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the restaurant's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you calculate the gross pay of an employee who worked 42 hours at $15.50?
+- What records should be kept for every employee?
+- What would you tell an employee who asks why the paycheck is smaller than expected?
+HOOK: A restaurant's servers were underpaid, a cook's overtime vanished and tax deposits ran three days late.
+
+=== district | store owner of STITCH & STYLE BOUTIQUE
+PIS:
+- FI:432
+- FI:435
+- FI:586
+- FI:436
+- FI:451
+SITUATION:
+You are to assume the role of bookkeeper for STITCH & STYLE BOUTIQUE, a clothing store that carries about 2,800 items. The store owner (judge) has asked you to recommend how to record and value the store's inventory at the end of the year.
+
+STITCH & STYLE BOUTIQUE does not use a computer inventory system and counts items by hand once a year. The owner paid $142,000 for goods during the year, started with $38,000 of inventory and counted $41,500 of goods on hand at the end. Some of the items counted are damaged, and about $2,300 of winter coats are out of style and unlikely to sell at full price.
+
+The owner is also unsure which method to use to value inventory. Prices that the store pays for the same shirt have risen during the year, from $14 to $17, and the owner has heard of first-in, first-out and average cost methods but does not know the difference. The store's accountant has said that the owner's choice will change both the cost of goods sold and the profit.
+
+The owner wants to understand how shrinkage, obsolete goods and the valuation method affect the financial statements.
+
+The store owner (judge) wants records that are accurate. The recommendation should include:
+- How to record inventory transactions during the year
+- How to process inventory adjustments for shrinkage, damage and obsolete items
+- How the methods used to value inventory differ and which one fits this store
+- How to calculate the cost of goods sold for the year
+
+You will present your recommendation to the store owner (judge) in a role-play to take place in the store's back office. The store owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the store owner's (judge's) questions, the store owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What is the cost of goods sold if goods available for sale are $180,000 and ending inventory is $41,500?
+- How should the out-of-style coats be treated in the records?
+- Why does the valuation method change the store's profit?
+HOOK: A boutique's year-end count, damaged goods and rising shirt costs all change its reported profit.
+
+=== state | chief financial officer of GRANITE RIDGE MANUFACTURING
+PIS:
+- FI:343
+- FI:479
+- FI:480
+- FI:706
+- FI:713
+SITUATION:
+You are to assume the role of internal control specialist for GRANITE RIDGE MANUFACTURING, a company with 210 employees and $38 million in sales. The chief financial officer (judge) has asked you to recommend changes to internal controls after the company discovered that an employee had created false invoices.
+
+A bookkeeper who handled vendor payments, approved invoices and reconciled the bank account used a fake vendor to take $86,000 over 22 months. The theft was discovered by a new manager who noticed that the vendor had no address. The company has no written control procedures, and the same people who record transactions often have access to checks.
+
+An outside auditor has said that the company has several weaknesses and that its financial statements could be at risk. The chief financial officer has been asked by the board to explain what went wrong and what will change. The company also uses an automated accounting system that gives most employees access to all accounts.
+
+The company plans to hire an internal auditor and wants to know how that job would differ from the work of the outside auditor.
+
+The chief financial officer (judge) wants a plan that prevents a repeat. The recommendation should include:
+- The purpose of internal accounting controls and how they reduce fraud
+- The components of internal accounting control and how each applies to this case
+- How the company should maintain the controls over time
+- How to assess fraud risk and the difference between internal and external audits
+
+You will present your recommendation to the chief financial officer (judge) in a role-play to take place in the executive office. The chief financial officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief financial officer's (judge's) questions, the chief financial officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which single change would have prevented this theft?
+- How should the company limit access in its accounting system?
+- What can an internal auditor do that an external auditor cannot?
+HOOK: A bookkeeper took $86,000 over 22 months using a vendor that did not exist.
+
+=== state | accounting manager of NORTHBROOK DISTRIBUTORS
+PIS:
+- FI:680
+- FI:683
+- FI:675
+- NF:133
+- NF:227
+SITUATION:
+You are to assume the role of accounts analyst for NORTHBROOK DISTRIBUTORS, a company that sells office furniture to 900 business customers. The accounting manager (judge) has asked you to recommend how to improve the processes for accounts payable and accounts receivable.
+
+NORTHBROOK DISTRIBUTORS pays about 340 invoices a month by hand and bills customers on paper. Customers take an average of 58 days to pay invoices that are due in 30, and the company has $1.4 million in receivables more than 60 days old. Vendors have complained about late payments, and the company missed early payment discounts worth about $27,000 last year.
+
+Staff have found several errors, including duplicate payments of $9,400 and a customer payment applied to the wrong account. A computer failure last year destroyed records for two months, and the backup was out of date. The company has $60,000 to spend on software and wants to reduce its reliance on paper.
+
+The accounting manager is concerned that moving to automated systems could introduce new risks.
+
+The accounting manager (judge) wants a plan that improves speed and accuracy. The recommendation should include:
+- How to process accounts payable, including maintaining vendor files and taking discounts
+- How to process accounts receivable, including posting payments and following up on late accounts
+- How to identify and correct accounting errors such as the duplicate payments
+- How to integrate technology and preserve automated records safely
+
+You will present your recommendation to the accounting manager (judge) in a role-play to take place in the manager's office. The accounting manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the accounting manager's (judge's) questions, the accounting manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you prevent duplicate payments in the new system?
+- Which customers would you contact first about late invoices?
+- How should automated records be backed up and protected?
+HOOK: A furniture distributor's customers pay in 58 days and its duplicate payments cost $9,400.
+
+=== state | chief accountant of PIONEER AIR FREIGHT
+PIS:
+- FI:642
+- FI:690
+- FI:691
+- FI:692
+- FI:693
+SITUATION:
+You are to assume the role of financial accountant for PIONEER AIR FREIGHT, a company that owns 14 cargo aircraft and several ground vehicles. The chief accountant (judge) has asked you to recommend how to record and report the company's long-term assets and liabilities after a year of major purchases.
+
+PIONEER AIR FREIGHT bought two aircraft for $31 million and financed 80 percent with bonds. It also built a sorting facility for $9 million and recorded a $2.2 million provision for possible customer claims from a delayed shipment. The company has been using straight-line depreciation but is considering a method that records more depreciation in the early years.
+
+Some of the company's older equipment is no longer used, but remains on the books at its original cost less depreciation. The company's auditors have asked how the facility's value and useful life were estimated, and lenders have asked how the bonds will be shown in the financial statements.
+
+The chief accountant has noticed that the company's profit would be higher this year using straight-line depreciation, and executives have a bonus tied to profit.
+
+The chief accountant (judge) wants records that are accurate and defensible. The recommendation should include:
+- The nature of long-term assets and how they are first recorded
+- The methods used to value long-term assets and how depreciation should be chosen
+- How to account for the bonds payable and other long-term liabilities
+- How to account for the provision for claims
+
+You will present your recommendation to the chief accountant (judge) in a role-play to take place in the chief accountant's office. The chief accountant (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief accountant's (judge's) questions, the chief accountant (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which depreciation method would you recommend, and why?
+- How should the unused equipment be shown in the statements?
+- Why should the bonus affect no one's choice of method?
+HOOK: A freight company bought $31 million of aircraft and must choose a depreciation method tied to bonuses.
+
+=== icdc | chief financial officer of EVERGREEN HOME PRODUCTS
+PIS:
+- FI:718
+- FI:719
+- FI:723
+- FI:728
+- FI:394
+SITUATION:
+You are to assume the role of management accounting consultant for EVERGREEN HOME PRODUCTS, a manufacturer of cabinets and shelving with three plants and 520 employees. The chief financial officer (judge) has asked you to recommend how to use management accounting to plan a new product line.
+
+EVERGREEN HOME PRODUCTS expects to launch a line of modular shelving that will sell for $140 per unit. Variable costs are $72 a unit, and fixed costs for the line are estimated at $1.36 million a year. Sales forecasts range from 15,000 to 28,000 units, depending on how customers respond. The company has used a budget set once a year at the top, and plant managers say that it does not reflect changes in volume.
+
+The company uses a job-costing system for custom cabinets but has no clear way to cost mass-produced items. A recent review showed that overhead is allocated equally to all products, which makes some custom products look more profitable than they are.
+
+The chief financial officer has asked for a plan that supports a go or no-go decision in three weeks.
+
+The chief financial officer (judge) wants analysis that holds up. The recommendation should include:
+- How to use cost-volume-profit analysis to find the break-even volume for the new line
+- Which cost accounting system should be used for the new line and how overhead should be allocated
+- How flexible budgets would help managers when volume changes
+- Which type of budgeting system fits the company and how to project revenues and expenses
+
+You will present your recommendation to the chief financial officer (judge) in a role-play to take place in the executive conference room. The chief financial officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief financial officer's (judge's) questions, the chief financial officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What is the break-even volume, and how likely is it to be reached?
+- Why might equal overhead allocation mislead managers?
+- What would you recommend if the forecast is only 15,000 units?
+HOOK: A cabinet maker needs about 20,000 shelving units a year to break even and forecasts range from 15,000 to 28,000.
+
+=== icdc | director of finance of CASCADE COMMUNITY HOSPITAL
+PIS:
+- FI:344
+- FI:714
+- FI:388
+- PD:296
+- BL:088
+SITUATION:
+You are to assume the role of financial reporting advisor for CASCADE COMMUNITY HOSPITAL, a nonprofit hospital with 380 beds and $410 million in annual revenue. The director of finance (judge) has asked you to recommend how to prepare for an external audit and improve the annual report.
+
+Last year's audit identified a material weakness in the way the hospital recorded revenue from patients whose insurance denied claims. The hospital had recorded $19 million as collected that it later wrote off. The board's audit committee has asked for a plan so that the next report is accurate, and a bond rating agency will review the hospital's report before a planned $60 million bond issue.
+
+The hospital's staff are unsure how audit procedures work and which accounting standards apply. The annual report is long and difficult to read, and trustees have said that they could not tell whether the hospital's finances were improving or declining. The hospital's lawyers have warned that financial reporting must comply with legal requirements.
+
+The director of finance has eight weeks to prepare.
+
+The director of finance (judge) wants a plan that earns the auditors' and the board's trust. The recommendation should include:
+- The nature of audits and assurance engagements and how auditors test the hospital's records
+- The auditing techniques and procedures that apply to the revenue problem
+- How accounting standards guide the way revenue and write-offs are recorded
+- How the annual report should be organized so that trustees and lenders can understand it, and how to comply with financial reporting rules
+
+You will present your recommendation to the director of finance (judge) in a role-play to take place in the director's office. The director of finance (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of finance (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you test whether recorded revenue was really collectible?
+- What should the annual report tell trustees that it does not tell them now?
+- How would you explain the $19 million write-off to the bond rating agency?
+HOOK: A hospital wrote off $19 million it had counted as collected and a $60 million bond sale is coming.
+
+=== icdc | partner of BAYVIEW TAX & ADVISORY
+PIS:
+- FI:484
+- FI:485
+- FI:696
+- FI:697
+- FI:698
+SITUATION:
+You are to assume the role of senior tax accountant for BAYVIEW TAX & ADVISORY, a firm that prepares returns for 1,100 individuals and 160 small businesses. The partner (judge) has asked you to recommend how to handle tax matters for a client who is a growing online retailer and whose records are incomplete.
+
+The client, a retailer named WILLOW & ASH, had sales of $620,000 last year, sells to customers in 14 states and uses contractors for packing and customer service. The owner kept receipts in a shoebox and has not collected sales tax in most states. The owner also took $38,000 from the business for personal use and recorded it as "supplies."
+
+The client's return is due in six weeks, and the owner is asking the firm to report lower income to keep taxes down. The partner is aware that the firm's reputation and license depend on accurate returns and that several states may seek back taxes from the client.
+
+The partner is also concerned about the firm's own record keeping, since the client's files are missing about a quarter of the documents.
+
+The partner (judge) wants advice that is honest and practical. The recommendation should include:
+- The record keeping procedures that the client needs for tax accounting
+- How to identify the tax issues for this client, including sales tax in multiple states
+- How to calculate the taxes owed and account for them
+- How to prepare a return honestly and respond to the owner's request
+
+You will present your recommendation to the partner (judge) in a role-play to take place in the partner's office. The partner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the partner's (judge's) questions, the partner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How should the $38,000 recorded as supplies be treated?
+- What would you say to the owner who asks you to report lower income?
+- Which states would you deal with first, and why?
+HOOK: An online retailer's owner wants lower reported income after taking $38,000 and booking it as supplies.

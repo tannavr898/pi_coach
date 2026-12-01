@@ -1,0 +1,289 @@
+=== district | catering and events manager of WILLOW CREEK INN
+PIS:
+- PJ:011
+- PJ:012
+- PJ:034
+- PJ:035
+- PJ:037
+SITUATION:
+You are to assume the role of event planners, working with your teammate, for WILLOW CREEK INN, a 60-room inn with a garden and a ballroom that seats 150. The catering and events manager (judge) has asked your team to recommend how to plan a wedding for a couple who are paying $24,000 and expect 130 guests.
+
+The couple, KARINA and JOSH, have told the inn that they want a ceremony in the garden followed by dinner in the ballroom and a late-night snack. The event is in five months, and the inn has not yet decided on a timeline. A garden wedding last year was moved indoors on short notice because of rain, and the bride was upset with the way the change was handled. The couple has also said that some guests have dietary needs and that their families will arrive from several states.
+
+The inn's planning has been done by one employee using a list on paper. The catering and events manager believes that a clear process would reduce errors and give the couple confidence. Other events are booked on the same weekend, and a conference group has reserved half of the inn's rooms.
+
+The catering and events manager would like your team to show how planning for events works from the first meeting to the final day.
+
+The catering and events manager (judge) wants a plan that is organized and flexible. The recommendation should include:
+- The nature of event planning and the difference between planning and managing an event
+- A timeline for the five months before the wedding
+- How to set up the registration or guest list process and track responses
+- How to identify food and beverage requirements, including dietary needs
+
+Both members of the team should take part in the presentation. You will present your recommendation to the catering and events manager (judge) in a role-play to take place in the manager's office. The catering and events manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the catering and events manager's (judge's) questions, the catering and events manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you decide about the rain plan at the first meeting?
+- How would you track guest responses and dietary needs?
+- What would be the first three items on the timeline?
+HOOK: An inn's 130-guest garden wedding needs a rain plan after last year's last-minute move indoors.
+
+=== district | director of conference services of BAYFRONT CONVENTION HOTEL
+PIS:
+- PJ:031
+- PJ:057
+- PJ:028
+- PJ:040
+- PJ:041
+SITUATION:
+You are to assume the role of conference services coordinators, working with your teammate, for BAYFRONT CONVENTION HOTEL, a hotel with 400 rooms and 20 meeting rooms. The director of conference services (judge) has asked your team to recommend how to set up meeting rooms for a regional sales conference.
+
+The conference, run by a pharmaceutical company, will take place over three days with 220 attendees. It includes a general session for everyone, four breakout sessions, a working lunch and an evening reception. The client's planner sent a short note that lists "projector, microphones and chairs," and the hotel's last similar event had problems, including a room that was set for 80 people when 140 came and a broken microphone during the keynote.
+
+The hotel's staff use room specification sheets, but some of them are filled out by hand and arrive late to the setup team. The client has asked for a theater setup for the general session, rounds of eight for lunch and a layout that lets people move easily between rooms. The decor has been left open, and the client has a budget for modest touches.
+
+The director of conference services wants a plan that avoids surprises on the day.
+
+The director of conference services (judge) wants details the setup team can use. The recommendation should include:
+- How to define the conference room and banquet requirements for each session
+- How to complete room specification sheets and document site specifications
+- How to identify the audio and visual requirements and test them in advance
+- How to determine site layout, decor and amenities that fit the client's budget
+
+Both members of the team should take part in the presentation. You will present your recommendation to the director of conference services (judge) in a role-play to take place in the director's office. The director of conference services (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of conference services (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you ask the client's planner before finalizing the layout?
+- How would you prevent a microphone failure during the keynote?
+- How would you handle a room that is too small for the number of attendees?
+HOOK: A hotel's last conference set a room for 80 and 140 people came.
+
+=== district | director of guest services of CEDARBROOK RESORT
+PIS:
+- PM:297
+- PM:298
+- PM:299
+- CR:057
+- CR:058
+SITUATION:
+You are to assume the role of guest services consultants, working with your teammate, for CEDARBROOK RESORT, a resort with 180 rooms, a golf course and a spa. The director of guest services (judge) has asked your team to recommend how to improve the services that guests receive from arrival to departure.
+
+Guest surveys show that CEDARBROOK RESORT scores well on rooms and food, but scores lower on how guests are welcomed and how questions are answered. Several guests said that they were not told about the spa, the shuttle or the hours of the golf course, and one family did not learn about the kids' program until their last day. The concierge desk is busy only in the afternoon, and bellhops are rarely used.
+
+The resort's occupancy is 74 percent, and the director wants to raise it to 82 percent by increasing repeat visits and reviews. A competing resort has begun greeting guests with a welcome drink and a personal tour.
+
+The director has a budget of $20,000 for training and materials, and has asked your team to propose practical changes.
+
+The director of guest services (judge) wants a plan that makes guests feel known. The recommendation should include:
+- The role of guest services and the purpose of guest relations
+- The nature of concierge services and how the resort could use them
+- How to orient guests to the facility and offer services they will value
+- How to recommend alternatives when something is full or unavailable
+
+Both members of the team should take part in the presentation. You will present your recommendation to the director of guest services (judge) in a role-play to take place in the director's office. The director of guest services (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of guest services (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you tell a family at check-in that they should not miss?
+- How could the concierge desk be useful in the morning?
+- What would you offer a guest when the spa is fully booked?
+HOOK: A resort's guests love the rooms but one family learned about the kids' program on their last day.
+
+=== district | finance manager of HERITAGE EVENTS CENTER
+PIS:
+- FI:794
+- FI:795
+- FI:793
+- PI:071
+- BL:165
+SITUATION:
+You are to assume the role of event budget analysts, working with your teammate, for HERITAGE EVENTS CENTER, a venue that hosts weddings, fundraisers and trade shows. The finance manager (judge) has asked your team to recommend how to budget, price and insure a charity gala for 400 guests.
+
+The gala is a fundraiser for a children's hospital and is expected to raise $180,000. The hospital's committee has asked for a package price of $75 per guest for dinner, entertainment and decorations. The center's costs for food, staff and rentals would be about $62 per guest, which leaves little margin. A similar event last year went $14,000 over budget because of overtime and late additions.
+
+The center has no policy on event insurance, and the committee plans to serve alcohol and hire a live band and a fireworks display on the lawn. A guest's injury could lead to a claim, and some of the contracts the center signs include language about the center's responsibility that nobody has reviewed.
+
+The finance manager wants a plan that is profitable for the center and fair to the charity.
+
+The finance manager (judge) wants a budget that can be defended. The recommendation should include:
+- The nature of event budgeting and how to develop an event budget for the gala
+- Considerations in event pricing and whether $75 per guest is workable
+- The need for event insurance and what coverage to require
+- The legal issues affecting the event, including alcohol and fireworks
+
+Both members of the team should take part in the presentation. You will present your recommendation to the finance manager (judge) in a role-play to take place in the manager's office. The finance manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the finance manager's (judge's) questions, the finance manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Is $75 per guest a good price? Why or why not?
+- What coverage would you require before the event?
+- How would you prevent costs from growing as the event approaches?
+HOOK: An events center's gala for 400 guests has a $13 margin per head and a history of overspending by $14,000.
+
+=== state | marketing director of THE GRAND PAVILION
+PIS:
+- PM:288
+- PM:289
+- PR:319
+- PR:365
+- MP:043
+SITUATION:
+You are to assume the role of event marketing consultants, working with your teammate, for THE GRAND PAVILION, a venue with a 1,200-seat hall that has held a food and wine festival for six years. The marketing director (judge) has asked your team to recommend how to brand and promote the festival for its seventh year.
+
+Attendance peaked at 6,800 two years ago and fell to 4,900 last year after a competing festival began a month earlier in a nearby city. Survey responses show that long-time attendees, who are mostly over 45, are loyal but that younger visitors see the festival as "a event for their parents." The marketing budget is $85,000, and the festival is five months away.
+
+The marketing director wants to find new participants without losing current ones. Past marketing was mainly newspaper advertisements and a mailing list, and the festival's social media pages have not been updated for months. Word of mouth has always been strong among attendees.
+
+The marketing director has asked your team to describe how the festival should be branded and positioned and how segments of the market should be defined.
+
+The marketing director (judge) wants a plan with a clear identity. The recommendation should include:
+- The nature of event branding and the factors used to position the festival against its competitor
+- The event market segments the festival should serve and the profile of a typical participant in each
+- How to use word of mouth and social media to reach younger visitors
+- How the festival's brand should be expressed across the venue, the website and communication
+
+Both members of the team should take part in the presentation. You will present your recommendation to the marketing director (judge) in a role-play to take place in the director's office. The marketing director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the marketing director's (judge's) questions, the marketing director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you attract younger visitors without losing the long-time attendees?
+- What makes this festival different from the competitor's?
+- How would you decide how much of the $85,000 to spend on social media?
+HOOK: A food and wine festival fell from 6,800 to 4,900 visitors and younger people call it their parents' event.
+
+=== state | director of events of CITYWIDE SPORTS COMMISSION
+PIS:
+- HR:557
+- HR:558
+- HR:563
+- EC:053
+- PJ:070
+SITUATION:
+You are to assume the role of event staffing consultants, working with your teammate, for CITYWIDE SPORTS COMMISSION, an organization that runs a three-day marathon weekend with 18,000 runners and 90,000 spectators. The director of events (judge) has asked your team to recommend how to staff the event and manage crowds.
+
+The marathon requires about 1,400 workers and volunteers for registration, water stations, traffic control, medical help and cleanup. Last year, 220 volunteers who had signed up did not appear, and two water stations ran out of cups for 20 minutes. A union representing the city's stagehands has said that its members must be paid for work that volunteers have done in past years at the expo.
+
+Crowds at the finish line and the expo became congested, and a runner who collapsed was not reached by medics for nearly nine minutes. The commission uses a mix of part-time employees, contractors and volunteers, and each group has received different information.
+
+The director wants a staffing plan that is safe and fair and that the commission can afford.
+
+The director of events (judge) wants a plan that works on the day. The recommendation should include:
+- How to determine staffing needs for the event and consider alternative staffing options
+- How to evaluate volunteer needs and keep volunteers committed
+- How the impact of unions affects the event and how to respond to the stagehands' demand
+- How to use crowd management strategies at the finish line and the expo
+
+Both members of the team should take part in the presentation. You will present your recommendation to the director of events (judge) in a role-play to take place in the commission's office. The director of events (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of events (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you reduce the number of volunteers who do not show up?
+- What would you say to the stagehands' union?
+- What changes would you make to the finish-line layout?
+HOOK: A marathon lost 220 volunteers last year and a runner waited nine minutes for medics.
+
+=== state | sales director of SUMMIT PLAZA HOTEL & CONFERENCE CENTER
+PIS:
+- BL:169
+- SE:381
+- SE:496
+- SE:494
+- SE:112
+SITUATION:
+You are to assume the role of hotel sales consultants, working with your teammate, for SUMMIT PLAZA HOTEL & CONFERENCE CENTER, a hotel with 280 rooms that earns 55 percent of its revenue from corporate groups and events. The sales director (judge) has asked your team to recommend how to manage the hotel's largest accounts and win new ones.
+
+The hotel's top five corporate clients account for 31 percent of its revenue, and one of them, a software company that spends $1.1 million a year, has said that it is asking three other hotels for bids. The hotel manages a second property for an investment group under a management contract, and the owner has complained about low profit.
+
+The hotel's salespeople sell to individual travelers and to organizations, and the sales director has noticed that they treat both buyers the same way. Organizational buyers, such as meeting planners, take longer, involve several decision makers and compare many hotels. The director believes that identifying the sales opportunities earlier would help.
+
+The director has a budget of $60,000 and six sales employees.
+
+The sales director (judge) wants relationships that last. The recommendation should include:
+- The difference between consumer and organizational buying behavior and what it means for the hotel
+- The nature of key account management and a plan for the software company
+- The factors considered when determining which lodging sales opportunities to pursue
+- How a hotel management contract affects the hotel's responsibilities to the owner
+
+Both members of the team should take part in the presentation. You will present your recommendation to the sales director (judge) in a role-play to take place in the director's office. The sales director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the sales director's (judge's) questions, the sales director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you do first to keep the software company's business?
+- How would you decide which prospects deserve the most time?
+- How would you respond to the property owner's complaint about profit?
+HOOK: A hotel's software client worth $1.1 million a year is collecting bids from three rivals.
+
+=== icdc | risk director of OCEANSIDE EVENTS GROUP
+PIS:
+- RM:098
+- PJ:036
+- PJ:070
+- PJ:071
+- FI:793
+SITUATION:
+You are to assume the role of event risk consultants, working with your teammate, for OCEANSIDE EVENTS GROUP, a company that produces outdoor concerts and festivals for crowds of 5,000 to 30,000. The risk director (judge) has asked your team to recommend how to plan for safety and risk at a new three-day music festival.
+
+The festival will take place at a seaside park in August. The expected attendance is 25,000 per day, and the event includes six stages, food vendors, a camping area and a beach. Forecasts show that heat could exceed 95 degrees, and a storm warning forced a different event to evacuate last year. The park has two narrow entrances, and a recent festival nearby had a crowd crush that injured 14 people.
+
+The company's insurance carrier has asked for a risk plan before it will issue coverage, and the local government will not grant a permit without a safety plan. The company has $1.4 million in its budget for safety, staffing and medical services.
+
+The risk director also knows that the festival's schedule and sponsor commitments leave little room to cancel.
+
+The risk director (judge) wants a plan that protects attendees and the company. The recommendation should include:
+- The risks to successful event execution and how to rank them
+- How to identify health and safety requirements and plan for heat and weather
+- How to use crowd management strategies and monitor event areas, including the entrances
+- The need for event insurance and how the plan affects the company's coverage
+
+Both members of the team should take part in the presentation. You will present your recommendation to the risk director (judge) in a role-play to take place in the director's office. The risk director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the risk director's (judge's) questions, the risk director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which risk would you address first, and why?
+- At what point would you cancel or delay a performance because of weather?
+- How would you manage the narrow entrances?
+HOOK: A 25,000-person beach festival has narrow entrances, 95-degree heat and a nearby crowd crush in memory.
+
+=== icdc | chief technology officer of PRIME EVENTS TECHNOLOGY
+PIS:
+- NF:293
+- NF:294
+- NF:296
+- NF:297
+- NF:130
+SITUATION:
+You are to assume the role of event technology consultants, working with your teammate, for PRIME EVENTS TECHNOLOGY, a company that provides registration and scheduling systems to conferences with 500 to 10,000 attendees. The chief technology officer (judge) has asked your team to recommend how to improve its system and respond to a data security problem.
+
+At a recent conference with 4,000 attendees, the registration system slowed during check-in, lines grew to 45 minutes and the mobile app crashed twice. A team member shared a document that contained attendees' phone numbers and meal choices through an unsecured link, and a sponsor received it by mistake. Organizers have said that they cannot see in real time how many people are in each session.
+
+The company has $700,000 to improve its products. Clients are requesting live attendance tracking, mobile check-in, networking tools and project management software for planners. Several clients have asked how the company protects attendees' information.
+
+The chief technology officer wants a plan that is secure and that clients can trust.
+
+The chief technology officer (judge) wants a plan that fixes the problems and adds value. The recommendation should include:
+- The role of an event management system and how it should handle registration and attendee data
+- How to use mobile applications to improve participation and check-in
+- How to use event-management tools to monitor attendance in real time
+- How to share documents securely and use project-management software for planning
+
+Both members of the team should take part in the presentation. You will present your recommendation to the chief technology officer (judge) in a role-play to take place in the executive office. The chief technology officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief technology officer's (judge's) questions, the chief technology officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you prevent check-in lines from growing to 45 minutes?
+- What should the company tell the attendees whose information was shared?
+- Which new feature would you build first, and why?
+HOOK: An event technology firm's check-in lines hit 45 minutes and a link exposed attendees' phone numbers.
+
+=== icdc | merchandise director of BLUE HARBOR FESTIVAL ORGANIZATION
+PIS:
+- OP:534
+- OP:535
+- OP:536
+- OP:532
+- OP:533
+SITUATION:
+You are to assume the role of event merchandise consultants, working with your teammate, for BLUE HARBOR FESTIVAL ORGANIZATION, a nonprofit that produces a sailing festival every summer for 70,000 visitors. The merchandise director (judge) has asked your team to recommend how to plan the festival's merchandise and activities.
+
+The festival sells T-shirts, hats and souvenir items and earned $210,000 from merchandise last year, but about 22 percent of the items were left over and discounted. At peak times, popular sizes of T-shirts sold out in four hours, and customers who wanted them waited in line without being served. The organization has not tracked what each location sells.
+
+The festival is adding family activities, a youth regatta and an evening concert, and the merchandise director would like merchandise to support them. The organization's sponsors have asked to have their logos on some items, and the budget for merchandise purchases is $120,000.
+
+The merchandise director has asked your team to propose how to decide what to sell, how much to buy and how to link the products to the festival's design.
+
+The merchandise director (judge) wants a plan that earns revenue and fits the event. The recommendation should include:
+- How to determine which event-hosted merchandise to offer
+- How to determine quantities and avoid both sell-outs and leftover goods
+- How to purchase merchandise and manage vendors, including sponsor-branded items
+- How to coordinate the design of event-related activities and materials so that they match
+
+Both members of the team should take part in the presentation. You will present your recommendation to the merchandise director (judge) in a role-play to take place in the organization's office. The merchandise director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the merchandise director's (judge's) questions, the merchandise director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you decide how many T-shirts of each size to buy?
+- How would you handle sponsor logos on merchandise?
+- What would you do with leftover items after the festival?
+HOOK: A sailing festival's T-shirts sold out in four hours while 22 percent of its other merchandise was marked down.

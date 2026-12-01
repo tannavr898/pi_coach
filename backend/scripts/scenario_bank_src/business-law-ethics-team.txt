@@ -1,0 +1,289 @@
+=== district | owner of BAYSIDE PRINT & SIGN
+PIS:
+- BL:084
+- BL:085
+- BL:002
+- BL:001
+- BL:069
+SITUATION:
+You are to assume the role of business law consultants, working with your teammate, for BAYSIDE PRINT & SIGN, a small company that makes signs and banners for local businesses. The owner (judge) has asked your team to explain how to handle a contract dispute with a customer.
+
+The customer, a restaurant, ordered a set of outdoor signs for $8,400 and paid half of it in advance. The signs were to be delivered by June 1 for a grand opening. A supplier's delay meant that the signs arrived on June 12, and the restaurant had already purchased temporary signs for $1,100. The restaurant now says that it will not pay the balance and wants to cancel the contract and be refunded.
+
+The owner believes that the company did its best, and that the contract does not mention the date as essential. The contract was written on a form that the owner found online and contains little about what happens if work is late. The owner is also worried about what could be said in reviews and wants to avoid a lawsuit.
+
+The owner would like your team to explain the legal issues in plain terms and recommend how to proceed.
+
+The owner (judge) wants practical legal advice. The recommendation should include:
+- The nature of legally binding contracts and what makes a contract's terms enforceable
+- The meaning of contract suspension and termination and whether the restaurant may cancel
+- The legal issues affecting businesses in a dispute like this and the possible consequences
+- How to avoid similar disputes by changing the contract
+
+Both members of the team should take part in the presentation. You will present your recommendation to the owner (judge) in a role-play to take place in the owner's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Can the restaurant cancel the contract because the signs were 11 days late?
+- What would you do about the $1,100 for temporary signs?
+- What would you add to the contract so this does not happen again?
+HOOK: A sign company delivered 11 days late and the restaurant refuses to pay the balance.
+
+=== district | compliance manager of SUNNYVALE FOOD DISTRIBUTORS
+PIS:
+- BL:162
+- BL:163
+- BL:001
+- SM:082
+- SM:083
+SITUATION:
+You are to assume the role of compliance consultants, working with your teammate, for SUNNYVALE FOOD DISTRIBUTORS, a company with 90 employees that delivers food to restaurants and schools. The compliance manager (judge) has asked your team to recommend how to set up a compliance program.
+
+SUNNYVALE FOOD DISTRIBUTORS received a warning from a state agency about incomplete delivery temperature records. The company has no written compliance procedures, and employees are unsure which laws apply to them. The company has also been asked by a large school district to show that it follows rules on food safety, labor and the environment before renewing its contract of $1.3 million a year.
+
+A driver recently said that he was told to skip a safety inspection to meet a deadline, and the company has no system for employees to report concerns. The company's owner wants to do the right thing but is concerned about the cost of a program.
+
+The compliance manager would like your team to explain what compliance means and to recommend a program that fits a business of this size.
+
+The compliance manager (judge) wants a program that is realistic and effective. The recommendation should include:
+- The nature of a compliance program and the elements that it must include
+- How to comply with the spirit and intent of laws and regulations and not only their wording
+- The legal issues affecting this business and the agencies that oversee it
+- The role of corporate social responsibility and how to monitor compliance
+
+Both members of the team should take part in the presentation. You will present your recommendation to the compliance manager (judge) in a role-play to take place in the manager's office. The compliance manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the compliance manager's (judge's) questions, the compliance manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should the company do about the driver who was told to skip the inspection?
+- What are the first three elements of a compliance program for a company this size?
+- How would you show the school district that the company is compliant?
+HOOK: A food distributor has no written compliance rules and a $1.3 million school contract up for renewal.
+
+=== district | owner of COMMON GROUND MEDIATION CENTER
+PIS:
+- BL:159
+- BL:160
+- BL:161
+- BL:070
+- BL:068
+SITUATION:
+You are to assume the role of dispute resolution advisors, working with your teammate, for COMMON GROUND MEDIATION CENTER, a company that helps businesses settle conflicts. The owner (judge) has asked your team to explain how a local landscaping company should handle a dispute with a client.
+
+The landscaping company, GREEN EDGE, installed a patio and plants for a homeowner for $19,000. The homeowner says that part of the patio has sunk and that several plants died, and is demanding $12,000 to fix the problems. GREEN EDGE says that the plants died because of the homeowner's watering and that the patio settled because of recent heavy rain. The homeowner has said that she will sue if the problem is not fixed.
+
+GREEN EDGE has never been in a lawsuit and does not know how one works. The owner of GREEN EDGE is worried about the expense and the time it could take, and has said that the dispute is hurting its reputation. The center must explain the options clearly and recommend one.
+
+The owner of the center would like your team to show how the legal system and alternatives to a trial could resolve the dispute.
+
+The owner (judge) wants clear advice. The recommendation should include:
+- The nature of legal procedure and the United States judicial system, including the courts that could hear the dispute
+- The steps of the litigation process and what it would cost GREEN EDGE
+- How arbitration and mediation work and how they differ from litigation
+- The factors affecting the settlement of legal matters and a recommendation for GREEN EDGE
+
+Both members of the team should take part in the presentation. You will present your recommendation to the owner (judge) in a role-play to take place in the center's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Would you recommend mediation or arbitration here, and why?
+- What could GREEN EDGE lose by going to court?
+- What would make a settlement likely?
+HOOK: A landscaper faces a $12,000 demand over a sinking patio and dead plants and fears a lawsuit.
+
+=== district | owner of PIXEL & PRESS DESIGN STUDIO
+PIS:
+- BL:051
+- BL:072
+- BL:002
+- BL:001
+- BL:074
+SITUATION:
+You are to assume the role of legal advisors, working with your teammate, for PIXEL & PRESS DESIGN STUDIO, a studio with eight employees that creates logos and websites. The owner (judge) has asked your team to explain how the studio should protect its work and manage its relationship with freelancers.
+
+The studio recently discovered that a former freelance designer used a logo that she created for a client in her own portfolio and sold a similar design to another company. The studio's agreement with the freelancer was a one-page email, and it did not say who owns the work. A client has also asked who is responsible if a design is later found to look like another company's trademark.
+
+The studio's employees sign no agreements about confidential client information, and the owner is aware that one employee has been talking to a competitor. Government agencies that regulate advertising have recently announced stricter rules on how designers promote their work.
+
+The owner would like your team to explain the legal protections the studio has and does not have, and to recommend steps.
+
+The owner (judge) wants advice that protects the business. The recommendation should include:
+- Methods used to protect intellectual property and how they apply to the logos
+- The nature of agency relationships and whether freelancers act on behalf of the studio
+- What makes a contract legally binding and what a freelancer agreement should include
+- The role of administrative law and agencies that regulate advertising
+
+Both members of the team should take part in the presentation. You will present your recommendation to the owner (judge) in a role-play to take place in the studio's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Who owns the logo the freelancer created?
+- What should the studio do about the logo that was resold?
+- What should be in every future freelancer agreement?
+HOOK: A design studio's freelancer resold a client's logo and the agreement never said who owned it.
+
+=== state | director of international sales at HARBORGATE MACHINERY
+PIS:
+- BL:127
+- BL:128
+- BL:156
+- BL:145
+- BL:126
+SITUATION:
+You are to assume the role of export compliance consultants, working with your teammate, for HARBORGATE MACHINERY, a company that makes industrial equipment and plans to expand its exports from 8 percent to 25 percent of sales. The director of international sales (judge) has asked your team to recommend how to meet legal requirements before shipping to new markets.
+
+HARBORGATE MACHINERY has received an order for $2.7 million of equipment from a distributor in a country that is subject to some trade restrictions. The equipment has parts that could also be used for military purposes. The distributor has asked the company to label the shipment as "agricultural equipment" to reduce customs fees, and it wants delivery within 30 days.
+
+The company has no export manager, and a previous shipment was delayed for six weeks at the port because of missing documents. Several large customers are in regions where bribery is common, and an agent has proposed a payment to a customs officer to speed clearance.
+
+The director wants to grow exports, but a violation could lead to fines and the loss of the company's right to export.
+
+The director of international sales (judge) wants a plan that is lawful and profitable. The recommendation should include:
+- The nature of import and export law and the licenses that may be required
+- How to obtain releases and clearances to export products and avoid delay
+- The regulations restricting trade with certain customers and how to screen the distributor
+- How to respond to the labeling request and the proposed payment
+
+Both members of the team should take part in the presentation. You will present your recommendation to the director of international sales (judge) in a role-play to take place in the director's office. The director of international sales (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of international sales (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the company agree to label the shipment as agricultural equipment? Why or why not?
+- How would you respond to the agent who proposes a payment to the customs officer?
+- What would you set up first before expanding exports?
+HOOK: A machinery maker is asked to label military-capable parts as farm equipment to cut customs fees.
+
+=== state | director of sustainability of TIDEWATER APPAREL GROUP
+PIS:
+- SM:082
+- SM:083
+- SM:084
+- OP:677
+- SM:087
+SITUATION:
+You are to assume the role of corporate responsibility consultants, working with your teammate, for TIDEWATER APPAREL GROUP, a clothing company with 230 stores and suppliers in six countries. The director of sustainability (judge) has asked your team to recommend how to manage and measure the company's social responsibility.
+
+TIDEWATER APPAREL GROUP has published a pledge to "ensure fair labor and safe factories throughout our supply chain." A news report found that a supplier that makes 12 percent of its products requires employees to work 14-hour days and paid below the legal wage. The company's audits of suppliers are announced in advance, and the audit of that factory last year found no problems.
+
+Investors have asked how the company measures its performance on social goals, and an employee group has asked the company to link executive bonuses to those goals. The company is also planning a reorganization that will combine its sourcing and compliance teams.
+
+The director has $2 million and 60 days to present a plan to the board.
+
+The director of sustainability (judge) wants a plan that is honest and measurable. The recommendation should include:
+- The nature of corporate social responsibility and how the company's pledge should be treated
+- How to monitor compliance with responsibility commitments, including unannounced audits
+- How to measure corporate social responsibility performance in ways investors can trust
+- The ethical considerations in the supply chain and the effect of the reorganization
+
+Both members of the team should take part in the presentation. You will present your recommendation to the director of sustainability (judge) in a role-play to take place in the director's office. The director of sustainability (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of sustainability (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should the company do right now about the factory in the news report?
+- Why were last year's announced audits unreliable?
+- Should executive bonuses depend on these goals? Why or why not?
+HOOK: An apparel company's fair-labor pledge meets a report of 14-hour days at a supplier it audited with notice.
+
+=== state | human resources director of PRAIRIE TECH SOLUTIONS
+PIS:
+- HR:452
+- HR:515
+- BL:074
+- BL:069
+- OP:339
+SITUATION:
+You are to assume the role of employment law advisors, working with your teammate, for PRAIRIE TECH SOLUTIONS, a company with 650 employees that provides software and support to local governments. The human resources director (judge) has asked your team to recommend how to respond to several workplace issues.
+
+A group of employees in the support center has asked to form a union because of mandatory overtime and long hours during contract deadlines. A woman engineer has filed a complaint that she was passed over for a promotion and that her manager made comments about her family plans. At a company event, an employee fell from an unsafe stage, and the company is being asked about its responsibility.
+
+The company has employees in four states with different laws, and its policies on diversity were written five years ago. A manager has said that he would like to discourage the union effort by shifting some employees' schedules.
+
+The human resources director has called a meeting and wants your team's guidance on what the law allows.
+
+The human resources director (judge) wants advice that is lawful and fair. The recommendation should include:
+- Labor-relations issues and how the company should respond to the union request
+- Issues associated with workplace diversity and the engineer's complaint
+- The role of administrative law and agencies that enforce workplace rules
+- The torts that could arise from the injury at the event and legal considerations in operations
+
+Both members of the team should take part in the presentation. You will present your recommendation to the human resources director (judge) in a role-play to take place in the director's office. The human resources director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the human resources director's (judge's) questions, the human resources director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Is it acceptable to shift schedules to discourage the union effort? Why or why not?
+- How should the company investigate the engineer's complaint?
+- What could make the company responsible for the injury at the event?
+HOOK: A software company faces a union request, a promotion complaint and an injury at a company event.
+
+=== icdc | chief compliance officer of CROSSBORDER ENERGY PARTNERS
+PIS:
+- RM:065
+- RM:088
+- EC:140
+- BL:156
+- BL:162
+SITUATION:
+You are to assume the role of global compliance consultants, working with your teammate, for CROSSBORDER ENERGY PARTNERS, a company with projects in 14 countries and 2,800 employees. The chief compliance officer (judge) has asked your team to recommend how to manage legal and ethical risk in international operations.
+
+CROSSBORDER ENERGY PARTNERS learned that a consultant it hired to obtain a permit in one country paid $180,000 to an official, and the payment was recorded as "consulting fees." The company's contracts with partners in three other countries do not describe what the partner may do on the company's behalf. A customer in a different region appears on a government list that restricts sales, and a sale of $9 million is pending.
+
+The company's code of conduct has not been translated, and employees in several countries have said that they do not know how to report a concern. The company's board has asked for a risk assessment, and regulators have said they will visit in 90 days.
+
+The chief compliance officer wants a program that is credible and that protects employees who speak up.
+
+The chief compliance officer (judge) wants a plan that prevents a repeat. The recommendation should include:
+- The nature of global risk and the indicators used to manage it
+- The impact of bribery and foreign payments and how to respond to the $180,000 payment
+- How to handle the regulations that restrict customers and what to do about the pending sale
+- The elements of a compliance program that works across languages and cultures
+
+Both members of the team should take part in the presentation. You will present your recommendation to the chief compliance officer (judge) in a role-play to take place in the executive conference room. The chief compliance officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief compliance officer's (judge's) questions, the chief compliance officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should the company do first about the $180,000 payment?
+- Should the $9 million sale go forward? Why or why not?
+- How would you make sure employees in every country can report concerns?
+HOOK: An energy company's consultant paid an official $180,000 booked as fees, and regulators arrive in 90 days.
+
+=== icdc | general counsel of MERCURY HEALTH ANALYTICS
+PIS:
+- KM:002
+- KM:004
+- NF:076
+- KM:001
+- KM:003
+SITUATION:
+You are to assume the role of knowledge and legal advisors, working with your teammate, for MERCURY HEALTH ANALYTICS, a company that analyzes data from hospitals and sells insights to drug companies. The general counsel (judge) has asked your team to recommend how to manage knowledge, data and ethics after a dispute.
+
+A former employee has joined a competitor and took a set of models and a customer list that he says he built himself. The company has no clear rules about who owns the work that employees produce and does not control who may copy files. A hospital customer has also complained that its patient data were used for a purpose that was not mentioned in the contract.
+
+The company stores its knowledge in shared drives, email and individual laptops, and employees say that they cannot find what they need. The company is considering a knowledge management system that would capture employees' expertise, and it has been asked how the system would protect sensitive information.
+
+The general counsel has $1.1 million and wants a plan that supports growth and manages legal and ethical risk.
+
+The general counsel (judge) wants a plan that protects the company and its customers. The recommendation should include:
+- The nature of knowledge management and the technology the company could use
+- The legal considerations for knowledge management, including ownership of employees' work
+- The ethical role of knowledge management, including the use of the hospital's data
+- The legal issues associated with information management and how to respond to the former employee
+
+Both members of the team should take part in the presentation. You will present your recommendation to the general counsel (judge) in a role-play to take place in the counsel's office. The general counsel (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the general counsel's (judge's) questions, the general counsel (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should the company do about the data used without the hospital's agreement?
+- Who owns the models the former employee built?
+- How would the new system protect confidential information?
+HOOK: A health data company's ex-employee left with models and a customer list and its contracts never said who owns them.
+
+=== icdc | chief risk officer of NORTHBRIDGE CHEMICAL
+PIS:
+- RM:041
+- RM:043
+- RM:092
+- OP:339
+- BL:162
+SITUATION:
+You are to assume the role of risk and ethics consultants, working with your teammate, for NORTHBRIDGE CHEMICAL, a company with plants in three countries. The chief risk officer (judge) has asked your team to recommend how to manage legal and ethical risk after a leak at one plant.
+
+A leak at a plant released a chemical that sent 22 people to hospitals, including residents who live nearby. A review found that the plant's sensors had been turned off to reduce false alarms and that managers had been told to keep costs low. The company's risk report did not mention this risk, and the board was not told that the plant was operating with several warnings.
+
+The company faces possible fines and lawsuits, and local authorities have asked for records. The plants in the other countries have different standards, and a manager has proposed that the company follow only the local rules at each one. Insurance covers $50 million, and the damage claims could be larger.
+
+The chief risk officer wants to restore trust and prevent a repeat.
+
+The chief risk officer (judge) wants a plan that is honest and practical. The recommendation should include:
+- The role of ethics in risk management and how the decision to turn off the sensors should be viewed
+- The legal considerations that affect risk management and the company's duties to the community
+- The international considerations affecting risk and whether to follow only local standards
+- How to build a compliance program that reports risks to the board
+
+Both members of the team should take part in the presentation. You will present your recommendation to the chief risk officer (judge) in a role-play to take place in the executive office. The chief risk officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief risk officer's (judge's) questions, the chief risk officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the company follow only local rules at each plant? Why or why not?
+- What should the company tell the residents who were hospitalized?
+- How would you make sure the board hears about warnings in the future?
+HOOK: A chemical plant's leak hospitalized 22 people after managers switched off sensors to cut false alarms.

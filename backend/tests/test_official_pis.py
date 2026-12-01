@@ -51,7 +51,11 @@ def test_official_scenario_uses_real_pis(monkeypatch):
         })
 
     monkeypatch.setattr(llm, "complete", fake)
-    r = client.post("/api/scenario", json={"event": "human-resources-management", "level": "district", "mode": "competition"})
+    # The hand-written bank is served first, so mark it all seen to exercise generation.
+    from app import scenario_bank
+
+    seen = [x["id"] for x in scenario_bank._all() if x["event"] == "human-resources-management"]
+    r = client.post("/api/scenario", json={"event": "human-resources-management", "level": "district", "mode": "competition", "seen": seen})
     assert r.status_code == 200, r.text
     d = r.json()
     assert d["official"] is True
@@ -216,3 +220,22 @@ def test_every_event_still_produces_a_scenario(monkeypatch):
         d = r.json()
         assert len(d["criteria"]) == events.pi_count_for(ev), ev["id"]
         assert d["official"] is True, ev["id"]
+
+
+def test_every_event_has_a_full_scenario_bank():
+    """Ten hand-written role-plays per event, with every level covered, so a student
+    meets real content before any live generation is needed."""
+    from collections import Counter
+
+    from app import scenario_bank
+
+    rows = scenario_bank._all()
+    per_event = Counter(r["event"] for r in rows)
+    per_level = Counter((r["event"], r["level"]) for r in rows)
+    for ev in events.all_events():
+        assert per_event[ev["id"]] >= 10, (ev["id"], per_event[ev["id"]])
+        for lvl in ("district", "state", "icdc"):
+            assert per_level[(ev["id"], lvl)] >= 3, (ev["id"], lvl)
+    # no two bank scenarios share an opening line (a copy-paste guard)
+    openings = Counter(r["situation"].split("\n")[0][:120] for r in rows)
+    assert max(openings.values()) == 1

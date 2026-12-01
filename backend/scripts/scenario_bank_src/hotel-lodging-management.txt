@@ -1,0 +1,287 @@
+=== district | front office manager of LAKESHORE INN
+PIS:
+- OP:551
+- OP:552
+- OP:553
+- OP:548
+- OP:549
+SITUATION:
+You are to assume the role of front desk supervisor for LAKESHORE INN, a 96-room hotel near a lake that is busy in summer and on holiday weekends. The front office manager (judge) has asked you to recommend how to improve check-in, check-out and reservations before the summer season.
+
+LAKESHORE INN has received complaints that check-in takes too long, that rooms promised for a particular time are not ready and that guests are sometimes charged for a reservation they canceled. Last Saturday, a family of five waited 40 minutes for a room, and another guest was told that no reservation existed even though he held a confirmation number. Front desk agents say that they receive bookings from the hotel's website, a booking site and the telephone, and that the lists are not always combined.
+
+The hotel has six front desk agents, and three of them are seasonal workers who will start in two weeks. Check-in time is 3:00 p.m., and check-out time is 11:00 a.m., but many guests ask to arrive early or leave late. The manager wants every guest to feel welcome in the first minutes of the stay.
+
+Summer weekends are the hotel's most profitable time, and a hotel across the lake has just advertised faster check-in with mobile keys.
+
+The front office manager (judge) wants clear procedures for the new employees. The recommendation should include:
+- The steps to book, confirm, change and cancel a reservation accurately
+- The procedures for completing guest check-in and processing front desk transactions
+- How to process guest departures and handle questions about charges
+- How to prepare the team for summer weekends
+
+You will present your recommendation to the front office manager (judge) in a role-play to take place in the manager's office. The front office manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the front office manager's (judge's) questions, the front office manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you do when a guest arrives and the room is not yet ready?
+- How would you prevent a confirmed reservation from being lost?
+- What should a departing guest be told about the final bill?
+HOOK: A hotel's guest held a confirmation number and was told no reservation existed.
+
+=== district | executive housekeeper of PINE CREST LODGE
+PIS:
+- OP:560
+- OP:563
+- OP:558
+- OP:559
+- OP:562
+SITUATION:
+You are to assume the role of assistant housekeeping manager for PINE CREST LODGE, a mountain lodge with 140 rooms and a staff of 38 housekeepers. The executive housekeeper (judge) has asked you to recommend how to improve room cleaning and maintenance communication during the winter season.
+
+PINE CREST LODGE has had a rise in guest complaints, including rooms that were not fully cleaned, broken lamps that were not repaired and one report of bed bugs. Housekeepers say that they receive their assignments on paper and that the front desk changes them without telling anyone. When a housekeeper finds a problem, such as a leak, she leaves a note that is sometimes never read.
+
+The lodge is expecting 94 percent occupancy during the holiday week, and the executive housekeeper has found that the three oldest wings have the most problems. Cleaning supplies are shared among floors, and some staff are unsure how long each type of room should take.
+
+The executive housekeeper wants guests to find clean, working rooms every time, and wants the team to prevent problems before they are noticed by guests.
+
+The executive housekeeper (judge) wants a plan for the holiday week. The recommendation should include:
+- The function of housekeeping and how it supports the guest's stay
+- How to assign guest rooms for cleaning so that arrivals and departures are served in the right order
+- How to identify and process maintenance requests and track them until they are fixed
+- How to recognize signs of pests and the strategies for controlling them
+
+You will present your recommendation to the executive housekeeper (judge) in a role-play to take place in the housekeeping office. The executive housekeeper (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the executive housekeeper's (judge's) questions, the executive housekeeper (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which rooms would you clean first on a busy checkout morning?
+- What would you do immediately about the report of bed bugs?
+- How would you make sure that maintenance notes are never lost?
+HOOK: A mountain lodge heading into a 94 percent holiday week has reports of bed bugs and unread repair notes.
+
+=== district | guest services director of HARBORVIEW SUITES
+PIS:
+- CR:045
+- CR:044
+- CR:055
+- CR:061
+- CR:058
+SITUATION:
+You are to assume the role of guest relations associate for HARBORVIEW SUITES, an extended-stay hotel with 120 suites that serves business travelers and families. The guest services director (judge) has asked you to recommend how to resolve a guest's complaint and prevent similar ones.
+
+A guest, MR. ABARA, booked a two-bedroom suite for a week during his daughter's wedding. When he arrived, he was told that only a one-bedroom suite was available because of a reservation error, and he was offered a discount of 15 percent. He was upset, and he posted a review that has been viewed hundreds of times. The hotel was able to move him to a two-bedroom suite on the second night but did not call him back to apologize.
+
+The hotel's records show that this was the third reservation error this month, and staff say they are unsure how much they may offer a guest without approval. The director also learned that the guest has stayed at the hotel four times in the last two years.
+
+The director would like the response to show that the hotel understands that how it handles problems matters as much as the problem itself.
+
+The guest services director (judge) wants a response that restores trust. The recommendation should include:
+- The nature of guest recovery and the steps to take with MR. ABARA now
+- How to resolve the reservation issue and offer alternatives or services that fit his needs
+- How to deliver positive moments of truth at each contact with a guest
+- How to prepare staff to resolve complaints themselves and what limits they should have
+
+You will present your recommendation to the guest services director (judge) in a role-play to take place in the director's office. The guest services director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the guest services director's (judge's) questions, the guest services director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you say in your first call to MR. ABARA?
+- What should staff be allowed to offer a guest without asking a manager?
+- How would you respond to the public review?
+HOOK: A hotel gave a wedding guest the wrong suite and never called to apologize.
+
+=== district | general manager of EDGEWATER RESORT & SPA
+PIS:
+- OP:537
+- OP:545
+- OP:546
+- OP:113
+- OP:119
+SITUATION:
+You are to assume the role of security and safety coordinator for EDGEWATER RESORT & SPA, a resort with 240 rooms, a pool area and two restaurants. The general manager (judge) has asked you to recommend how to prepare staff for emergencies and protect guests.
+
+EDGEWATER RESORT & SPA had two incidents last month. A guest slipped near the pool and was taken to a hospital, and a man who was not a guest entered a room by following a guest through a side door and took a laptop. Staff were slow to respond to the fall, and some did not know the location of the first-aid equipment. The key cards for the rooms are reprogrammed only when a guest checks out, and several lost keys have been replaced without verifying identity.
+
+A summer wedding with 300 guests is scheduled in three weeks, and the general manager is concerned about crowds, alcohol and children at the pool. The resort's emergency plan was written eight years ago and has not been reviewed.
+
+The general manager wants staff who know what to do without having to ask, and wants guests to feel safe without feeling watched.
+
+The general manager (judge) wants a plan that covers all areas of the resort. The recommendation should include:
+- How to handle emergency situations in a hotel, such as injuries and fires
+- Hotel security considerations and key-control measures that protect guests
+- How staff should respond if they are involved in or see a robbery
+- How to train staff before the wedding weekend
+
+You will present your recommendation to the general manager (judge) in a role-play to take place in the manager's office. The general manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the general manager's (judge's) questions, the general manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should staff do in the first minute after a guest falls near the pool?
+- How would you handle a lost key card at the front desk?
+- What would you change about the side door?
+HOOK: A resort's guest fell near the pool and a stranger followed a guest into a room, both in one month.
+
+=== state | controller of COASTAL BREEZE HOTEL
+PIS:
+- FI:800
+- FI:801
+- FI:802
+- FI:803
+- FI:810
+SITUATION:
+You are to assume the role of night auditor and accounting supervisor for COASTAL BREEZE HOTEL, a 210-room hotel with a restaurant and a ballroom. The controller (judge) has asked you to recommend how to improve the night audit and daily reporting process.
+
+COASTAL BREEZE HOTEL's night audit is completed by one employee between 11:00 p.m. and 7:00 a.m. Last month, a charge of $1,840 from a corporate event was posted to the wrong guest's folio, and the error was not discovered until the guest checked out. In another case, the daily report showed $6,300 in revenue that did not match the bank deposit. The night auditor has said that the property management system produces reports that are difficult to read and that he is also expected to handle the front desk when it is busy.
+
+The hotel's occupancy tax filing was late twice this year, and the controller has noticed that employees describe the audit differently. The company plans to add an online booking site that will increase the number of advance deposits and refunds.
+
+The controller wants a night audit that gives managers reliable information every morning.
+
+The controller (judge) wants steps that employees can follow. The recommendation should include:
+- The purpose of a night audit and the steps to complete one
+- How to post charges to guest folios and reconcile accounting issues such as the misposted charge
+- How to produce daily reports that managers can use
+- How to handle lodging accounting for taxes, refunds and advance deposits
+
+You will present your recommendation to the controller (judge) in a role-play to take place in the controller's office. The controller (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the controller's (judge's) questions, the controller (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you find the cause of the $6,300 difference?
+- Why should the night auditor not also run the front desk?
+- What would you do to avoid late occupancy tax filings?
+HOOK: A hotel's night audit missed a $1,840 misposted charge and a $6,300 revenue mismatch.
+
+=== state | director of technology at CROWN & ANCHOR HOTELS
+PIS:
+- NF:299
+- NF:300
+- NF:301
+- NF:303
+- NF:304
+SITUATION:
+You are to assume the role of hospitality technology consultants for CROWN & ANCHOR HOTELS, a company with nine hotels that is changing its property management system. The director of technology (judge) has asked you to recommend how to select and introduce the new system.
+
+The company's current systems include separate software for reservations, the front desk, housekeeping and billing, and employees often enter the same information twice. Last year, an online reservation was accepted for a room that had been sold at the front desk, and the hotel had to move the guest to another property. Guests have asked for mobile check-in and digital keys, which the system cannot support.
+
+Two vendors have proposed new systems, one costing $480,000 and a simpler one costing $190,000. The more expensive system connects with many other tools but takes eight months to install, while the simpler one can be ready in three months but works with fewer partners. Employees worry that learning new software will slow service during peak season.
+
+The director has been asked to present a recommendation to the executive team in three weeks.
+
+The director of technology (judge) wants a recommendation that serves guests and employees. The recommendation should include:
+- How technology affects the hotel industry and what guests now expect
+- The role and components of a property management system and how online reservation systems should connect to it
+- How to keep guest room status and accounts accurate across departments
+- The challenges of integrating systems and how to choose between the two proposals
+
+You will present your recommendation to the director of technology (judge) in a role-play to take place in the director's office. The director of technology (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of technology (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which of the two systems would you choose, and why?
+- How would you avoid double bookings during the switch?
+- When should the company schedule the installation?
+HOOK: A hotel group's separate systems sold the same room twice and cannot offer mobile keys.
+
+=== state | director of sales of RIVERSIDE CONFERENCE HOTEL
+PIS:
+- SE:497
+- SE:498
+- SE:495
+- SE:494
+- BL:168
+SITUATION:
+You are to assume the role of sales managers for RIVERSIDE CONFERENCE HOTEL, a 320-room hotel with 18 meeting rooms. The director of sales (judge) has asked you to recommend how to win and manage a large group booking from an association that holds an annual conference.
+
+The association, NATIONAL AUDIO ENGINEERS GUILD, is looking for a hotel for its meeting in 14 months. It expects 600 attendees, which would require a block of 420 rooms for three nights, five meeting rooms and food service. The association is also considering two competing hotels in other cities that have offered lower room rates and free meeting space. Its planner has said that attendance last year was below the number guaranteed in the previous hotel's contract, and the association paid a penalty of $38,000.
+
+The hotel's director of sales wants the group's business but is aware that a large block reduces rooms available for other customers during a busy season. Hotel managers want clear terms about attendance, payment and cancellations.
+
+The director of sales (judge) wants a proposal that wins the business and protects the hotel. The recommendation should include:
+- How to identify the group's sales opportunity and the factors that influence the association's decision
+- How to negotiate a block contract or letter of agreement, including what to say about attendance guarantees and penalties
+- The difference between a letter of agreement and a contract and which to use
+- How to oversee the delivery of services after the contract is signed
+
+You will present your recommendation to the director of sales (judge) in a role-play to take place in the director's office. The director of sales (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of sales (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you respond to the association's concern about attendance penalties?
+- What would you offer to compete with the lower rates in other cities?
+- What should be in the contract about cancellations?
+HOOK: A conference hotel courts a 600-person association that paid $38,000 in penalties last year.
+
+=== icdc | revenue director of GRAND MERIDIAN HOTELS
+PIS:
+- PI:080
+- CM:023
+- CM:024
+- MP:045
+- MK:025
+SITUATION:
+You are to assume the role of revenue management strategists for GRAND MERIDIAN HOTELS, a company with 22 hotels in business and leisure markets. The revenue director (judge) has asked you to recommend how to set room rates and manage distribution channels for the coming year.
+
+GRAND MERIDIAN HOTELS earns 38 percent of its room revenue through online travel agencies, which charge a commission of 18 percent. Direct bookings through the company's website have grown only 2 percent. Business travel has not recovered to previous levels, while leisure travel and long weekend stays have increased. The company's rates are set by each hotel manager, and a review found that rates for the same room type differed by $60 on the same night in two hotels in the same city.
+
+A competitor has launched a loyalty program that offers lower rates on its own website, and online travel agencies have asked the company to agree to rate parity clauses. The company is also considering a new payment model with the agencies in which it pays only after the guest stays.
+
+The revenue director needs to present a plan to leaders in six weeks.
+
+The revenue director (judge) wants strategy that raises profit and builds direct business. The recommendation should include:
+- Considerations in hotel and lodging room pricing and how rates should be set across hotels
+- The channel strategies for lodging and the payment models used for room distribution
+- The market segments the company serves and how each responds to rates and offers
+- How the nature of hotel and lodging marketing should shape the direct booking effort
+
+You will present your recommendation to the revenue director (judge) in a role-play to take place in the director's office. The revenue director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the revenue director's (judge's) questions, the revenue director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Should the hotels agree to rate parity? Why or why not?
+- How would you encourage guests to book directly?
+- Which market segments should receive the most attention next year?
+HOOK: A hotel company pays 18 percent commissions on 38 percent of its rooms while rates vary by $60 a night.
+
+=== icdc | sustainability director of GREENLEAF HOTELS
+PIS:
+- OP:494
+- OP:571
+- OP:572
+- OP:658
+- PD:400
+SITUATION:
+You are to assume the role of sustainability advisors for GREENLEAF HOTELS, a company with 14 hotels that has announced a goal of cutting waste in half within three years. The sustainability director (judge) has asked you to recommend a plan that reduces waste and water use and that guests will accept.
+
+GREENLEAF HOTELS' properties produce about 2.6 pounds of waste per occupied room per night. Housekeeping replaces towels and linens daily at most properties, small plastic bottles of toiletries are discarded when they are partly full, and breakfast buffets throw away about a quarter of the food prepared. The company's water bills have risen 19 percent in two years.
+
+Guest surveys show that many guests support reducing waste, but a few complain when the hotel changes services, such as removing single-use bottles or reducing daily cleaning. The company's marketing materials describe the hotels as "eco-friendly," and a travel writer has questioned whether this is true.
+
+The company has $1.5 million to invest and wants to show measurable results.
+
+The sustainability director (judge) wants a plan that is honest, practical and effective. The recommendation should include:
+- Opportunities to reduce waste and redirect it, including food and linens
+- Strategies to manage guest use of water and energy without lowering satisfaction
+- The environmental sustainability issues in the hospitality industry that apply to the company
+- The ethical responsibilities in describing the hotels as eco-friendly
+
+You will present your recommendation to the sustainability director (judge) in a role-play to take place in the director's office. The sustainability director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the sustainability director's (judge's) questions, the sustainability director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which change would you make first, and how would you tell guests?
+- Should the company continue to say its hotels are eco-friendly? Why or why not?
+- How would you measure whether the plan is working?
+HOOK: A hotel company wants to halve waste while a travel writer questions its eco-friendly claim.
+
+=== icdc | general counsel of SUMMIT PEAK HOSPITALITY GROUP
+PIS:
+- BL:170
+- BL:171
+- BL:169
+- BL:065
+- BL:135
+SITUATION:
+You are to assume the role of legal and operations advisors for SUMMIT PEAK HOSPITALITY GROUP, a company that owns eight hotels and manages four more for other owners. The general counsel (judge) has asked you to recommend how to respond to a series of legal issues involving guests and contracts.
+
+A guest at one hotel was injured when a balcony railing gave way, and the guest's attorney has said that the hotel failed to inspect the railing. A guest at another hotel had her belongings removed from a room after a billing dispute, and she has complained that the hotel violated her rights. A hotel owner who contracts with the company to manage a property has said that the company failed to meet its obligations under the management agreement and wants to end it.
+
+The company's policies on guest rights are unclear, and managers handle disputes differently. The general counsel also found that the company's management contracts are written in different forms and do not address who is responsible for repairs. The company has insurance, but the coverage limits are $2 million.
+
+The general counsel has called a meeting to decide what to change and has asked your team to prepare.
+
+The general counsel (judge) wants a plan that reduces risk and treats guests fairly. The recommendation should include:
+- The rights of guests in the hotel and lodging industry and how managers should respect them
+- Regulations that affect hotels and lodging, including those on safety and inspections
+- The use of hotel management contracts and what they should say about responsibility
+- How to respond to each of the three situations
+
+You will present your recommendation to the general counsel (judge) in a role-play to take place in the counsel's office. The general counsel (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the general counsel's (judge's) questions, the general counsel (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What should the hotel have done before the balcony railing failed?
+- Was it acceptable to remove the guest's belongings? Why or why not?
+- What would you add to every management contract?
+HOOK: A hotel group faces a balcony injury, a guest locked out and an owner who wants to end its contract.

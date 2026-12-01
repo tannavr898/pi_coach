@@ -1,0 +1,281 @@
+=== district | owner of NORTHGATE IT SOLUTIONS
+PIS:
+- PI:001
+- PI:002
+- PI:017
+- PI:016
+- PI:015
+SITUATION:
+You are to assume the role of account manager for NORTHGATE IT SOLUTIONS, a company that provides computer support and network security to small businesses. The owner (judge) has asked you to recommend how the company should set prices for a new monthly support package.
+
+NORTHGATE IT SOLUTIONS currently charges $95 an hour for support calls. Clients say that hourly billing makes costs hard to predict, and two clients have left for a competitor that charges a flat $450 a month for unlimited remote help. The company has 38 clients, and the owner estimates that each client needs about five hours of support in a typical month.
+
+The company's technicians cost about $52 an hour including benefits, and a flat plan could lose money if a client needs more help than expected. Billing software is outdated, which means that invoices are sometimes late or contain errors, and a client recently disputed a charge that the company could not explain.
+
+The owner is worried about prices that look unfair. Last year, the company advertised "fixed pricing" but added a setup fee that was not mentioned until the contract was signed, and a client complained.
+
+The owner (judge) wants a package that is competitive, profitable and honest. The recommendation should include:
+- The factors that should affect the price of the monthly package
+- How a flat price compares with hourly billing for the company and for clients
+- How the company will describe its prices and fees so that nothing is hidden
+- How technology can help the company price, bill and track usage accurately
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the owner's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you protect the company if a client uses far more hours than expected?
+- What should the company say to clients about the setup fee?
+- Which clients might prefer to stay on hourly billing?
+HOOK: An IT support company loses clients to a competitor's flat monthly price.
+
+=== district | sales manager of BRIGHTHIRE STAFFING
+PIS:
+- SE:109
+- SE:359
+- SE:106
+- SE:048
+- SE:062
+SITUATION:
+You are to assume the role of senior sales representative for BRIGHTHIRE STAFFING, an agency that supplies temporary and permanent workers to warehouses, offices and clinics. The sales manager (judge) has asked you to explain how the sales team should present the agency's services to a new business customer.
+
+BRIGHTHIRE STAFFING has 14 sales representatives and fills about 300 positions a month. Its newest competitor claims that it can fill any position within 24 hours, and several potential customers have asked whether BRIGHTHIRE can match this claim. The agency usually takes three days, but it screens every candidate with a skills test and a reference check, and its workers stay on the job twice as long as the industry average.
+
+The sales manager has noticed that representatives often describe the agency by listing its services and never explain what each feature means for the customer. In the last quarter, only 18 percent of sales presentations led to a signed agreement, down from 26 percent.
+
+A large regional medical clinic has asked for a presentation next week. The clinic needs eight front-desk workers, and its office manager has said that turnover has cost the clinic thousands of dollars in training.
+
+The sales manager (judge) wants a presentation approach the team can use consistently. The recommendation should include:
+- How representatives should study the agency's services and turn product information into customer benefits
+- What motivates a business to buy staffing services and how that should shape the presentation
+- The steps of the selling process that the clinic presentation should follow
+- Legal and ethical points representatives must observe when making claims
+
+You will present your recommendation to the sales manager (judge) in a role-play to take place in the manager's office. The sales manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the sales manager's (judge's) questions, the sales manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you respond if the clinic asks whether you can fill positions in 24 hours?
+- Which feature of the agency would you highlight first for the clinic, and why?
+- What should a representative never promise to a customer?
+HOOK: A staffing agency's close rate fell from 26 to 18 percent against a rival promising 24-hour fills.
+
+=== district | marketing manager of PACKRIGHT SUPPLY
+PIS:
+- PR:003
+- PR:089
+- PR:249
+- PR:073
+- PR:076
+SITUATION:
+You are to assume the role of marketing coordinator for PACKRIGHT SUPPLY, a company that sells boxes, tape and shipping supplies to small online sellers and local manufacturers. The marketing manager (judge) has asked you to recommend how to promote the company at an upcoming regional trade show.
+
+PACKRIGHT SUPPLY has 1,900 customers, and about 60 percent of its sales come from 120 of them. Sales to new customers have been flat for two years. The trade show will take place in six weeks, draws about 3,500 business visitors and costs $4,800 for a booth. The company has $9,000 to spend on all activities related to the show.
+
+Last year, the company attended a smaller show and collected 85 business cards, but sales staff did not follow up with most of them. The company's booth was a plain table with a banner, and visitors tended to walk past. Two competitors are expected to attend with large displays and free samples.
+
+The marketing manager has asked that the plan connect the trade show to the rest of the company's promotion so that the money brings results after the show ends.
+
+The marketing manager (judge) wants a plan that fits the budget. The recommendation should include:
+- The elements of the promotional mix that should be used before, during and after the show
+- How to use direct marketing channels to reach show visitors and existing customers
+- How to communicate with prospects through sales promotion, such as samples or offers
+- How the activities will be coordinated and how the company will measure results
+
+You will present your recommendation to the marketing manager (judge) in a role-play to take place in the company's office. The marketing manager (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the marketing manager's (judge's) questions, the marketing manager (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you do in the first 48 hours after the show ends?
+- How would you decide whether the booth was worth its cost?
+- What could make the booth stand out against competitors with larger displays?
+HOOK: A packaging supplier collected 85 business cards last year and followed up on almost none.
+
+=== district | research director of ALLIED PAYROLL PARTNERS
+PIS:
+- IM:012
+- IM:010
+- IM:281
+- IM:289
+- IM:184
+SITUATION:
+You are to assume the role of marketing research assistant for ALLIED PAYROLL PARTNERS, a company that handles payroll and tax filing for businesses with fewer than 100 employees. The research director (judge) has asked you to recommend how to learn why small businesses switch payroll providers.
+
+ALLIED PAYROLL PARTNERS has 2,600 clients. In the last year, 14 percent left the company, compared with 9 percent the year before. Exit forms are optional and only a third of departing clients complete them. The company keeps records of each client's size, industry, length of service and number of support calls, but nobody has analyzed them.
+
+The company has heard different explanations from different employees. The sales team believes that price is the cause, while the support team believes that clients leave after errors on tax forms. A competitor has recently advertised a free mobile app.
+
+The research director has $6,000 for the project and wants findings in five weeks so that the company can plan its next year's budget.
+
+The research director (judge) wants research that leads to a decision. The recommendation should include:
+- What marketing data the company needs and why it matters for decisions
+- Which data the company already has and what it should monitor going forward
+- The options for obtaining new information, such as surveys, interviews or purchased reports
+- How the data will be collected from busy clients and how the answers will be used
+
+You will present your recommendation to the research director (judge) in a role-play to take place in the director's office. The research director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the research director's (judge's) questions, the research director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What could the company learn from the support call records alone?
+- How would you encourage more departing clients to share their reasons?
+- What would you do if the research shows that price is not the main cause?
+HOOK: A payroll company's client losses rose from 9 to 14 percent and nobody agrees why.
+
+=== state | director of product development at CLEARWAVE SUPPLIES
+PIS:
+- PM:134
+- PM:127
+- PM:128
+- PM:246
+- PM:001
+SITUATION:
+You are to assume the role of product manager for CLEARWAVE SUPPLIES, a company that sells cleaning products and janitorial equipment to offices, schools and restaurants. The director of product development (judge) has asked you to recommend how to find and develop a new product that can compete in a crowded market.
+
+CLEARWAVE SUPPLIES sells about 90 products and earns $22 million a year. Sales of its main product line, disinfectant sprays, have flattened because large national brands have lowered prices. Customers have told the sales team that they would like cleaning products that are safe for use around food and children, and one school district has said it would pay more for a fragrance-free line.
+
+The company's product development team has proposed three ideas: a concentrated refill system that reduces plastic, a line of plant-based cleaners and a foam dispenser that reduces waste. Each would cost between $180,000 and $400,000 to develop. The company has a budget of $450,000 and can pursue only one or two.
+
+The director (judge) wants a decision process the team can defend. The recommendation should include:
+- How the company should identify product opportunities and generate ideas beyond the three proposals
+- How the company should compare the ideas and decide which has a competitive advantage
+- What the product management function must do to move an idea from concept to launch
+- How the company should communicate the choice to employees and customers
+
+You will present your recommendation to the director of product development (judge) in a role-play to take place in the director's office. The director of product development (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the director's (judge's) questions, the director of product development (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- Which of the three ideas would you test first, and how?
+- What information would change your recommendation?
+- How would you decide whether to pursue one idea or two?
+HOOK: A cleaning supplier has $450,000, three product ideas and rivals that keep cutting prices.
+
+=== state | channel director of CASCADE SOFTWARE
+PIS:
+- CM:007
+- CM:008
+- CM:006
+- CM:005
+- CM:021
+SITUATION:
+You are to assume the role of channel manager for CASCADE SOFTWARE, a company that sells accounting software to small businesses through its website and through 75 independent resellers. The channel director (judge) has asked you to recommend how to strengthen relationships with resellers while keeping the company's growth strategy on track.
+
+Resellers earn a 20 percent commission on each license and provide training and setup. About 55 percent of CASCADE SOFTWARE's revenue comes through them. Last year, the company began offering discounts directly on its website, and resellers say customers now wait for online sales and then buy direct. Five resellers have stopped promoting the software, and two have begun carrying a competitor's product.
+
+The company has also been approached by a bank that wants to offer CASCADE SOFTWARE to its business customers as part of a package of services. The bank has 20,000 small business clients but would expect a commission and exclusive rights in its region, where nine resellers currently operate.
+
+The channel director (judge) wants a plan that protects the relationships that built the company. The recommendation should include:
+- How the company should coordinate channel decisions with pricing and other marketing activities
+- What the company owes its resellers and what it can reasonably expect from them
+- The legal and ethical considerations of exclusive rights and discounting in the channel
+- Whether to accept the bank's proposal and how to communicate the decision
+
+You will present your recommendation to the channel director (judge) in a role-play to take place in the director's office. The channel director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the channel director's (judge's) questions, the channel director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you respond to resellers who say the online discounts are unfair?
+- What conditions would you place on the bank's exclusive rights?
+- How would you measure whether the channel relationships are improving?
+HOOK: A software company's online discounts are driving its own resellers to a competitor.
+
+=== state | owner of SUMMIT CLEANING CORPORATION
+PIS:
+- CR:016
+- CR:018
+- CR:030
+- CR:017
+- SE:828
+SITUATION:
+You are to assume the role of key account manager for SUMMIT CLEANING CORPORATION, a commercial cleaning company that serves office buildings, medical offices and schools. The owner (judge) has asked you to recommend how to keep and grow its largest business customers.
+
+SUMMIT CLEANING CORPORATION has 62 contracts, and its ten largest customers produce 54 percent of its revenue. Last quarter, one of them, a hospital group worth $410,000 a year, said that it is considering a competitor because it was never told when cleaning crews changed or when supplies ran short. The company has no system to record conversations, contract dates or complaints, and each manager keeps notes in a different way.
+
+Customers have said that the cleaning crews do good work, but that they find it hard to reach someone who can make decisions. The company has $15,000 to invest in a customer relationship management system and wants to start within two months.
+
+The owner is also concerned about customer information. The company stores keys and building access codes for many of its customers, and the staff are not sure who may see them.
+
+The owner (judge) wants a plan that builds trust. The recommendation should include:
+- How the company will build and maintain relationships with its largest customers
+- What a customer relationship management system should record and how it should be used
+- How technology will help the company stay in touch without making customers feel watched
+- The ethical responsibilities the company has when handling customer information
+
+You will present your recommendation to the owner (judge) in a role-play to take place in the owner's office. The owner (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the owner's (judge's) questions, the owner (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you say to the hospital group this week?
+- Who in the company should be allowed to see customers' access codes?
+- How would you decide which customers deserve the most attention?
+HOOK: A cleaning company's largest customers produce 54 percent of revenue and one is ready to leave.
+
+=== icdc | chief marketing officer of VERTEX PAYROLL SERVICES
+PIS:
+- MP:006
+- MP:007
+- MP:008
+- MP:013
+- IM:184
+SITUATION:
+You are to assume the role of marketing planning manager for VERTEX PAYROLL SERVICES, a national company that provides payroll, benefits and tax services to 14,000 small and medium-sized businesses. The chief marketing officer (judge) has asked you to develop the marketing plan for the coming year, with a focus on entering the market for businesses with 100 to 500 employees.
+
+VERTEX PAYROLL SERVICES has grown 7 percent a year for three years, but the market for smaller businesses has become crowded, and customer acquisition cost has risen 31 percent. Larger businesses spend about four times more per year on payroll services, but they take longer to decide, usually require a formal proposal and expect a dedicated representative. The company currently has no representatives with experience selling to firms of that size.
+
+The company has a marketing budget of $5.2 million for next year. Its leadership has set a goal of adding 600 mid-sized clients within two years. A competitor has recently been acquired by a larger company and is expected to increase its marketing spending.
+
+The chief marketing officer (judge) wants a plan that the leadership team can approve next month. The recommendation should include:
+- A situation analysis that explains the opportunity, the competition and the company's strengths and weaknesses
+- A sales forecast for mid-sized clients and how it was developed
+- The marketing plan itself, with objectives, strategies, a budget and a timeline
+- The data the company should monitor to know whether the plan is working
+
+You will present your recommendation to the chief marketing officer (judge) in a role-play to take place in the executive conference room. The chief marketing officer (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the chief marketing officer's (judge's) questions, the chief marketing officer (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What is the biggest risk in the forecast, and how would you reduce it?
+- Which part of the plan would you cut if the budget were reduced by a fifth?
+- What would you need to hire or change before the first proposal is sent?
+HOOK: A payroll company's customer acquisition cost rose 31 percent just as it eyes larger clients.
+
+=== icdc | compliance director of HALCYON BUSINESS SYSTEMS
+PIS:
+- IM:025
+- IM:419
+- PR:099
+- PR:101
+- PD:137
+SITUATION:
+You are to assume the role of marketing manager for HALCYON BUSINESS SYSTEMS, a company that sells cloud-based inventory and billing software to small businesses. The compliance director (judge) has asked you to recommend changes to the company's marketing practices after a regulator's inquiry about its claims and use of customer data.
+
+HALCYON BUSINESS SYSTEMS has advertised that its software is "the most secure in the industry" and that customers "save 40 percent on bookkeeping costs." A regulator has asked the company to provide evidence for both statements. The company's 40 percent figure comes from a survey of 22 satisfied customers. The company also sends marketing emails to every person whose business card it collected at trade shows, including people who never asked to hear from the company.
+
+A competitor has complained about the claim of security, and a marketing employee has asked whether it is acceptable to remove negative reviews from the company's product pages.
+
+The compliance director has asked for a plan that corrects the problems and prevents them from recurring, and has set a deadline of 30 days for a response to the regulator.
+
+The compliance director (judge) wants practices that are honest and defensible. The recommendation should include:
+- How the company should handle the claims it has already published
+- The rules that govern promotion and the collection and use of marketing information
+- What ethical standards should guide marketing employees, including the question of removing reviews
+- How the company will train employees and review materials before they are published
+
+You will present your recommendation to the compliance director (judge) in a role-play to take place in the director's office. The compliance director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the compliance director's (judge's) questions, the compliance director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- What would you do immediately about the two claims in the company's advertising?
+- How should the company handle the contacts who never asked to hear from it?
+- Why should negative reviews not be removed?
+HOOK: A software company's "most secure" and "save 40 percent" claims rest on 22 happy customers.
+
+=== icdc | brand director of OAKMONT ENGINEERING SERVICES
+PIS:
+- PM:206
+- PM:207
+- PM:042
+- PM:021
+- PM:276
+SITUATION:
+You are to assume the role of brand manager for OAKMONT ENGINEERING SERVICES, a company with 420 employees that provides design and inspection services for bridges, roads and public buildings. The brand director (judge) has asked you to recommend how to position the company's brand after it merged with a smaller firm that has a different reputation.
+
+OAKMONT ENGINEERING SERVICES is known for careful work and long, formal reports, and its clients are mostly large government agencies. The smaller firm it acquired, RIVERBEND DESIGN, is known for creative solutions and fast turnaround, and its clients are mostly private developers. Since the merger, clients have said that they are unsure what to expect from the combined company, and two developers have said that they feel the company has become too formal.
+
+The company currently uses both names in its marketing. Employee surveys show that staff from the two firms describe the company differently, and the company's website describes its services in language that has not changed in ten years. A competitor recently began advertising itself as "the engineers who listen."
+
+The brand director (judge) has a budget of $750,000 for the next year and wants to decide on a single approach within two months. The recommendation should include:
+- The nature of the corporate brand and what the company should say about itself
+- The factors used to position the corporate brand and how to apply them to the two audiences
+- How customer voice should shape the brand, including what to learn from clients
+- Whether to keep both names, merge them or retire one, and how to communicate the change
+
+You will present your recommendation to the brand director (judge) in a role-play to take place in the director's office. The brand director (judge) will begin the role-play by greeting you and asking to hear your ideas. After you have presented your recommendation and have answered the brand director's (judge's) questions, the brand director (judge) will conclude the role-play by thanking you for your work.
+QUESTIONS:
+- How would you learn what clients think the combined company stands for?
+- What should happen to the RIVERBEND DESIGN name?
+- How would you keep the company's careful reputation while becoming easier to work with?
+HOOK: An engineering firm's merger left clients unsure whether it is careful, creative or both.
