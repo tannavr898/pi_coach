@@ -13,7 +13,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { getEvents, getTerms, type EventSummary, type Term } from "./api";
 import { StudyPlanSection } from "./plan";
-import { enrollCourse, getCourse, getMyCourse, type Course, type CourseUnit } from "./progress";
+import { enrollCourse, getCourse, getMyCourse, type Course, type CourseUnit, type PlanTask } from "./progress";
 import { BTN_PRIMARY, BTN_SECONDARY, BTN_SMALL, FilterChip, PageHead, PageLoader, Strip } from "./ui";
 
 export function StudyCourse({
@@ -29,8 +29,8 @@ export function StudyCourse({
   authed: boolean;
   // Changes each time a study overlay or a Blitz closes. See the refetch below.
   refreshKey?: number;
-  onStudy: (cards: Term[], startId?: string, title?: string) => void;
-  onBlitz: (cards: Term[], title?: string) => void;
+  onStudy: (cards: Term[], startId?: string, title?: string, task?: PlanTask) => void;
+  onBlitz: (cards: Term[], title?: string, task?: PlanTask) => void;
   onQuiz: (cards: Term[], title?: string, opts?: { exam?: string; scope?: "deck" | "cluster" | "all"; level?: "district" | "state" | "icdc" }) => void;
   // A plan's role-play task. With a name, practice is focused on that skill.
   onPractice: (criterionName?: string) => void;
@@ -196,7 +196,7 @@ export function StudyCourse({
         <button
           className={hasPlan ? BTN_SECONDARY : BTN_PRIMARY}
           disabled={busy || !allIds.length}
-          onClick={() => launch(allIds, course.event, onBlitz)}
+          onClick={() => launch(allIds, course.event, (c, t) => onBlitz(c, t))}
         >
           Blitz {allIds.length} terms
         </button>
@@ -305,7 +305,7 @@ export function StudyCourse({
                       />
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <button className={BTN_SMALL} disabled={busy} onClick={() => launch(ids, u.topic, onBlitz)}>
+                      <button className={BTN_SMALL} disabled={busy} onClick={() => launch(ids, u.topic, (c, t) => onBlitz(c, t))}>
                         Blitz
                       </button>
                       <button className={BTN_SMALL} disabled={busy} onClick={() => launch(ids, u.topic, onQuiz, { exam: course.exam, scope: "deck" })}>

@@ -19,6 +19,7 @@ import {
   getMyPlan,
   markLiveRoleplay,
   previewPlan,
+  reportPlanTask,
   savePlan,
   type Course,
   type PlanFeasibility,
@@ -37,9 +38,12 @@ const WEEKDAY_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "F
 const PRESETS = [15, 30, 45, 60];
 const PER_DAY_STEPS = [0, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240];
 
+type LaunchHow = "study" | "blitz" | "practice" | "quiz" | "live" | "setaside";
+
 const KIND_LABEL: Record<PlanTask["kind"], string> = {
   learn: "Learn",
   weak: "Shore up",
+  retry: "Second try",
   review: "Review",
   roleplay: "Role-play",
   live: "With a person",
@@ -111,8 +115,10 @@ export function StudyPlanSection({
   course: Course;
   authed: boolean;
   refreshKey?: number;
-  onStudy: (cards: Term[], startId?: string, title?: string) => void;
-  onBlitz: (cards: Term[], title?: string) => void;
+  // `task` is passed when a study screen is opened from a plan task, which is
+  // what puts that task's clock on it.
+  onStudy: (cards: Term[], startId?: string, title?: string, task?: PlanTask) => void;
+  onBlitz: (cards: Term[], title?: string, task?: PlanTask) => void;
   onQuiz: (cards: Term[], title?: string, opts?: { exam?: string; scope?: "deck" | "cluster" | "all"; level?: "district" | "state" | "icdc" }) => void;
   onPractice: (criterionName?: string) => void;
   onSignup: () => void;
@@ -151,7 +157,22 @@ export function StudyPlanSection({
   }, [matches]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const launch = useCallback(
-    async (task: PlanTask, how: "study" | "blitz" | "practice" | "quiz" | "live") => {
+    async (task: PlanTask, how: LaunchHow) => {
+      if (how === "setaside") {
+        setBusy(true);
+        setError(null);
+        try {
+          const ok = await reportPlanTask({ task_id: task.id, set_aside: task.time_up ? "all" : "stuck" });
+          if (!ok) throw new Error("Today's list has changed. Reload the page and try again.");
+          track("plan_task_set_aside", { kind: task.kind, time_up: !!task.time_up });
+          setPlan(await getMyPlan());
+        } catch (e) {
+          setError(errText(e));
+        } finally {
+          setBusy(false);
+        }
+        return;
+      }
       track("plan_task_started", { kind: task.kind, how });
       if (how === "practice") {
         onPractice(task.criterion_name || undefined);
@@ -184,9 +205,9 @@ export function StudyPlanSection({
       setError(null);
       try {
         const cards = await getTerms(task.term_ids);
-        if (how === "study") onStudy(cards, undefined, task.title);
+        if (how === "study") onStudy(cards, undefined, task.title, task);
         else if (how === "quiz") onQuiz(cards, task.title, { exam: course.exam, scope: "deck" });
-        else onBlitz(cards, task.title);
+        else onBlitz(cards, task.title, task);
       } catch (e) {
         setError(errText(e));
       } finally {
@@ -683,7 +704,7 @@ function PlanPanel({
 }: {
   plan: StudyPlan;
   busy: boolean;
-  onLaunch: (t: PlanTask, how: "study" | "blitz" | "practice" | "quiz" | "live") => void;
+  onLaunch: (t: PlanTask, how: LaunchHow) => void;
   onEdit: () => void;
   onDelete: () => void;
 }) {
@@ -901,7 +922,7 @@ function TodayCard({
 }: {
   plan: StudyPlan;
   busy: boolean;
-  onLaunch: (t: PlanTask, how: "study" | "blitz" | "practice" | "quiz" | "live") => void;
+  onLaunch: (t: PlanTask, how: LaunchHow) => void;
   onEdit: () => void;
   // A chapter manager's view: the same checklist, no buttons to act on it.
   readOnly?: boolean;
@@ -1024,10 +1045,15 @@ function TaskRow({
   task: PlanTask;
   isNext: boolean;
   busy: boolean;
-  onLaunch: (t: PlanTask, how: "study" | "blitz" | "practice" | "quiz" | "live") => void;
+  onLaunch: (t: PlanTask, how: LaunchHow) => void;
   readOnly?: boolean;
 }) {
-  const termTask = task.kind === "learn" || task.kind === "weak";
+  const termTask = task.kind === "learn" || task.kind === "weak" || task.kind === "retry";
+  const saved = task.deferred_ids?.length ?? 0;
+  const stuck = task.stuck_ids?.length ?? 0;
+  const [keepGoing, setKeepGoing] = useState(false);
+  const offer = !readOnly && !!task.can_set_aside && !keepGoing;
+  const reread = (task.reteach_ids?.length ?? 0) > 0 && !task.done;
   // Once every card has been flipped, the useful next move is proving them.
   const flipped = task.seen + task.progress_done >= task.progress_total;
   const primary = (on: boolean) => (on && isNext ? BTN_PRIMARY : BTN_SECONDARY);
@@ -1058,6 +1084,33 @@ function TaskRow({
               {task.progress_done}/{task.progress_total} {task.kind === "review" ? "reviewed" : "proven"}
               {task.seen > 0 && ` · ${task.seen} seen`}
             </p>
+          )}
+          {saved > 0 && (
+            <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
+              {saved} term{saved === 1 ? "" : "s"} saved for your next study day.
+            </p>
+          )}
+          {reread && (
+            <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
+              You set this aside twice, so the cards open before the Blitz.
+            </p>
+          )}
+          {offer && (
+            <div className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-3 dark:border-amber-900/60 dark:bg-amber-950/40">
+              <p className="text-sm text-amber-900 dark:text-amber-200">
+                {task.time_up
+                  ? "Time's up for this task. Keep going, or save what's left for your next study day."
+                  : `${stuck} term${stuck === 1 ? " has" : "s have"} been missed twice. Keep going, or save ${stuck === 1 ? "it" : "them"} for your next study day.`}
+              </p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                <button className={BTN_SECONDARY} disabled={busy} onClick={() => setKeepGoing(true)}>
+                  Keep going
+                </button>
+                <button className={BTN_SECONDARY} disabled={busy} onClick={() => onLaunch(task, "setaside")}>
+                  {task.time_up ? "Save the rest for next time" : "Save for next time"}
+                </button>
+              </div>
+            </div>
           )}
         </div>
       </div>

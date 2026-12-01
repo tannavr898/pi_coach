@@ -28,7 +28,7 @@ import { StudyCourse } from "./course";
 import type { FlagsApi } from "./flags";
 import { FlashcardLibrary } from "./flashcards";
 import { DiagnosticCard } from "./diagnostic";
-import type { DiagnosticResult } from "./progress";
+import type { DiagnosticResult, PlanTask } from "./progress";
 import { Sidebar, SideGroup, SideItem } from "./ui";
 
 export type StudyMode = "path" | "domains";
@@ -69,8 +69,8 @@ export function StudyTab({
   // Arriving from a public deck page: open the browser on that event's deck.
   initialDeck?: string | null;
   initialMode?: StudyMode;
-  onStudy: (cards: Term[], startId?: string, title?: string) => void;
-  onBlitz: (cards: Term[], title?: string) => void;
+  onStudy: (cards: Term[], startId?: string, title?: string, task?: PlanTask) => void;
+  onBlitz: (cards: Term[], title?: string, task?: PlanTask) => void;
   onQuiz: (cards: Term[], title?: string, opts?: QuizOpts) => void;
   onPractice: (criterionName?: string) => void;
   onSignup: () => void;
