@@ -705,7 +705,8 @@ class PlanTask(BaseModel):
     # "quiz" is a scheduled practice test: cluster-wide multiple choice, carrying
     # no term_ids because it deliberately reaches past the day's deck.
     # "live" is a role-play with a real person, the one self-reported task.
-    kind: Literal["learn", "weak", "review", "roleplay", "mock", "quiz", "live"]
+    # "retry" is a second try: terms the student set aside on an earlier day.
+    kind: Literal["learn", "weak", "retry", "review", "roleplay", "mock", "quiz", "live"]
     title: str
     detail: str = ""
     minutes: int = 0
@@ -718,6 +719,14 @@ class PlanTask(BaseModel):
     progress_done: int = 0
     progress_total: int = 0
     seen: int = 0
+    # The task clock and set-aside state. `can_set_aside` is the server's call:
+    # the clock ran out, or a term has been missed twice.
+    spent_seconds: int = 0
+    deferred_ids: list[str] = []
+    reteach_ids: list[str] = []
+    stuck_ids: list[str] = []
+    time_up: bool = False
+    can_set_aside: bool = False
 
 
 class PlanDay(BaseModel):
@@ -735,6 +744,7 @@ class PlanWeek(BaseModel):
     end: str
     phase: str = ""
     new_terms: int = 0
+    retries: int = 0
     reviews: int = 0
     roleplays: int = 0
     live: int = 0
@@ -778,6 +788,22 @@ class PlanHistoryDay(BaseModel):
     date: str
     planned: int = 0
     done: int = 0
+
+
+class PlanTaskResult(BaseModel):
+    term_id: str = Field(min_length=1, max_length=40)
+    verdict: Literal["correct", "partial", "missed"]
+
+
+class PlanTaskReport(BaseModel):
+    """One study sitting on one of today's plan tasks."""
+    task_id: str = Field(min_length=1, max_length=40)
+    # Active seconds: the study screen open, visible and in use.
+    seconds: int = Field(default=0, ge=0, le=3600)
+    results: list[PlanTaskResult] = Field(default_factory=list, max_length=40)
+    # "all": every unfinished term (needs the clock to have run out).
+    # "stuck": only the terms missed twice.
+    set_aside: Literal["", "all", "stuck"] = ""
 
 
 class PlanResponse(BaseModel):

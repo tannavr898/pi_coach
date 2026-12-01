@@ -109,7 +109,12 @@ function pickScenario(pool: BlitzScenario[], terms: Term[]): BlitzScenario | nul
   return ties[Math.floor(Math.random() * ties.length)] ?? null;
 }
 
-export function MasteryBlitz({ cards, onClose }: { cards: Term[]; onClose: () => void }) {
+export function MasteryBlitz({ cards, onClose, onResults }: {
+  cards: Term[];
+  onClose: () => void;
+  // Told the verdicts once a round is graded (the study plan counts misses).
+  onResults?: (results: BlitzResult[]) => void;
+}) {
   // The instructional areas this card set spans. A whole-course Blitz covers
   // several, and five random draws lean toward whichever area has the most cards,
   // so the intro lets the student narrow the round to the one they're prepping.
@@ -126,8 +131,14 @@ export function MasteryBlitz({ cards, onClose }: { cards: Term[]; onClose: () =>
     const saved = loadArea();
     return cards.some((c) => c.domain_id === saved) ? saved : "";
   });
+  // A set that fits in one round (a plan task) is drilled whole, even when it spans
+  // areas: leaving a term out would make the task impossible to finish.
+  const fits = cards.length <= TERMS_PER_BLITZ;
   // Only changeable on the intro, so the draw is fixed once the drill starts.
-  const terms = useMemo(() => drawTerms(cards, area, TERMS_PER_BLITZ), [cards, area]);
+  const terms = useMemo(
+    () => (fits ? sample(cards, TERMS_PER_BLITZ) : drawTerms(cards, area, TERMS_PER_BLITZ)),
+    [cards, area, fits],
+  );
   const [pool, setPool] = useState<BlitzScenario[] | null>(null);
   // Re-picked whenever the draw changes (the student can switch area on the intro),
   // so the scenario always fits the terms they are about to be asked.
@@ -250,6 +261,7 @@ export function MasteryBlitz({ cards, onClose }: { cards: Term[]; onClose: () =>
     })
       .then((r) => {
         setResults(r.results);
+        onResults?.(r.results);
         // Update the session streak/score in scenario order.
         const s = loadStats();
         for (const { t } of heard) {
@@ -338,7 +350,7 @@ export function MasteryBlitz({ cards, onClose }: { cards: Term[]; onClose: () =>
               count={terms.length}
               mode={mode}
               onMode={setMode}
-              areas={areas}
+              areas={fits ? [] : areas}
               area={area}
               onArea={(id) => { setArea(id); saveArea(id); }}
               onStart={() => { setAnswers(terms.map(() => "")); setPhase("drill"); }}

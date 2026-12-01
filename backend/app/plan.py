@@ -47,6 +47,17 @@ TERMS_PER_BLITZ = 5        # matches blitz.tsx: a drill takes a random 5 of what
 ROLEPLAY_MIN = 20          # prep + present + read the feedback
 QUIZ_MIN = 8               # one Knowledge Check round at its default ten questions, no clock
 
+# --- task clock + set-aside ("second try") ------------------------------------
+# A learn, weak, retry or review task has a soft clock equal to its minutes. When
+# it runs out, or a term has been missed twice, the student may set the unproven
+# terms aside: the task counts as done and they come back first on the next study
+# day. Nothing is forced and nothing set aside is ever marked as proven.
+TERM_KINDS = ("learn", "weak", "retry")
+CLOCK_KINDS = TERM_KINDS + ("review",)
+STUCK_MISSES = 2
+MAX_REPORT_SECONDS = 3600
+MAX_TASK_SECONDS = 4 * 3600
+
 # --- scheduling rules ---------------------------------------------------------
 # Review is capped during the learn phase so it can never crowd out new material;
 # once the queue is empty ("sharpen") it may take whatever time is left.
@@ -208,6 +219,14 @@ def _task(kind: str, day: date, title: str, detail: str, minutes: int, *,
         "unit_id": unit_id,
         "criterion_name": criterion_name,
         "tier": tier,
+        # What the student has done on the task today (stored with today's list).
+        "spent_seconds": 0,
+        "misses": {},
+        "deferred_ids": [],
+        # Second tries only: how often each term has been set aside, and which have
+        # been set aside twice or more and should be re-read before the next Blitz.
+        "retry_counts": {},
+        "reteach_ids": [],
     }
 
 
@@ -380,6 +399,39 @@ def _fill_day(day: date, budget: int, phase: str, target: dict | None, queue: li
             remaining -= BLITZ_MIN
         return tasks
 
+    # Second tries first: terms set aside on an earlier day, capped at about half
+    # the day so new material keeps moving.
+    carry = ctx.get("carry") or {}
+    waiting = [t for t in carry
+               if t in course_ids and state.get(t, {}).get("status") != "known"]
+    allowance = max(_learn_cost(1), budget // 2)
+    spent_retry = 0
+    while waiting:
+        n = min(TERMS_PER_BLITZ, len(waiting))
+        while n > 0 and _learn_cost(n) > min(remaining, allowance - spent_retry):
+            n -= 1
+        if n < 1:
+            break
+        ids, waiting = waiting[:n], waiting[n:]
+        cost = _learn_cost(n)
+        task = _task("retry", day, "Second try",
+                     f"{n} term{'s' if n != 1 else ''} you set aside. Flip the cards, then Blitz them.",
+                     cost, term_ids=ids, tier="core")
+        task["retry_counts"] = {t: carry[t] for t in ids}
+        task["reteach_ids"] = [t for t in ids if carry[t] >= 2]
+        tasks.append(task)
+        for t in ids:
+            carry.pop(t, None)
+        _remove_from_queue(queue, set(ids))
+        _apply_learn(state, ids, day)
+        core = sum(1 for t in ids if t in ctx["core_ids"])
+        if core:
+            ctx["proven_core"].append((day, core))
+        if n - core:
+            ctx["proven_extended"].append((day, n - core))
+        remaining -= cost
+        spent_retry += cost
+
     # A role-play with a real person, on its own spacing. Before the first
     # competition that spacing is whatever fits the target into the days left;
     # after it, one a week. It stands in for the solo rep on the day it lands.
@@ -493,7 +545,8 @@ def _fill_day(day: date, budget: int, phase: str, target: dict | None, queue: li
 
 def _simulate(course: dict, inputs: dict, progress: dict[str, dict], weak: list[dict], today: date, *,
               frozen_today: list[dict] | None = None, last_roleplay: date | None = None,
-              live: list[date] | None = None, scale: float = 1.0, until: date | None = None) -> dict:
+              live: list[date] | None = None, scale: float = 1.0, until: date | None = None,
+              carry: dict[str, int] | None = None) -> dict:
     stages = _stages(inputs, today)
     # Reps already reported, not counting today's: today's own task is either in
     # the frozen list or about to be planned, and must not count itself as done.
@@ -517,6 +570,8 @@ def _simulate(course: dict, inputs: dict, progress: dict[str, dict], weak: list[
         "last_live": live_before[-1] if live_before
         else today - timedelta(days=max(0, live_plan["gap"] - FIRST_LIVE_AFTER)),
         "weak_names": [w["name"] for w in weak],
+        "carry": dict(carry or {}),
+        "core_ids": {tid for u in course["units"] for tid in u["core_ids"]},
         "proven_core": [],
         "proven_extended": [],
     }
@@ -535,13 +590,21 @@ def _simulate(course: dict, inputs: dict, progress: dict[str, dict], weak: list[
         budget = min(MAX_DAY_MINUTES, int(round(minutes[_weekday(day)] * scale)))
         if day == today and frozen_today is not None:
             tasks = frozen_today
-            done_ids = {t for task in tasks if task["kind"] in ("learn", "weak") for t in task["term_ids"]}
+            # Set-aside terms are not treated as learned: they stay in the queue and
+            # are forecast as second tries from tomorrow.
+            set_aside_ids = {t for task in tasks for t in task.get("deferred_ids") or []}
+            done_ids = {t for task in tasks if task["kind"] in TERM_KINDS
+                        for t in task["term_ids"] if t not in set_aside_ids}
             for task in tasks:
-                if task["kind"] in ("learn", "weak"):
-                    n = sum(1 for t in task["term_ids"] if t in {x for g in queue for x in g["term_ids"]})
+                if task["kind"] in TERM_KINDS:
+                    n = sum(1 for t in task["term_ids"] if t not in set_aside_ids
+                            and t in {x for g in queue for x in g["term_ids"]})
                     ctx["proven_core" if task.get("tier", "core") == "core" else "proven_extended"].append((day, n))
                 if task["term_ids"]:
-                    _apply_learn(state, task["term_ids"], day)
+                    _apply_learn(state, [t for t in task["term_ids"] if t not in set_aside_ids], day)
+                counts = task.get("retry_counts") or {}
+                for t in task.get("deferred_ids") or []:
+                    ctx["carry"][t] = counts.get(t, 0) + 1
                 if task["kind"] in ("roleplay", "mock"):
                     ctx["last_roleplay"] = day
                 if task["kind"] == "quiz":
@@ -688,6 +751,7 @@ def _weeks(days: list[dict]) -> list[dict]:
             "end": chunk[-1]["date"].isoformat(),
             "phase": phase,
             "new_terms": sum(len(t["term_ids"]) for t in tasks if t["kind"] in ("learn", "weak")),
+            "retries": sum(len(t["term_ids"]) for t in tasks if t["kind"] == "retry"),
             "reviews": sum(1 for t in tasks if t["kind"] == "review"),
             "roleplays": sum(1 for t in tasks if t["kind"] in ("roleplay", "mock")),
             "live": sum(1 for t in tasks if t["kind"] == "live"),
@@ -717,6 +781,7 @@ def _phase_runs(days: list[dict], today: date) -> list[dict]:
 _CALENDAR_LABEL = {
     "quiz": "Practice test",
     "weak": "Shore up flagged skills",
+    "retry": "Second try",
     "review": "Review Blitz",
     "roleplay": "Role-play",
     "live": "Role-play with a real person",
@@ -749,7 +814,7 @@ def _day_out(d: dict) -> dict:
 
 def build_plan(inputs: dict, progress: dict[str, dict], weak: list[dict], today: date, *,
                frozen_today: list[dict] | None = None, last_roleplay: date | None = None,
-               live: list[date] | None = None) -> dict | None:
+               live: list[date] | None = None, carry: dict[str, int] | None = None) -> dict | None:
     """The whole plan for a student, from today through their last competition.
 
     `progress` is `progress_map()` output; `weak` is `weak_criteria()` output;
@@ -759,7 +824,7 @@ def build_plan(inputs: dict, progress: dict[str, dict], weak: list[dict], today:
     if not course:
         return None
     sim = _simulate(course, inputs, progress, weak, today, frozen_today=frozen_today,
-                    last_roleplay=last_roleplay, live=live)
+                    last_roleplay=last_roleplay, live=live, carry=carry)
     days = sim["days"]
     today_day = days[0] if days and days[0]["date"] == today else {
         "date": today, "weekday": _weekday(today), "budget": 0, "planned": 0,
@@ -793,17 +858,100 @@ def task_status(task: dict, progress: dict[str, dict], sessions_on_day: int, day
     person, which only the student can tell us happened."""
     ids = task.get("term_ids") or []
     kind = task["kind"]
-    if kind in ("learn", "weak"):
-        known = sum(1 for t in ids if progress.get(t, {}).get("status") == "known")
-        seen = sum(1 for t in ids if progress.get(t, {}).get("status") == "learning")
-        return {**task, "progress_done": known, "progress_total": len(ids), "seen": seen,
-                "done": bool(ids) and known == len(ids)}
-    if kind == "review":
-        fresh = sum(1 for t in ids if (progress.get(t, {}).get("last_seen") or date.min) >= day)
-        return {**task, "progress_done": fresh, "progress_total": len(ids), "seen": 0,
-                "done": bool(ids) and fresh == len(ids)}
+    if kind in CLOCK_KINDS:
+        known = {t for t in ids if progress.get(t, {}).get("status") == "known"}
+        if kind == "review":
+            finished = {t for t in ids if (progress.get(t, {}).get("last_seen") or date.min) >= day}
+            seen = 0
+        else:
+            finished = known
+            seen = sum(1 for t in ids if progress.get(t, {}).get("status") == "learning")
+        # A term proven after it was set aside is simply proven.
+        deferred = [t for t in task.get("deferred_ids") or [] if t in ids and t not in known]
+        misses = task.get("misses") or {}
+        stuck = [t for t in ids if t not in known and t not in deferred
+                 and misses.get(t, 0) >= STUCK_MISSES]
+        open_ids = [t for t in ids if t not in finished and t not in deferred]
+        minutes = task.get("minutes") or 0
+        time_up = minutes > 0 and (task.get("spent_seconds") or 0) >= minutes * 60
+        return {**task, "progress_done": len(finished - set(deferred)), "progress_total": len(ids),
+                "seen": seen, "deferred_ids": deferred, "stuck_ids": stuck, "time_up": time_up,
+                "can_set_aside": bool(stuck or (time_up and open_ids)),
+                "done": bool(ids) and not open_ids}
     done = live_on_day > 0 if kind == "live" else sessions_on_day > roleplay_index
     return {**task, "progress_done": int(done), "progress_total": 1, "seen": 0, "done": done}
+
+
+def record_study(task: dict, seconds: int, results: list[dict]) -> dict:
+    """Add a study sitting to a stored task: active seconds on its clock, and one
+    miss for each of its terms a Blitz graded short of correct."""
+    ids = set(task.get("term_ids") or [])
+    misses = dict(task.get("misses") or {})
+    for r in results:
+        tid = r.get("term_id")
+        if tid in ids and r.get("verdict") in ("partial", "missed"):
+            misses[tid] = misses.get(tid, 0) + 1
+    spent = (task.get("spent_seconds") or 0) + max(0, min(MAX_REPORT_SECONDS, int(seconds)))
+    return {**task, "misses": misses, "spent_seconds": min(MAX_TASK_SECONDS, spent)}
+
+
+def set_aside(task: dict, progress: dict[str, dict], day: date, *, only_stuck: bool = False) -> dict:
+    """Defer a task's unfinished terms, if the student has earned the option: either
+    the clock has run out, or (for those terms only) they have been missed twice."""
+    if task.get("kind") not in CLOCK_KINDS:
+        return task
+    status = task_status(task, progress, 0, day)
+    if not status["can_set_aside"]:
+        return task
+    chosen = set(status["stuck_ids"])
+    if status["time_up"] and not only_stuck:
+        for tid in task.get("term_ids") or []:
+            row = progress.get(tid, {})
+            if task["kind"] == "review":
+                finished = (row.get("last_seen") or date.min) >= day
+            else:
+                finished = row.get("status") == "known"
+            if not finished:
+                chosen.add(tid)
+    already = set(task.get("deferred_ids") or [])
+    return {**task, "deferred_ids": [t for t in task.get("term_ids") or [] if t in already | chosen]}
+
+
+def unpack_day(stored: list | dict | None) -> tuple[list[dict], dict[str, int]]:
+    """The stored daily snapshot as (tasks, second tries still waiting). Older rows
+    hold a bare task list."""
+    if isinstance(stored, dict):
+        return list(stored.get("tasks") or []), dict(stored.get("carry") or {})
+    return list(stored or []), {}
+
+
+def pack_day(tasks: list[dict], carry: dict[str, int]) -> dict:
+    """Today's snapshot to store: the tasks, plus second tries that didn't fit."""
+    scheduled = {t for task in tasks if task["kind"] == "retry" for t in task["term_ids"]}
+    return {"tasks": tasks, "carry": {t: n for t, n in carry.items() if t not in scheduled}}
+
+
+def carry_over(tasks: list[dict], carry: dict[str, int], progress: dict[str, dict]) -> dict[str, int]:
+    """Second tries owed when a day ends: what was already waiting, what was set
+    aside that day, and any second try left unfinished. Proven terms drop out."""
+    def unproven(tid: str) -> bool:
+        return progress.get(tid, {}).get("status") != "known"
+
+    out: dict[str, int] = {}
+    for task in tasks:
+        counts = task.get("retry_counts") or {}
+        deferred = set(task.get("deferred_ids") or [])
+        for tid in task.get("term_ids") or []:
+            if not unproven(tid):
+                continue
+            if tid in deferred:
+                out[tid] = counts.get(tid, 0) + 1
+            elif task["kind"] == "retry":
+                out[tid] = counts.get(tid, 1)
+    for tid, n in carry.items():
+        if unproven(tid):
+            out.setdefault(tid, n)
+    return out
 
 
 def overlay_status(tasks: list[dict], progress: dict[str, dict], sessions: list[date], day: date,

@@ -116,6 +116,7 @@ from .schemas import (
     EnrollRequest,
     PlanInputs,
     PlanResponse,
+    PlanTaskReport,
     PublicStats,
     StatReport,
     QuizQuestion,
@@ -1580,35 +1581,75 @@ async def get_plan(
     inputs["diagnostic"] = diag
     last_rp = sessions[-1] if sessions else None
     history = row.get("history") or []
-    frozen = row.get("today_tasks") if row.get("today_date") == day.isoformat() else None
+    stored_tasks, carry = plan.unpack_day(row.get("today_tasks"))
+    frozen = stored_tasks if row.get("today_date") == day.isoformat() and row.get("today_tasks") is not None else None
 
     if frozen is None:
         # First load of a new day: score the day that just ended, then freeze today.
         # Last-roleplay excludes today's sessions, or doing today's rep early would
         # make the freshly-frozen list think it wasn't due.
         prior = [s for s in sessions if s < day]
-        built = plan.build_plan(inputs, prog, weak, day, last_roleplay=prior[-1] if prior else None, live=live)
+        carry = plan.carry_over(stored_tasks, carry, prog)
+        built = plan.build_plan(inputs, prog, weak, day, last_roleplay=prior[-1] if prior else None, live=live,
+                                carry=carry)
         if not built:
             raise HTTPException(status_code=404, detail="Your plan's event no longer exists.")
         old_date = row.get("today_date")
         history = plan.rollover(history, date.fromisoformat(old_date) if old_date else None,
-                                row.get("today_tasks"), prog, sessions, live)
+                                stored_tasks, prog, sessions, live)
         try:
             await db.upsert_study_plan(user["id"], {
                 "event_id": inputs["event_id"],
                 "day_minutes": inputs["day_minutes"],
                 "today_date": day.isoformat(),
-                "today_tasks": built["today"]["tasks"],
+                "today_tasks": plan.pack_day(built["today"]["tasks"], carry),
                 "history": history,
             })
         except httpx.HTTPError as exc:
             # Unfrozen just means today may reshuffle, still show the plan.
             log.warning("plan snapshot save failed: %s", exc)
     else:
-        built = plan.build_plan(inputs, prog, weak, day, frozen_today=frozen, last_roleplay=last_rp, live=live)
+        built = plan.build_plan(inputs, prog, weak, day, frozen_today=frozen, last_roleplay=last_rp, live=live,
+                                carry=carry)
         if not built:
             raise HTTPException(status_code=404, detail="Your plan's event no longer exists.")
     return _plan_out(built, prog, sessions, day, saved=True, history=history, live=live)
+
+
+@app.post("/api/plan/task")
+async def report_plan_task(
+    req: PlanTaskReport,
+    local_date: str = Query(default="", max_length=10),
+    tz_offset: int = Query(default=0),
+    user: dict = Depends(current_user),
+) -> dict:
+    """Record a study sitting on one of today's tasks (active seconds and Blitz
+    verdicts), and, when the student asks and has earned it, set its unfinished
+    terms aside for the next study day. Only today's frozen list can be changed."""
+    if not config.has_supabase():
+        raise HTTPException(status_code=503, detail="Accounts are not enabled on this server.")
+    day, tz = _plan_day(local_date, tz_offset)
+    try:
+        row = await db.get_study_plan(user["id"])
+        if not row or row.get("today_date") != day.isoformat():
+            return {"ok": False}
+        tasks, carry = plan.unpack_day(row.get("today_tasks"))
+        index = next((i for i, t in enumerate(tasks) if t["id"] == req.task_id), None)
+        if index is None:
+            return {"ok": False}
+        tasks[index] = plan.record_study(tasks[index], req.seconds, [r.model_dump() for r in req.results])
+        if req.set_aside:
+            rows = await db.list_study_progress(user["id"])
+            tasks[index] = plan.set_aside(tasks[index], plan.progress_map(rows, tz), day,
+                                          only_stuck=req.set_aside == "stuck")
+        await db.upsert_study_plan(user["id"], {
+            "event_id": row["event_id"],
+            "day_minutes": row["day_minutes"],
+            "today_tasks": {"tasks": tasks, "carry": carry},
+        })
+    except httpx.HTTPError as exc:
+        raise HTTPException(status_code=502, detail="Couldn't update your study plan.") from exc
+    return {"ok": True}
 
 
 @app.put("/api/plan", response_model=PlanResponse)
@@ -2026,10 +2067,13 @@ async def _plan_readonly(student_id: str, day: date, tz: int) -> PlanResponse | 
         return None
     prog, weak, sessions, live = await _plan_context({"id": student_id}, tz)
     inputs = {k: row[k] for k in ("event_id", "stages", "day_minutes", "goal")}
-    frozen = row.get("today_tasks") if row.get("today_date") == day.isoformat() else None
+    stored_tasks, carry = plan.unpack_day(row.get("today_tasks"))
+    frozen = stored_tasks if row.get("today_date") == day.isoformat() and row.get("today_tasks") is not None else None
+    if frozen is None:
+        carry = plan.carry_over(stored_tasks, carry, prog)
     prior = [s for s in sessions if s < day] if frozen is None else sessions
     built = plan.build_plan(inputs, prog, weak, day, frozen_today=frozen,
-                            last_roleplay=prior[-1] if prior else None, live=live)
+                            last_roleplay=prior[-1] if prior else None, live=live, carry=carry)
     if not built:
         return None
     return _plan_out(built, prog, sessions, day, saved=True, history=row.get("history") or [], live=live)
