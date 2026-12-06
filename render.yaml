@@ -55,3 +55,16 @@ services:
         sync: false # SECRET service_role key; backend-only DB access
       - key: ADMIN_PASSPHRASE
         sync: false # secret passphrase for the owner-only /admin QA page
+      # Reminder emails. Set EMAIL_MODE to dry_run first, then live.
+      - key: EMAIL_MODE
+        sync: false # off | dry_run | live
+      - key: JOB_SECRET
+        sync: false # secret; the hourly GitHub Actions tick sends it
+      - key: EMAIL_LINK_SECRET
+        sync: false # secret; signs the links inside emails
+      - key: RESEND_WEBHOOK_SECRET
+        sync: false # secret from the Resend bounce/complaint webhook
+      - key: EMAIL_LAUNCH_DATE
+        sync: false # YYYY-MM-DD; older accounts get the intro email first
+      - key: REMINDER_EMAIL_FROM
+        value: PI Coach <reminders@trypicoach.com>

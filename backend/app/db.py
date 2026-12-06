@@ -748,3 +748,110 @@ async def list_plan_history(user_ids: list[str]) -> dict[str, list[dict]]:
         return {}
     rows = await _get("study_plan", {"user_id": _in(user_ids), "select": "user_id,history", "limit": "5000"})
     return {str(r["user_id"]): r.get("history") or [] for r in rows}
+
+
+# email (reminders and feature announcements; every table is service-key-only)
+
+PREF_SELECT = ("user_id,cadence,send_window,timezone,study,inactivity,recap,chapter,features,"
+               "features_choice_at,last_visit_at,intro_sent_at,suppressed_at,suppress_reason")
+LOG_SELECT = "id,user_id,kind,local_date,detail,broadcast_id,status,created_at"
+BROADCAST_SELECT = "id,subject,body,audience,status,created_at"
+
+
+async def list_email_recipients() -> list[dict]:
+    """Accounts with their address, for the mailer only. Kept apart from
+    list_auth_users so the dashboard path never sees an email."""
+    out: list[dict] = []
+    async with conn() as client:
+        for page in range(1, 51):
+            resp = await client.get(f"{config.SUPABASE_URL}/auth/v1/admin/users", headers=_headers(),
+                                    params={"page": str(page), "per_page": "1000"})
+            resp.raise_for_status()
+            users = resp.json().get("users") or []
+            out.extend({"id": u.get("id"), "email": u.get("email"), "created_at": u.get("created_at"),
+                        "last_sign_in_at": u.get("last_sign_in_at"),
+                        "confirmed": bool(u.get("email_confirmed_at") or u.get("confirmed_at"))}
+                       for u in users)
+            if len(users) < 1000:
+                break
+    return out
+
+
+async def get_email_pref(user_id: str) -> dict | None:
+    rows = await _get("email_pref", {"user_id": f"eq.{user_id}", "select": PREF_SELECT, "limit": "1"})
+    return rows[0] if rows else None
+
+
+async def upsert_email_pref(user_id: str, fields: dict) -> None:
+    """Writes only the given columns; the rest keep their value or default."""
+    await _upsert("email_pref", "user_id", {**fields, "user_id": user_id, "updated_at": "now()"})
+
+
+async def rows_for_users(table: str, user_ids: list[str], select: str, *, column: str = "user_id",
+                         extra: dict | None = None, order: str = "", chunk: int = 80) -> list[dict]:
+    """Every matching row for many users, in chunks so the filter fits in a URL."""
+    out: list[dict] = []
+    for i in range(0, len(user_ids), chunk):
+        params = {column: _in(user_ids[i : i + chunk]), "select": select, **(extra or {})}
+        if order:
+            params["order"] = order
+        out.extend(await _get_all(table, params, max_rows=200000))
+    return out
+
+
+async def claim_email(row: dict) -> str | None:
+    """Reserve a send. Returns the log id, or None if it was already claimed."""
+    try:
+        created = await _insert("email_log", row)
+    except httpx.HTTPStatusError as exc:
+        if exc.response.status_code == 409:
+            return None
+        raise
+    return str(created["id"])
+
+
+async def update_email_log(log_id: str, fields: dict) -> None:
+    await _patch("email_log", {"id": f"eq.{log_id}"}, fields)
+
+
+async def delete_email_log(log_id: str) -> None:
+    await _delete("email_log", {"id": f"eq.{log_id}"})
+
+
+async def count_email_since(since_iso: str) -> int:
+    async with conn() as client:
+        resp = await client.get(
+            f"{_base()}/email_log",
+            headers={**_headers(), "Prefer": "count=exact", "Range-Unit": "items", "Range": "0-0"},
+            params={"created_at": f"gte.{since_iso}", "status": "in.(claimed,sent)", "select": "id"},
+        )
+    resp.raise_for_status()
+    total = resp.headers.get("content-range", "").split("/")[-1]
+    return int(total) if total.isdigit() else 0
+
+
+async def email_log_by_provider(provider_id: str) -> dict | None:
+    rows = await _get("email_log", {"provider_id": f"eq.{provider_id}", "select": "user_id", "limit": "1"})
+    return rows[0] if rows else None
+
+
+async def insert_broadcast(row: dict) -> dict:
+    return await _insert("email_broadcast", row)
+
+
+async def list_broadcasts(status: str | None = None, limit: int = 50) -> list[dict]:
+    params = {"select": BROADCAST_SELECT, "order": "created_at.desc", "limit": str(limit)}
+    if status:
+        params["status"] = f"eq.{status}"
+    return await _get("email_broadcast", params)
+
+
+async def update_broadcast(broadcast_id: str, fields: dict, only_status: str | None = None) -> list[dict]:
+    params = {"id": f"eq.{broadcast_id}"}
+    if only_status:
+        params["status"] = f"eq.{only_status}"
+    return await _patch("email_broadcast", params, fields)
+
+
+async def broadcast_log(broadcast_id: str) -> list[dict]:
+    return await _get_all("email_log", {"broadcast_id": f"eq.{broadcast_id}", "select": "user_id,status"})

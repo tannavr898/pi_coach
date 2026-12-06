@@ -966,6 +966,41 @@ def overlay_status(tasks: list[dict], progress: dict[str, dict], sessions: list[
     return out
 
 
+def day_snapshot(row: dict, inputs: dict, progress: dict[str, dict], weak: list[dict], day: date,
+                 sessions: list[date], live: list[date]) -> tuple[dict | None, dict | None]:
+    """A saved plan as of `day`: (built plan, fields to store).
+
+    The second value is None when today's list is already frozen. This function
+    never writes anything: GET /api/plan stores the fields, while the reminder job
+    reads the same plan and throws them away, so an email can't freeze a day.
+    """
+    last_rp = sessions[-1] if sessions else None
+    stored_tasks, carry = unpack_day(row.get("today_tasks"))
+    if row.get("today_date") == day.isoformat() and row.get("today_tasks") is not None:
+        built = build_plan(inputs, progress, weak, day, frozen_today=stored_tasks, last_roleplay=last_rp,
+                           live=live, carry=carry)
+        return built, None
+    # First look at a new day: score the day that just ended, then freeze today.
+    # Last-roleplay excludes today's sessions, or doing today's rep early would
+    # make the freshly-frozen list think it wasn't due.
+    prior = [s for s in sessions if s < day]
+    carry = carry_over(stored_tasks, carry, progress)
+    built = build_plan(inputs, progress, weak, day, last_roleplay=prior[-1] if prior else None, live=live,
+                       carry=carry)
+    if not built:
+        return None, None
+    old_date = row.get("today_date")
+    history = rollover(row.get("history") or [], date.fromisoformat(old_date) if old_date else None,
+                       stored_tasks, progress, sessions, live)
+    return built, {
+        "event_id": inputs["event_id"],
+        "day_minutes": inputs["day_minutes"],
+        "today_date": day.isoformat(),
+        "today_tasks": pack_day(built["today"]["tasks"], carry),
+        "history": history,
+    }
+
+
 def rollover(history: list[dict], frozen_date: date | None, frozen_tasks: list[dict] | None,
              progress: dict[str, dict], sessions: list[date], live: list[date] | None = None) -> list[dict]:
     """Score the last frozen day into history before today's tasks replace it.

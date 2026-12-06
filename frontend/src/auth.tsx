@@ -22,6 +22,8 @@ export type SignupMeta = {
   first_name: string;
   last_name: string;
   pending_chapter?: { name: string; school_name: string; contact_email: string };
+  // The unticked-by-default "email me about new features" box.
+  email_features?: boolean;
 };
 
 // The Google path can't carry metadata through the provider hand-off, so the same
@@ -393,6 +395,7 @@ export function AuthModal({
   const [chapterName, setChapterName] = useState("");
   const [schoolName, setSchoolName] = useState("");
   const [contactEmail, setContactEmail] = useState("");
+  const [featureEmails, setFeatureEmails] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [confirmSent, setConfirmSent] = useState(false);
@@ -463,7 +466,8 @@ export function AuthModal({
       }
       meta.pending_chapter = ch;
     }
-    return first || last || meta.pending_chapter ? meta : null;
+    if (featureEmails) meta.email_features = true;
+    return first || last || meta.pending_chapter || meta.email_features ? meta : null;
   }
 
   async function submit(e: FormEvent) {
@@ -625,6 +629,15 @@ export function AuthModal({
                     </label>
                   </div>
                 )}
+                <label className="flex items-start gap-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                  <input type="checkbox" checked={featureEmails} onChange={(e) => setFeatureEmails(e.target.checked)} className="mt-0.5 accent-indigo-600" />
+                  <span>Email me about new PI Coach features</span>
+                </label>
+                <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                  We also send practice reminders. You can change how often, or turn them off, in account settings or from any email. By signing up you agree to our{" "}
+                  <a href="/terms" target="_blank" rel="noreferrer" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">Terms</a> and{" "}
+                  <a href="/privacy" target="_blank" rel="noreferrer" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">Privacy Policy</a>.
+                </p>
               </div>
             )}
 
@@ -712,7 +725,7 @@ export function AuthModal({
               )}
             </p>
             <p className="mt-3 text-center text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
-              We store your email, your name, and your practice sessions: nothing else. If you join a chapter, its managers can see your progress. Signing in is optional; you can keep practicing without an account.
+              We store your email, name, practice history and email settings. If you join a chapter, its managers can see your progress. Signing in is optional; you can keep practicing without an account.
             </p>
           </>
         )}

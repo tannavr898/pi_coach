@@ -11,6 +11,7 @@ import { useAuth } from "./auth";
 import { saveProfile, type Me } from "./progress";
 import { BTN_PRIMARY, Card, Eyebrow, PageLoader } from "./ui";
 import { PH_MASK, track } from "./analytics";
+import { EmailRemindersSection } from "./emailPrefs";
 
 const INPUT =
   "mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/30 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100";
@@ -59,6 +60,7 @@ export function AccountSettings({ me, onRefresh }: { me: Me | null; onRefresh: (
       {recovery && <PasswordSection />}
       {me ? <NameSection me={me} onRefresh={onRefresh} /> : <PageLoader label="Loading your account" />}
       <EmailSection />
+      <EmailRemindersSection />
       {!recovery && <PasswordSection />}
     </div>
   );
