@@ -31,7 +31,7 @@ const GOVERNING_LAW = "the State of Pennsylvania, USA";
 
 // Shown on both pages. Bump it whenever the substance changes, not for typo
 // fixes, a date that moves for nothing trains people to ignore it.
-const LAST_UPDATED = "October 1, 2026";
+const LAST_UPDATED = "December 5, 2026";
 
 // --- shell ------------------------------------------------------------------
 
@@ -187,8 +187,27 @@ export function PrivacyApp() {
               event you are studying for, which terms you have practiced, and a record of each quiz, Blitz, or
               flashcard set you finish (its score and topic area, not your answers).
             </>,
+            <>
+              <strong className="font-semibold text-slate-900 dark:text-slate-100">Email settings:</strong> your reminder
+              choices, your browser's timezone, when you last visited while signed in, and a record of which emails we
+              sent you and when.
+            </>,
           ]}
         />
+      </Section>
+
+      <Section heading="Emails we send">
+        <p>
+          If you have an account, we email you practice reminders: your study plan tasks, a weekly recap, chapter
+          assignments and messages, and a few notes if you have been away. You get at most one reminder a day, and after
+          about a month away they stop until you come back. To decide what to send, we look at your practice history and
+          study plan.
+        </p>
+        <p>
+          News about new features is separate and only sent if you ask for it. You can change or turn off any of these in
+          account settings or from the link at the bottom of every email, without signing in. Account emails such as
+          confirming your address or resetting your password are always sent.
+        </p>
       </Section>
 
       <Section heading="Chapters">
@@ -259,6 +278,7 @@ export function PrivacyApp() {
             <><strong className="font-semibold text-slate-900 dark:text-slate-100">PostHog</strong>, product analytics and session replay.</>,
             <><strong className="font-semibold text-slate-900 dark:text-slate-100">Google</strong>, only if you choose to sign in with Google.</>,
             <><strong className="font-semibold text-slate-900 dark:text-slate-100">Render</strong>, hosting.</>,
+            <><strong className="font-semibold text-slate-900 dark:text-slate-100">Resend</strong>, delivering our emails.</>,
           ]}
         />
       </Section>
@@ -293,6 +313,7 @@ export function PrivacyApp() {
             <>Use the whole practice loop without an account, and we store nothing about you.</>,
             <>Sign out at any time, which also unlinks this browser from your account in our analytics.</>,
             <>Decline the camera. Video practice is opt-in and the rest of the app is unaffected by refusing it.</>,
+            <>Turn reminder emails down or off, and choose whether to hear about new features.</>,
             <>
               Ask us for a copy of your data, or ask us to delete it, at{" "}
               <a className="font-medium text-indigo-600 hover:underline dark:text-indigo-400" href={`mailto:${CONTACT_EMAIL}`}>

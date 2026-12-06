@@ -555,3 +555,64 @@ create table if not exists public.activity_event (
 );
 alter table public.activity_event enable row level security;
 create index if not exists activity_event_by_user on public.activity_event (user_id, created_at desc);
+
+
+-- ---------------------------------------------------------------------------
+-- Email: reminder preferences, a send log, and feature announcements.
+--
+-- Rules for who gets what live in app/reminders.py. All three tables are RLS on
+-- with NO policy (service key only). A user with no `email_pref` row has the
+-- defaults: reminders a few times a week in the afternoon, feature emails off.
+-- ---------------------------------------------------------------------------
+
+create table if not exists public.email_pref (
+  user_id             uuid primary key references auth.users(id) on delete cascade,
+  cadence             text not null default 'few',        -- off | weekly | few | daily
+  send_window         text not null default 'afternoon',  -- morning | afternoon | evening
+  timezone            text,                               -- IANA name, from the browser
+  study               boolean not null default true,
+  inactivity          boolean not null default true,
+  recap               boolean not null default true,
+  chapter             boolean not null default true,
+  features            boolean not null default false,     -- opt-in feature announcements
+  features_choice_at  timestamptz,
+  last_visit_at       timestamptz,
+  intro_sent_at       timestamptz,
+  suppressed_at       timestamptz,                        -- hard bounce or spam complaint
+  suppress_reason     text,
+  updated_at          timestamptz not null default now()
+);
+alter table public.email_pref enable row level security;
+
+create table if not exists public.email_broadcast (
+  id          uuid primary key default gen_random_uuid(),
+  subject     text not null,
+  body        text not null,
+  audience    text not null default 'all',       -- all | away14 | noplan
+  status      text not null default 'queued',    -- queued | done | cancelled
+  created_at  timestamptz not null default now()
+);
+alter table public.email_broadcast enable row level security;
+
+-- A row is claimed BEFORE sending, so the unique indexes make a repeated or
+-- overlapping job run unable to send twice: one reminder per user per local day,
+-- one copy of each announcement per user.
+create table if not exists public.email_log (
+  id            uuid primary key default gen_random_uuid(),
+  user_id       uuid not null references auth.users(id) on delete cascade,
+  kind          text not null,
+  local_date    date not null,
+  detail        jsonb not null default '{}'::jsonb,
+  broadcast_id  uuid references public.email_broadcast(id) on delete cascade,
+  status        text not null default 'claimed',  -- claimed | sent | failed
+  provider_id   text,
+  created_at    timestamptz not null default now()
+);
+alter table public.email_log enable row level security;
+create unique index if not exists email_log_one_reminder_a_day
+  on public.email_log (user_id, local_date) where broadcast_id is null;
+create unique index if not exists email_log_one_copy_per_broadcast
+  on public.email_log (broadcast_id, user_id) where broadcast_id is not null;
+create index if not exists email_log_by_user on public.email_log (user_id, created_at desc);
+create index if not exists email_log_by_time on public.email_log (created_at);
+create index if not exists email_log_by_provider on public.email_log (provider_id);

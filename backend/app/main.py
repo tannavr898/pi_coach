@@ -22,6 +22,8 @@ Endpoints:
 - POST /api/plan/preview   a study plan from inputs, unsaved (anonymous-friendly)
 - GET/PUT/DELETE /api/plan the signed-in user's saved study plan
 - GET  /api/me             name + chapter memberships (+ unread counts)
+- /api/email/...           reminder preferences, unsubscribe links, the hourly
+                           tick, and the owner's announcements (email_routes.py)
 - /api/chapters/...        chapters: create, join, roster, student profiles,
                            feed and assignments, messages (see that section)
 - POST /api/activity       record a finished quiz / Blitz / flashcard set, or a live role-play
@@ -56,8 +58,8 @@ from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, Header, HTTPE
 from fastapi.middleware.gzip import GZipMiddleware
 from starlette.concurrency import run_in_threadpool
 
-from . import admin_metrics, admin_samples, blitz, chapters, config, courses, db, delivery, diagnostic, events, framework, interpret, llm, notify, pis, plan, progress, prompts, quiz, rubric, samples, scenario_bank, scenario_cache, seo, stats, study, taxonomy, terms, transcription, usage, video
-from .auth import current_user, optional_user
+from . import admin_metrics, admin_samples, blitz, chapters, config, courses, db, delivery, diagnostic, email_routes, events, framework, interpret, llm, notify, pis, plan, progress, prompts, quiz, rubric, samples, scenario_bank, scenario_cache, seo, stats, study, taxonomy, terms, transcription, usage, video
+from .auth import current_user, optional_user, require_admin
 from pydantic import BaseModel
 from .ratelimit import daily_cap, daily_cap_completion, rate_limit, rate_limit_completion
 from .schemas import (
@@ -177,6 +179,8 @@ app.add_middleware(GZipMiddleware, minimum_size=1024)
 # registration order and the SPA is mounted at "/" at the very bottom of this file,
 # anything registered after that mount is unreachable.
 app.include_router(seo.router)
+# Reminder preferences, unsubscribe links, the email tick and announcements.
+app.include_router(email_routes.router)
 
 # How long a browser may reuse the reference data without asking. These three
 # endpoints read files off disk that only change when we deploy, so the risk of a
@@ -1579,40 +1583,17 @@ async def get_plan(
 
     inputs = {k: row[k] for k in ("event_id", "stages", "day_minutes", "goal")}
     inputs["diagnostic"] = diag
-    last_rp = sessions[-1] if sessions else None
     history = row.get("history") or []
-    stored_tasks, carry = plan.unpack_day(row.get("today_tasks"))
-    frozen = stored_tasks if row.get("today_date") == day.isoformat() and row.get("today_tasks") is not None else None
-
-    if frozen is None:
-        # First load of a new day: score the day that just ended, then freeze today.
-        # Last-roleplay excludes today's sessions, or doing today's rep early would
-        # make the freshly-frozen list think it wasn't due.
-        prior = [s for s in sessions if s < day]
-        carry = plan.carry_over(stored_tasks, carry, prog)
-        built = plan.build_plan(inputs, prog, weak, day, last_roleplay=prior[-1] if prior else None, live=live,
-                                carry=carry)
-        if not built:
-            raise HTTPException(status_code=404, detail="Your plan's event no longer exists.")
-        old_date = row.get("today_date")
-        history = plan.rollover(history, date.fromisoformat(old_date) if old_date else None,
-                                stored_tasks, prog, sessions, live)
+    built, fields = plan.day_snapshot(row, inputs, prog, weak, day, sessions, live)
+    if not built:
+        raise HTTPException(status_code=404, detail="Your plan's event no longer exists.")
+    if fields:
+        history = fields["history"]
         try:
-            await db.upsert_study_plan(user["id"], {
-                "event_id": inputs["event_id"],
-                "day_minutes": inputs["day_minutes"],
-                "today_date": day.isoformat(),
-                "today_tasks": plan.pack_day(built["today"]["tasks"], carry),
-                "history": history,
-            })
+            await db.upsert_study_plan(user["id"], fields)
         except httpx.HTTPError as exc:
             # Unfrozen just means today may reshuffle, still show the plan.
             log.warning("plan snapshot save failed: %s", exc)
-    else:
-        built = plan.build_plan(inputs, prog, weak, day, frozen_today=frozen, last_roleplay=last_rp, live=live,
-                                carry=carry)
-        if not built:
-            raise HTTPException(status_code=404, detail="Your plan's event no longer exists.")
     return _plan_out(built, prog, sessions, day, saved=True, history=history, live=live)
 
 
@@ -1785,6 +1766,18 @@ async def _unread(user_id: str, chapter_id: str, role: str) -> tuple[int, int]:
     return feed, unread
 
 
+async def _apply_signup_email_choice(user_id: str) -> None:
+    """The "email me about new features" box ticked at sign-up, saved the first
+    time we see it. A later choice in settings always wins. Best-effort: an email
+    preference is never a reason to fail loading someone's account."""
+    try:
+        row = await db.get_email_pref(user_id)
+        if not row or not row.get("features_choice_at"):
+            await db.upsert_email_pref(user_id, {"features": True, "features_choice_at": "now()"})
+    except httpx.HTTPError as exc:
+        log.warning("saving sign-up email choice failed: %s", exc)
+
+
 @app.get("/api/me", response_model=MeResponse)
 async def get_me(user: dict = Depends(current_user)) -> MeResponse:
     """The signed-in person's name and chapters, with unread counts for the badge.
@@ -1804,6 +1797,9 @@ async def get_me(user: dict = Depends(current_user)) -> MeResponse:
         if not prof and first and last:
             await db.upsert_profile(user["id"], first, last)
             prof = {"first_name": first, "last_name": last}
+
+        if meta.get("email_features") is True:
+            await _apply_signup_email_choice(user["id"])
 
         pending = meta.get("pending_chapter")
         if isinstance(pending, dict) and not await db.list_chapters_created_by(user["id"]):
@@ -2409,17 +2405,6 @@ def admin_verify(req: AdminVerify) -> dict:
     return {"ok": ok}
 
 
-def require_admin(x_admin_passphrase: str = Header(default="")) -> None:
-    """The owner, by passphrase. Chapter review needs more than "signed in": any
-    account can sign in, and approving a chapter is what lets it collect students."""
-    import hmac
-
-    if not config.ADMIN_PASSPHRASE:
-        raise HTTPException(status_code=404, detail="Not found.")
-    if not hmac.compare_digest(x_admin_passphrase or "", config.ADMIN_PASSPHRASE):
-        raise HTTPException(status_code=403, detail="Wrong passphrase.")
-
-
 @app.get("/api/admin/chapters", response_model=list[AdminChapter], dependencies=[Depends(require_admin)])
 async def admin_list_chapters(status: Literal["pending", "active", "rejected"] = Query(default="pending")) -> list[AdminChapter]:
     try:
@@ -2543,7 +2528,7 @@ if Path(_DIST).is_dir():
     def _spa() -> FileResponse:
         return FileResponse(_INDEX)
 
-    for _path in ("/practice", "/study", "/chapter", "/account", "/tips", "/faq"):
+    for _path in ("/practice", "/study", "/chapter", "/account", "/tips", "/faq", "/email-preferences"):
         app.add_api_route(_path, _spa, methods=["GET"], include_in_schema=False)
 
     app.mount("/", StaticFiles(directory=_DIST, html=True), name="spa")

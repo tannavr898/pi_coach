@@ -254,3 +254,25 @@ The rate limiter and daily budget are **in-memory and per-process**, so run a
 **single instance/worker** (the Dockerfile does). If you later scale to multiple
 instances, move those counters to a shared store (e.g. Redis) so the limits hold
 across replicas.
+
+## Reminder emails
+
+Nothing is sent until `EMAIL_MODE=live`. In order:
+
+1. Run `backend/supabase/schema.sql` again in the Supabase SQL editor (it is
+   idempotent). It adds `email_pref`, `email_log` and `email_broadcast`.
+2. In Render, set `RESEND_API_KEY` (if it isn't already), `JOB_SECRET` and
+   `EMAIL_LINK_SECRET` (two different long random strings), `EMAIL_LAUNCH_DATE`
+   (the day you deploy this, `YYYY-MM-DD`) and `EMAIL_MODE=dry_run`.
+   Changing `EMAIL_LINK_SECRET` later breaks the links in emails already sent.
+3. In GitHub, add an Actions secret named `JOB_SECRET` with the same value. The
+   `email-tick` workflow runs hourly.
+4. In Resend, add a webhook for `email.bounced` and `email.complained` pointing
+   at `https://trypicoach.com/api/webhooks/resend`, and put its signing secret in
+   `RESEND_WEBHOOK_SECRET`.
+5. On `/admin`, Email tab: check the forecast, send yourself a test, then set
+   `EMAIL_MODE=live`.
+
+The caps (`EMAIL_DAILY_CAP=90`, `EMAIL_MONTHLY_CAP=2700`) sit under Resend's free
+plan, which feedback mail also counts against. If Supabase auth mail goes through
+the same Resend account, lower them.
