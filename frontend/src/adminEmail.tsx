@@ -119,7 +119,7 @@ export function AdminEmail({ pass }: { pass: string }) {
 
       <Card>
         <h2 className={HEAD}>New feature announcement</h2>
-        <p className={`mt-1 ${TEXT}`}>Plain text. Leave a blank line between paragraphs. A button to open PI Coach and the unsubscribe links are added for you.</p>
+        <p className={`mt-1 ${TEXT}`}>Plain text. Leave a blank line between paragraphs. A link to open PI Coach and the email settings link are added for you.</p>
         <div className="mt-4 space-y-3">
           <label className="block">
             <span className={LABEL}>Subject</span>
@@ -136,7 +136,7 @@ export function AdminEmail({ pass }: { pass: string }) {
             </select>
           </label>
           <div className="flex flex-wrap items-end gap-2">
-            <button type="button" className={BTN_SECONDARY} disabled={!ready || busy} onClick={() => run(async () => { setPreview((await adminEmailPreview(pass, draft)).html); })}>
+            <button type="button" className={BTN_SECONDARY} disabled={!ready || busy} onClick={() => run(async () => { setPreview((await adminEmailPreview(pass, draft)).text); })}>
               Preview
             </button>
             <label className="block min-w-52 flex-1">
@@ -147,7 +147,7 @@ export function AdminEmail({ pass }: { pass: string }) {
               Send test
             </button>
           </div>
-          {preview && <iframe title="Email preview" sandbox="" srcDoc={preview} className="h-96 w-full rounded-lg border border-slate-200 bg-white dark:border-slate-700" />}
+          {preview && <pre aria-label="Email preview" className="max-h-96 overflow-auto whitespace-pre-wrap rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-800 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">{preview}</pre>}
           {note && <p role={note.ok ? "status" : "alert"} className={`text-sm ${note.ok ? "text-emerald-700 dark:text-emerald-400" : "text-red-600 dark:text-red-400"}`}>{note.text}</p>}
           {confirming ? (
             <div className="flex flex-wrap items-center gap-2">
