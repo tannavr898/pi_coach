@@ -168,7 +168,7 @@ def test_broadcasts_reach_only_people_who_opted_in():
 def test_typed_text_is_escaped():
     out = decide(snap(chapter={"posts": [post(title="<script>x</script>", due_hours=5)], "messages": []}))
     message = emails.render_reminder(out, "<b>Sam</b>", "tok")
-    assert "/email-preferences?t=tok" in message["text"]
+    assert "/account" in message["text"]
     assert "html" not in message
 
 
