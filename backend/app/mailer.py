@@ -41,12 +41,11 @@ def verify(token: str) -> str | None:
 
 
 async def send(to: str, message: dict) -> str:
-    """Send one rendered email ({subject, html, text, unsubscribe}); returns Resend's id."""
+    """Send one rendered email ({subject, text, unsubscribe}), plain text only; returns Resend's id."""
     payload: dict = {
         "from": config.REMINDER_EMAIL_FROM,
         "to": [to],
         "subject": message["subject"],
-        "html": message["html"],
         "text": message["text"],
         "headers": {
             "List-Unsubscribe": f"<{message['unsubscribe']}>",

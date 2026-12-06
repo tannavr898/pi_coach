@@ -168,8 +168,8 @@ def test_broadcasts_reach_only_people_who_opted_in():
 def test_typed_text_is_escaped():
     out = decide(snap(chapter={"posts": [post(title="<script>x</script>", due_hours=5)], "messages": []}))
     message = emails.render_reminder(out, "<b>Sam</b>", "tok")
-    assert "<script>" not in message["html"] and "<b>Sam" not in message["html"]
-    assert "/email-preferences?t=tok" in message["html"]
+    assert "/email-preferences?t=tok" in message["text"]
+    assert "html" not in message
 
 
 @pytest.mark.parametrize("kind,data", [
@@ -179,7 +179,7 @@ def test_typed_text_is_escaped():
 ])
 def test_every_email_renders_without_dashes(kind, data):
     message = emails.render_reminder({"kind": kind, "data": data, "chapter": None}, "", "tok")
-    for part in (message["subject"], message["text"], message["html"]):
+    for part in (message["subject"], message["text"]):
         assert not any(chr(code) in part for code in (0x2013, 0x2014))
 
 
