@@ -265,7 +265,7 @@ async def admin_audience(audience: Audience = "all") -> dict:
 @router.post("/api/admin/email/preview", dependencies=_ADMIN)
 def admin_preview(req: Draft) -> dict:
     message = emails.render_broadcast(req.subject, req.body, "preview")
-    return {"subject": message["subject"], "html": message["html"]}
+    return {"subject": message["subject"], "text": message["text"]}
 
 
 @router.post("/api/admin/email/test", dependencies=_ADMIN)
