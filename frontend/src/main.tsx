@@ -2,6 +2,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App, { DemoApp, AdminApp, TourPreview } from "./App.tsx";
 import { PrivacyApp, TermsApp } from "./legal";
+import { EmailPreferencesApp } from "./emailPrefs";
 import "./index.css";
 import { initAnalytics } from "./analytics";
 import { prefetchStatic } from "./api";
@@ -17,7 +18,13 @@ function isTourRoute(): boolean {
   return window.location.hash.replace(/^#\/?/, "") === "tour";
 }
 
-if (!isTourRoute()) void initAnalytics();
+// The page behind the links in our emails. Analytics stays off here too: its
+// address carries the token that opens someone's email settings.
+function isEmailRoute(): boolean {
+  return window.location.pathname.replace(/\/+$/, "") === "/email-preferences";
+}
+
+if (!isTourRoute() && !isEmailRoute()) void initAnalytics();
 
 // The marketing demo lives at /demo (served by the backend) and also responds to
 // ?demo / #demo, so it loads from any host even without the SPA fallback route.
@@ -51,9 +58,11 @@ const legal = legalRoute();
 // Warm the reference data while React is still mounting, so the Study tab has its
 // catalog and corpus in hand by the time anyone clicks it. Skipped on the legal,
 // tour and admin routes, which never read any of it.
-if (!legal && !isTourRoute() && !isAdminRoute()) void prefetchStatic();
+if (!legal && !isTourRoute() && !isAdminRoute() && !isEmailRoute()) void prefetchStatic();
 
-const Root = legal === "privacy"
+const Root = isEmailRoute()
+  ? EmailPreferencesApp
+  : legal === "privacy"
   ? PrivacyApp
   : legal === "terms"
     ? TermsApp

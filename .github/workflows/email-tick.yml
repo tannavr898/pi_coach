@@ -1,0 +1,31 @@
+name: email-tick
+
+# Runs the reminder email job once an hour. The server decides who is due based on
+# each person's local send window (several hours wide, so a delayed run still
+# delivers) and whether anything is sent at all (EMAIL_MODE).
+#
+# Needs a repository secret named JOB_SECRET matching the one on Render.
+
+on:
+  schedule:
+    - cron: "17 * * * *" # hourly, off the top of the hour when GitHub is busiest
+  workflow_dispatch: {}
+
+concurrency:
+  group: email-tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wake the instance
+        run: curl -fsS --retry 5 --retry-all-errors --retry-delay 15 --max-time 90 https://pi-coach.onrender.com/api/health
+      - name: Run the email tick
+        env:
+          JOB_SECRET: ${{ secrets.JOB_SECRET }}
+        run: |
+          if [ -z "$JOB_SECRET" ]; then echo "JOB_SECRET is not set; skipping."; exit 0; fi
+          curl -sS --fail-with-body --max-time 300 -X POST \
+            -H "X-Job-Secret: $JOB_SECRET" \
+            https://pi-coach.onrender.com/api/jobs/email-tick

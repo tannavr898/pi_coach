@@ -85,6 +85,26 @@ ADMIN_PASSPHRASE = os.getenv("ADMIN_PASSPHRASE", "")
 SITE_URL = os.getenv("SITE_URL", "https://trypicoach.com").rstrip("/")
 
 
+# Reminder emails (app/reminders.py decides, app/email_jobs.py sends).
+#  - EMAIL_MODE: off (default) | dry_run (decide and count, send nothing) | live
+#  - JOB_SECRET guards the hourly tick; EMAIL_LINK_SECRET signs unsubscribe links.
+#  - EMAIL_LAUNCH_DATE (YYYY-MM-DD): accounts created before it get one "reminders
+#    are coming" email first. Unset means every account gets that email first.
+#  - The caps sit under Resend's free plan (100 a day, 3,000 a month), which is
+#    shared with feedback mail.
+EMAIL_MODE = os.getenv("EMAIL_MODE", "off").strip().lower()
+REMINDER_EMAIL_FROM = os.getenv("REMINDER_EMAIL_FROM", "PI Coach <reminders@trypicoach.com>")
+EMAIL_REPLY_TO = os.getenv("EMAIL_REPLY_TO", "")
+JOB_SECRET = os.getenv("JOB_SECRET", "")
+EMAIL_LINK_SECRET = os.getenv("EMAIL_LINK_SECRET", "")
+RESEND_WEBHOOK_SECRET = os.getenv("RESEND_WEBHOOK_SECRET", "")
+EMAIL_LAUNCH_DATE = os.getenv("EMAIL_LAUNCH_DATE", "").strip()
+EMAIL_DAILY_CAP = int(os.getenv("EMAIL_DAILY_CAP", "90"))
+EMAIL_MONTHLY_CAP = int(os.getenv("EMAIL_MONTHLY_CAP", "2700"))
+# Optional postal address for the footer of feature-update emails.
+MAILING_ADDRESS = os.getenv("MAILING_ADDRESS", "").strip()
+
+
 def has_supabase() -> bool:
     """True if Supabase is configured (login + progress features are enabled)."""
     return bool(SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY)
