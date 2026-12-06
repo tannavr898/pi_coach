@@ -942,3 +942,99 @@ export function writeLocalDiagnostic(v: LocalDiagnostic | null): void {
     /* private mode: the result still shows this session */
   }
 }
+
+// --- email -------------------------------------------------------------------
+// Reminder preferences and the owner's announcements (backend/app/email_routes.py).
+
+export type EmailPrefs = {
+  cadence: "off" | "weekly" | "few" | "daily";
+  send_window: "morning" | "afternoon" | "evening";
+  study: boolean;
+  inactivity: boolean;
+  recap: boolean;
+  chapter: boolean;
+  features: boolean;
+};
+export type EmailPrefsState = EmailPrefs & { timezone: string; suppressed: boolean };
+
+export function getEmailPrefs(): Promise<EmailPrefsState> {
+  return authFetch<EmailPrefsState>("/api/email/prefs");
+}
+
+export function saveEmailPrefs(prefs: EmailPrefs): Promise<EmailPrefsState> {
+  return authFetch<EmailPrefsState>("/api/email/prefs", { method: "PUT", body: JSON.stringify(prefs) });
+}
+
+/** A signed-in visit: lets reminders arrive in local time and stop once someone is back. */
+export function emailSeen(): Promise<unknown> {
+  const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone ?? "";
+  return authFetch("/api/email/seen", { method: "POST", body: JSON.stringify({ timezone }) });
+}
+
+// The same settings reached from a link inside an email, signed out.
+async function linkFetch<T>(path: string, init?: RequestInit): Promise<T> {
+  const res = await fetch(path, { ...init, headers: { "Content-Type": "application/json" } });
+  if (!res.ok) {
+    const body = await res.json().catch(() => null);
+    throw new Error(body?.detail ? String(body.detail) : `HTTP ${res.status}`);
+  }
+  return res.json() as Promise<T>;
+}
+
+export function getLinkPrefs(token: string): Promise<EmailPrefsState> {
+  return linkFetch<EmailPrefsState>(`/api/email/link?t=${encodeURIComponent(token)}`);
+}
+
+export function saveLinkPrefs(token: string, prefs: EmailPrefs): Promise<EmailPrefsState> {
+  return linkFetch<EmailPrefsState>(`/api/email/link?t=${encodeURIComponent(token)}`, { method: "PUT", body: JSON.stringify(prefs) });
+}
+
+export function unsubscribeByLink(token: string, list: "reminders" | "features" | "all"): Promise<unknown> {
+  return linkFetch(`/api/email/unsubscribe?t=${encodeURIComponent(token)}&list=${list}`, { method: "POST" });
+}
+
+export type EmailAudience = "all" | "away14" | "noplan";
+export type EmailBroadcast = {
+  id: string;
+  subject: string;
+  audience: EmailAudience;
+  status: "queued" | "done" | "cancelled";
+  created_at: string;
+  sent: number;
+  failed: number;
+};
+export type EmailStatus = {
+  mode: string;
+  can_send: boolean;
+  sent_today: number;
+  sent_month: number;
+  daily_cap: number;
+  monthly_cap: number;
+  forecast: { accounts: number; next_day: Record<string, number>; total: number; subscribers: number };
+  broadcasts: EmailBroadcast[];
+};
+type Draft = { subject: string; body: string };
+
+export function adminEmailStatus(pass: string): Promise<EmailStatus> {
+  return adminFetch<EmailStatus>("/api/admin/email/status", pass);
+}
+
+export function adminEmailAudience(pass: string, audience: EmailAudience): Promise<{ count: number }> {
+  return adminFetch(`/api/admin/email/audience?audience=${audience}`, pass);
+}
+
+export function adminEmailPreview(pass: string, draft: Draft): Promise<{ subject: string; html: string }> {
+  return adminFetch("/api/admin/email/preview", pass, { method: "POST", body: JSON.stringify(draft) });
+}
+
+export function adminEmailTest(pass: string, draft: Draft, to: string): Promise<{ ok: boolean }> {
+  return adminFetch("/api/admin/email/test", pass, { method: "POST", body: JSON.stringify({ ...draft, to }) });
+}
+
+export function adminEmailQueue(pass: string, draft: Draft, audience: EmailAudience, expected: number): Promise<{ id: string; count: number }> {
+  return adminFetch("/api/admin/email/broadcasts", pass, { method: "POST", body: JSON.stringify({ ...draft, audience, expected }) });
+}
+
+export function adminEmailCancel(pass: string, id: string): Promise<{ ok: boolean }> {
+  return adminFetch(`/api/admin/email/broadcasts/${id}/cancel`, pass, { method: "POST" });
+}

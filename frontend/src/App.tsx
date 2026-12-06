@@ -41,9 +41,10 @@ import { ONBOARDING_SCENARIO } from "./onboardingData";
 import { PreSessionScreen } from "./onboarding";
 import { AuthModal, useAuth } from "./auth";
 import { AccountSettings } from "./account";
-import { adminListChapters, adminSetChapterStatus, clearSamples, confirmScenarioSeen, fetchUsage, getMessages, getMyPlan, getPosts, getProgress, getRoster, getSession, getSessions, getThreads, markStudy, messagesKey, myCourseOrNull, planKey, reportPlanTask, saveSession, scoreVideo, seedSamples, type AdminChapter, type ChapterPost, type PlanTask, type SaveSessionBody, type SessionDetail } from "./progress";
+import { adminListChapters, adminSetChapterStatus, clearSamples, emailSeen, confirmScenarioSeen, fetchUsage, getMessages, getMyPlan, getPosts, getProgress, getRoster, getSession, getSessions, getThreads, markStudy, messagesKey, myCourseOrNull, planKey, reportPlanTask, saveSession, scoreVideo, seedSamples, type AdminChapter, type ChapterPost, type PlanTask, type SaveSessionBody, type SessionDetail } from "./progress";
 import { prefetch, setCacheScope, useCached } from "./cache";
 import { ChapterTab, NameModal, unreadTotal, useMe } from "./chapter";
+import { AdminEmail } from "./adminEmail";
 import { CAN_CAPTURE_VIDEO, GazeAnchor, VideoIndicator, VideoOptIn, VideoPanel, useFrameSampler, type VideoGate } from "./video";
 import { HomePage } from "./home";
 import { Flashcards } from "./flashcards";
@@ -368,6 +369,11 @@ export default function App() {
   // Name + chapters for the signed-in account. Drives the Chapter tab, its unread
   // badge, and the one-time name prompt for accounts that don't have one yet.
   const { me, error: meError, refresh: refreshMe } = useMe(authUser?.id ?? null);
+
+  // Tell the reminder emails this person is here, and their timezone. Best-effort.
+  useEffect(() => {
+    if (authUser?.id) emailSeen().catch(() => {});
+  }, [authUser?.id]);
 
   // Warm the signed-in pages in the background, so the first click on Home,
   // Study, or Chapter renders from cache instead of waiting on the network.
@@ -1980,7 +1986,7 @@ function AdminDashboard() {
   const [pass, setPass] = useState("");
   const [gateErr, setGateErr] = useState<string | null>(null);
   const [checking, setChecking] = useState(false);
-  const [tab, setTab] = useState<"overview" | "studio" | "chapters" | "sandbox">("overview");
+  const [tab, setTab] = useState<"overview" | "studio" | "chapters" | "email" | "sandbox">("overview");
   const [demo, setDemo] = useState(loadDemoConfig);
   const [presenting, setPresenting] = useState(false);
   useEffect(() => { saveDemoConfig(demo); }, [demo]);
@@ -2061,6 +2067,7 @@ function AdminDashboard() {
     { key: "overview", label: "Overview" },
     { key: "studio", label: "Demo studio" },
     { key: "chapters", label: "Chapter review" },
+    { key: "email", label: "Email" },
     { key: "sandbox", label: "Sandbox data" },
   ];
   const demoMode = presenting && tab === "studio";
@@ -2121,6 +2128,8 @@ function AdminDashboard() {
         )}
 
         {tab === "chapters" && <AdminChapters />}
+
+        {tab === "email" && <AdminEmail pass={adminPass} />}
 
         {tab === "sandbox" && (
           <div className="mx-auto max-w-2xl space-y-4">

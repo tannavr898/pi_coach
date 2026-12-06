@@ -13,6 +13,7 @@ Anonymous practice never calls anything that depends on this, login is additive.
 from __future__ import annotations
 
 import hashlib
+import hmac
 import time
 
 import httpx
@@ -101,3 +102,13 @@ async def optional_user(authorization: str = Header(default="")) -> dict[str, st
         return await current_user(authorization)
     except HTTPException:
         return None
+
+
+def require_admin(x_admin_passphrase: str = Header(default="")) -> None:
+    """The owner, by passphrase. Admin actions need more than "signed in": any
+    account can sign in, and these approve chapters and email students."""
+    if not config.ADMIN_PASSPHRASE:
+        raise HTTPException(status_code=404, detail="Not found.")
+    # Bytes, because compare_digest refuses non-ASCII strings.
+    if not hmac.compare_digest((x_admin_passphrase or "").encode(), config.ADMIN_PASSPHRASE.encode()):
+        raise HTTPException(status_code=403, detail="Wrong passphrase.")

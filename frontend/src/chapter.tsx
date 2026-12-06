@@ -10,6 +10,8 @@ import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from "re
 import { getDomains, type DomainSummary } from "./api";
 import { SIGNUP_STASH_KEY, type SignupMeta } from "./auth";
 import {
+  getEmailPrefs,
+  saveEmailPrefs,
   approveMember,
   createChapter,
   createPost,
@@ -95,6 +97,7 @@ async function applyStashedSignup(): Promise<void> {
   try {
     if (meta.first_name && meta.last_name) await saveProfile({ first_name: meta.first_name, last_name: meta.last_name });
     if (meta.pending_chapter) await createChapter(meta.pending_chapter);
+    if (meta.email_features) await saveEmailPrefs({ ...(await getEmailPrefs()), features: true });
   } finally {
     try { localStorage.removeItem(SIGNUP_STASH_KEY); } catch { /* ignore */ }
   }

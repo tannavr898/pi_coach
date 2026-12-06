@@ -37,3 +37,6 @@ def _isolate_external_services(monkeypatch):
     monkeypatch.setattr(config, "SUPABASE_URL", "", raising=False)
     monkeypatch.setattr(config, "SUPABASE_ANON_KEY", "", raising=False)
     monkeypatch.setattr(config, "SUPABASE_SERVICE_ROLE_KEY", "", raising=False)
+    # And from real email: no test may send to anyone.
+    monkeypatch.setattr(config, "RESEND_API_KEY", "", raising=False)
+    monkeypatch.setattr(config, "EMAIL_MODE", "off", raising=False)
