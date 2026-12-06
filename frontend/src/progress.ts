@@ -1023,7 +1023,7 @@ export function adminEmailAudience(pass: string, audience: EmailAudience): Promi
   return adminFetch(`/api/admin/email/audience?audience=${audience}`, pass);
 }
 
-export function adminEmailPreview(pass: string, draft: Draft): Promise<{ subject: string; html: string }> {
+export function adminEmailPreview(pass: string, draft: Draft): Promise<{ subject: string; text: string }> {
   return adminFetch("/api/admin/email/preview", pass, { method: "POST", body: JSON.stringify(draft) });
 }
 
