@@ -266,7 +266,12 @@ Nothing is sent until `EMAIL_MODE=live`. In order:
    (the day you deploy this, `YYYY-MM-DD`) and `EMAIL_MODE=dry_run`.
    Changing `EMAIL_LINK_SECRET` later breaks the links in emails already sent.
 3. In GitHub, add an Actions secret named `JOB_SECRET` with the same value. The
-   `email-tick` workflow runs hourly.
+   `email-tick` workflow runs twice an hour (at :17 and :47), because GitHub
+   delays or skips scheduled runs. Repeating a tick is safe. For a second,
+   independent trigger, add a free job at cron-job.org: POST
+   `https://pi-coach.onrender.com/api/jobs/email-tick` every 30 minutes, with
+   the header `X-Job-Secret: <JOB_SECRET>` and a 60 second timeout (the first
+   request after a sleep only wakes Render; the next one does the work).
 4. In Resend, add a webhook for `email.bounced` and `email.complained` pointing
    at `https://trypicoach.com/api/webhooks/resend`, and put its signing secret in
    `RESEND_WEBHOOK_SECRET`.
