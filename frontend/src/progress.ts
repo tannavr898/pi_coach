@@ -1013,7 +1013,15 @@ export type EmailStatus = {
   forecast: { accounts: number; next_day: Record<string, number>; total: number; subscribers: number };
   broadcasts: EmailBroadcast[];
 };
+export type EmailResults = {
+  days: number;
+  kinds: { kind: string; sent: number; failed: number; matured: number; returned: number }[];
+};
 type Draft = { subject: string; body: string };
+
+export function adminEmailResults(pass: string): Promise<EmailResults> {
+  return adminFetch<EmailResults>("/api/admin/email/results", pass);
+}
 
 export function adminEmailStatus(pass: string): Promise<EmailStatus> {
   return adminFetch<EmailStatus>("/api/admin/email/status", pass);

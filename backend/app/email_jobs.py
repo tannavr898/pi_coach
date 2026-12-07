@@ -241,6 +241,49 @@ async def forecast(accounts: list[tuple[dict, dict]], now: datetime) -> dict:
     }
 
 
+# --- results ------------------------------------------------------------------
+
+RETURN_WITHIN = timedelta(days=3)
+
+
+async def results(now: datetime, days: int = 30) -> dict:
+    """What the emails achieved over the last `days`: how many went out, and how many of
+    the people who got one did something in the app within 3 days of it. Only emails
+    old enough to have had those 3 days are counted for the return figure."""
+    since = (now - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    log = await db.email_log_since(since)
+    ids = sorted({str(r["user_id"]) for r in log})
+    active: dict[str, list[datetime]] = {}
+    if ids:
+        extra = {"created_at": f"gte.{since}"}
+        sessions, events, diags, terms = await asyncio.gather(
+            db.rows_for_users("sessions", ids, "user_id,created_at", extra=extra),
+            db.rows_for_users("activity_event", ids, "user_id,created_at", extra=extra),
+            db.rows_for_users("diagnostic_result", ids, "user_id,created_at", extra=extra),
+            db.rows_for_users("study_progress", ids, "user_id,last_seen_at", extra={"last_seen_at": f"gte.{since}"}),
+        )
+        for row in (*sessions, *events, *diags, *terms):
+            t = reminders.parse_ts(row.get("created_at") or row.get("last_seen_at"))
+            if t:
+                active.setdefault(str(row["user_id"]), []).append(t)
+    kinds: dict[str, Counter] = {}
+    for r in log:
+        sent_at = reminders.parse_ts(r["created_at"])
+        k = kinds.setdefault(r["kind"], Counter())
+        if r["status"] == "failed":
+            k["failed"] += 1
+        if r["status"] != "sent" or not sent_at:
+            continue
+        k["sent"] += 1
+        if sent_at + RETURN_WITHIN <= now:
+            k["matured"] += 1
+            if any(sent_at < t <= sent_at + RETURN_WITHIN for t in active.get(str(r["user_id"]), [])):
+                k["returned"] += 1
+    rows = [{"kind": kind, "sent": c["sent"], "failed": c["failed"], "matured": c["matured"],
+             "returned": c["returned"]} for kind, c in kinds.items()]
+    return {"days": days, "kinds": sorted(rows, key=lambda r: -r["sent"])}
+
+
 # --- sending ------------------------------------------------------------------
 
 
