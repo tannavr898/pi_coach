@@ -203,6 +203,30 @@ function storeSetting(key: string, value: string): void {
   }
 }
 
+// An unfinished role-play, kept on this device so leaving the page doesn't lose
+// it. The scenario only: never the student's answer or recording.
+type SavedRep = { scenario: ScenarioResponse; eventId: string; savedAt: number };
+const SAVED_REP_KEY = "pic-rep-in-progress";
+const SAVED_REP_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+
+function readSavedRep(): SavedRep | null {
+  try {
+    const rep = JSON.parse(localStorage.getItem(SAVED_REP_KEY) ?? "null") as SavedRep | null;
+    return rep?.scenario?.situation && Date.now() - rep.savedAt < SAVED_REP_TTL_MS ? rep : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeSavedRep(rep: SavedRep | null): void {
+  try {
+    if (rep) localStorage.setItem(SAVED_REP_KEY, JSON.stringify(rep));
+    else localStorage.removeItem(SAVED_REP_KEY);
+  } catch {
+    /* private mode / quota: resuming just isn't offered after a reload */
+  }
+}
+
 // A shared Gauntlet card links back as `/?s=<scenario_id>`. Read once at startup;
 // consuming it strips the param so a refresh doesn't silently restart the run.
 function readChallengeId(): string | null {
@@ -461,8 +485,15 @@ export default function App() {
     track(reason === "skipped" ? "tour_skipped" : "tour_completed", { index });
   }
 
+  // Mid role-play, navigating away asks first.
+  function confirmLeave(): boolean {
+    if (view !== "practice" || !(stage === "prep" || stage === "respond" || stage === "followup")) return true;
+    return window.confirm("Leave your role-play? You can come back to the same scenario, but the timer starts over.");
+  }
+
   // Opening a surface for the first time clears its nav dot.
   function goToView(v: View) {
+    if (v !== "practice" && !confirmLeave()) return;
     setView(v);
     if (v === "chapter") refreshMe(); // fresh unread counts and approvals
     if (v === "course" || v === "tips" || v === "faq" || v === "home") {
@@ -755,6 +786,50 @@ export default function App() {
     setStage("ready");
   }
 
+  const [savedRep, setSavedRep] = useState(readSavedRep);
+  function keepRep(rep: SavedRep | null) {
+    writeSavedRep(rep);
+    setSavedRep(rep);
+  }
+  useEffect(() => {
+    if (view !== "practice" || onboarding || !scenario) return;
+    if (stage === "ready" || stage === "prep" || stage === "respond" || stage === "followup") {
+      keepRep({ scenario, eventId, savedAt: Date.now() });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [view, stage, scenario, eventId]);
+
+  // Back into an unfinished role-play. It was counted when it was written, so it
+  // doesn't use another free one.
+  function resumeRep() {
+    if (!savedRep) return;
+    track("roleplay_resumed", { event: savedRep.eventId });
+    scoreRunRef.current++;
+    lastGradeRef.current = null;
+    setScenario(savedRep.scenario);
+    setEventId(savedRep.eventId);
+    setResponseText("");
+    setAudioBlob(null);
+    setPresentRemaining(0);
+    setClockRunning(false);
+    setAutoCountdown(null);
+    setFollowupAnswer("");
+    setFollowupAudio(null);
+    setScore(null);
+    setDelivery(null);
+    setUtterances([]);
+    setPriorSnapshot(null);
+    setRetryOf(null);
+    setCurrentSessionId(null);
+    sampler.cancel();
+    setVideoOn(false);
+    setVideoMetrics(null);
+    setError(null);
+    setOnboarding(false);
+    setView("practice");
+    setStage("ready");
+  }
+
   // Restore any stash left by an anonymous completion in a previous page load
   // (e.g. the user left to confirm their email, then came back).
   useEffect(() => {
@@ -828,7 +903,7 @@ export default function App() {
   // by the signed-out cap so a capped visitor hits the sign-up wall here, before
   // the setup screen speculatively prefetches (and pays for) a scenario.
   function enterPractice() {
-    if (!guardRoleplay()) return;
+    if (!confirmLeave() || !guardRoleplay()) return;
     setError(null);
     setOnboarding(false);
     setView("practice");
@@ -1201,6 +1276,7 @@ export default function App() {
       if (scoreRunRef.current !== runId) return; // a restart/retry superseded this grade
       setScore(result);
       setStage("feedback");
+      if (!onboarding) keepRep(null); // graded, nothing left to resume
       track("scored", {
         total_points: result.total_points,
         pct: result.overall_percent,
@@ -1549,6 +1625,10 @@ export default function App() {
               track("feature_intro_dismissed", { view });
             }}
           />
+        )}
+
+        {savedRep && (view === "home" || (view === "practice" && stage === "pick")) && (
+          <ResumeCard scenario={savedRep.scenario} onResume={resumeRep} onDismiss={() => keepRep(null)} />
         )}
 
         {view === "home" && authLoading && LIKELY_SIGNED_IN ? (
@@ -4286,6 +4366,23 @@ function RepHead({ sub, title, clock }: { sub: ReactNode; title: ReactNode; cloc
         <PageHead sub={sub} title={title} />
       </div>
     </>
+  );
+}
+
+function ResumeCard({ scenario, onResume, onDismiss }: { scenario: ScenarioResponse; onResume: () => void; onDismiss: () => void }) {
+  return (
+    <div className="mx-auto mt-5 flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-3 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 dark:border-indigo-900 dark:bg-indigo-950/40">
+      <div className="min-w-0 flex-1">
+        <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+          Continue your {scenario.event || "practice"} role-play
+        </p>
+        <p className="truncate text-[13px] text-slate-600 dark:text-slate-300">{scenario.topic}</p>
+      </div>
+      <button className={BTN_PRIMARY} onClick={onResume}>Continue</button>
+      <button onClick={onDismiss} className="text-sm text-slate-500 underline underline-offset-2 dark:text-slate-400">
+        Dismiss
+      </button>
+    </div>
   );
 }
 

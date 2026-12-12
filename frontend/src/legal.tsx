@@ -31,7 +31,7 @@ const GOVERNING_LAW = "the State of Pennsylvania, USA";
 
 // Shown on both pages. Bump it whenever the substance changes, not for typo
 // fixes, a date that moves for nothing trains people to ignore it.
-const LAST_UPDATED = "December 5, 2026";
+const LAST_UPDATED = "December 12, 2026";
 
 // --- shell ------------------------------------------------------------------
 
@@ -286,7 +286,8 @@ export function PrivacyApp() {
       <Section heading="Storage on your device">
         <p>
           We use your browser's local storage for things that keep the app usable: your theme, whether you have seen the
-          tour, how many free practice runs you have left, and your signed-in session. These are not advertising
+          tour, how many free practice runs you have left, your prep timer choice, a role-play you have not finished
+          (the scenario only, never your answer), and your signed-in session. These are not advertising
           cookies, and we do not use any.
         </p>
       </Section>
