@@ -1798,7 +1798,6 @@ export default function App() {
                 offerQuick={!onboarding}
                 onStart={(seconds) => {
                   track("prep_started", { event: eventId, prep_minutes: Math.round(seconds / 60) });
-                  storeSetting(HAS_PREPPED_KEY, "1");
                   setPrepSeconds(seconds);
                   setStage("prep");
                 }}
@@ -1820,6 +1819,8 @@ export default function App() {
                 onDone={(how) => {
                   track(how === "click" ? "present_now_clicked" : "prep_time_up", { event: eventId });
                   track("presentation_started", { event: eventId });
+                  // Finishing a prep, not starting one, ends the "first role-play".
+                  storeSetting(HAS_PREPPED_KEY, "1");
                   setPresentRemaining(scenario.timing.present_seconds);
                   setClockRunning(false);
                   setAutoCountdown(null);
