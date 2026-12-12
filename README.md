@@ -7,11 +7,11 @@ real timer, respond (typed or spoken), and get honest feedback on **content**
 pauses, from your actual voice). Output is always practice coaching, never a
 judge score.
 
-The app trains the substance DECA judges reward using our **own independent
-evaluation framework** (`backend/app/data/framework.json`), authored from
-public-domain business concepts, not DECA's licensed performance-indicator list.
-See [`backend/app/data/framework-notes.md`](./backend/app/data/framework-notes.md)
-for how the framework was built and why it is independent.
+The app trains the substance DECA judges reward using our **own evaluation
+framework** (`backend/app/data/framework.json`) and our own performance indicators
+(`backend/app/data/pis.json`), all authored in our own wording from public-domain
+business concepts. See [`backend/app/data/framework-notes.md`](./backend/app/data/framework-notes.md)
+for how they are built.
 
 See [`roadmap.txt`](./roadmap.txt) for the full plan and the reasoning behind
 every decision.
@@ -66,12 +66,11 @@ playback).
   `POST /api/score-delivery` (voice), plus `GET /api/framework` (our domains) and
   `GET /api/rubric` (scoring levels). Backed by the Anthropic API and a
   transcription provider (AssemblyAI) for voice.
-- **Guardrails:** role-plays use the official DECA performance indicators (used with
-  DECA's permission; `backend/app/data/pis.json`) in the official sheet format, with
+- **Guardrails:** role-plays are built on our own performance indicators
+  (`backend/app/data/pis.json`, written in our own wording) in a familiar sheet format, with
   original situations; keys stay server-side; per-IP rate limit on the paid endpoints;
   output labelled practice coaching, never an official competition score, and the
-  not-affiliated disclaimer stays. Finance and Personal Financial Literacy have no
-  official list on file yet and keep the framework criteria.
+  not-affiliated disclaimer stays.
 
 ## Run it (two terminals)
 
@@ -88,11 +87,6 @@ cd frontend && npm install && npm run dev
 
 Open the Vite URL and run a full typed loop. Without a key the scenario/scoring
 endpoints return a clear 503; the rest of the UI still works.
-
-> DECA's official sample role-plays and PI lists are used with DECA's permission as
-> style guides and as the indicator source (`backend/scripts/build_pis.py`,
-> `build_samples.py` turn `backend/reference/` into `backend/app/data/`). The raw
-> PDFs stay gitignored; the generated scenarios are original and never copy a sample.
 
 > **Note (this machine):** `npm install` here hits a TLS-inspection cert error
 > (`UNABLE_TO_VERIFY_LEAF_SIGNATURE`). Run it as

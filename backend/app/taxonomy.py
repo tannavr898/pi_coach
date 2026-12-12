@@ -8,8 +8,7 @@ no-focus generation we RANDOMLY SAMPLE one value per dimension and inject them a
 fixed parameters. The model then executes on a given combination rather than
 inventing diversity itself.
 
-The taxonomy is OUR own general-business categorization (see the file's `note`),
-not DECA/MBA Research performance indicators or event blueprints.
+The taxonomy is OUR own general-business categorization (see the file's `note`).
 
 Data shape (scenario_taxonomy.json):
     shared:   { company_size|stakeholder|problem|constraint: [ {id,label}, ... ] }

@@ -9,12 +9,6 @@ __pycache__/
 .env
 .env.local
 
-# Raw DECA source files (PDFs, exams, extracted text). The runtime data derived from
-# them (backend/app/data/pis.json, sample_roleplays.json) IS committed, used with
-# DECA's permission; rebuild it with backend/scripts/build_pis.py and build_samples.py.
-# The raw files stay local because they are large and not needed at runtime.
-backend/reference/
-
 # Node
 node_modules/
 dist/

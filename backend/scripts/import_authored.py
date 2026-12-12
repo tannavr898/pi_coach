@@ -1,4 +1,4 @@
-"""Import hand-authored, official-format quiz questions through the normal validator.
+"""Import hand-authored quiz questions through the normal validator.
 
 Authoring file (JSON list):
   {"term": "Net Pay"            # a study term name (or unique fragment); icdc may add "term2"
@@ -73,7 +73,7 @@ def main(path: str) -> int:
                 opts.append({"text": text, "correct": False, "rationale": why})
             row = {
                 "question": it["q"], "options": opts, "concepts": names, "format": it.get("format", "recognition"),
-                "difficulty_justification": it.get("dj", "Official-exam formula: short stem, short options."),
+                "difficulty_justification": it.get("dj", "Short stem and short options so each choice scans at a glance."),
                 "synthesis_check": it.get("check", ""),
             }
             batches[(dom, topic, it["level"], win)].append(row)

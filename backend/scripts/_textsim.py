@@ -1,11 +1,5 @@
-"""Small text-similarity helpers shared by the build scripts. Stdlib only.
-
-Lives on its own so that gen_terms.py can dedupe its own output WITHOUT importing
-check_independence.py, the module that reads DECA's PI list. Terms are authored
-blind and audited afterwards (see both scripts' docstrings); keeping the authoring
-path structurally unable to reach the reference file is how that invariant is kept
-honest rather than merely intended.
-"""
+"""Small text-similarity helpers shared by the build scripts (near-duplicate checks).
+Stdlib only."""
 
 from __future__ import annotations
 

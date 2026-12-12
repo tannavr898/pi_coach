@@ -4032,7 +4032,7 @@ function FeedbackExplainerSection() {
     <section ref={showcaseRef}>
       <SectionHeading
         title="A weighted rubric modeled on how judges score"
-        blurb="Most tools hand you a vibe. PI Coach splits your score into the four things that decide a role-play: indicators, your solution, career competencies and presentation. It is modeled on DECA's four-tier sheets, not an official score, and it shows its work on each. Tap a band to see the feedback it produces."
+        blurb="Most tools hand you a vibe. PI Coach splits your score into the four things that decide a role-play: indicators, your solution, career competencies and presentation. It is modeled on the four-part role-play sheet, not an official score, and it shows its work on each. Tap a band to see the feedback it produces."
       />
 
       {/* The weighting IS the story, so the control shows the proportion: one bar
@@ -6006,10 +6006,10 @@ function Segmented<T extends string>(props: { value: T; onChange: (v: T) => void
 function CoverSheet({ scenario, embedded }: { scenario: ScenarioResponse; embedded?: boolean }) {
   const s = scenario;
   const learn = s.mode === "learn";
-  const official = !!s.official;
+  const piBased = !!s.pi_based;
   const body = (
     <div className="space-y-4">
-      {official && (
+      {piBased && (
         <div className="font-mono text-[10px] uppercase tracking-wider text-slate-500 dark:text-slate-400">
           {s.cluster}{s.instructional_area ? ` · ${s.instructional_area}` : ""}
         </div>
@@ -6022,31 +6022,31 @@ function CoverSheet({ scenario, embedded }: { scenario: ScenarioResponse; embedd
           ))}
         </ul>
       </div>
-      {official && (s.solution?.length ?? 0) > 0 && (
+      {piBased && (s.solution?.length ?? 0) > 0 && (
         <SheetList title="Solution" items={s.solution!} />
       )}
-      {official && (s.competencies?.length ?? 0) > 0 && (
+      {piBased && (s.competencies?.length ?? 0) > 0 && (
         <SheetList title="Career competencies" items={s.competencies!} />
       )}
       <div>
         <div className="flex items-baseline justify-between gap-2">
           <h3 className="font-display text-sm font-semibold text-slate-800 dark:text-slate-100">
-            {official ? "Performance indicators" : "What you're evaluated on"} ({s.criteria.length})
+            {piBased ? "Performance indicators" : "What you're evaluated on"} ({s.criteria.length})
           </h3>
           <span className="font-mono text-[10px] uppercase tracking-wider text-indigo-500">
             {learn ? "Learn mode" : "Competition mode"}
           </span>
         </div>
         <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-          {official
-            ? "The official DECA performance indicators this role-play is graded on, exactly as they appear on a real event sheet."
+          {piBased
+            ? "The performance indicators this role-play is graded on. Work each one into your answer."
             : learn
               ? "The business skills this role-play assesses, with what a strong answer looks like, so you can aim for it."
               : "The business skills this role-play assesses, by name, just like a real role-play sheet. You supply the substance."}
         </p>
         <ul className="mt-3 border-t border-slate-200 dark:border-slate-800">
           {s.criteria.map((c, i) => (
-            <CriterionBrief key={c.id} c={c} learn={learn && !official} index={official ? i + 1 : undefined} />
+            <CriterionBrief key={c.id} c={c} learn={learn && !piBased} index={piBased ? i + 1 : undefined} />
           ))}
         </ul>
       </div>
@@ -6055,7 +6055,7 @@ function CoverSheet({ scenario, embedded }: { scenario: ScenarioResponse; embedd
   return embedded ? body : <Card>{body}</Card>;
 }
 
-// A titled list of official sheet items (the Solution elements, the Career Competencies).
+// A titled list of sheet items (the Solution elements, the Career Competencies).
 function SheetList({ title, items }: { title: string; items: { name: string; text: string }[] }) {
   return (
     <div>
@@ -6131,7 +6131,7 @@ function RubricNote({ scenario }: { scenario: ScenarioResponse }) {
     <p className="max-w-[78ch] text-[13px] leading-relaxed text-slate-500 dark:text-slate-400">
       You'll be graded on {scenario.criteria.length} business skills for this role-play, each scored
       Novice → Exemplary with specific feedback and the exact phrases that earned credit. Practice coaching
-      against the official performance indicators.
+      against the performance indicators.
     </p>
   );
 }
@@ -6139,7 +6139,7 @@ function RubricNote({ scenario }: { scenario: ScenarioResponse }) {
 function HonestyNote() {
   return (
     <p className="max-w-xs text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-      Original practice scenarios built on official performance indicators. Not affiliated with DECA Inc.
+      Original practice scenarios built on performance indicators. Not affiliated with DECA Inc.
     </p>
   );
 }
@@ -6378,8 +6378,8 @@ function FAQPage({ onStart }: { onStart: () => void }) {
             </li>
           </ul>
           <p>
-            Role-plays use the real DECA performance indicators for your event, and the study cards are built on our own
-            framework of business fundamentals, so you practice the real event and learn the concepts behind it.
+            Role-plays are built around the performance indicators for your event, and the study cards are built on our own
+            framework of business fundamentals, so you practice the skills the event tests and learn the concepts behind them.
           </p>
         </FAQItem>
       </FAQGroup>

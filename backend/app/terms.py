@@ -15,9 +15,8 @@ Ids: the 282 terms that predate the split keep their `FW-*` id, so saved ★ fla
 dashboard deep links, and Blitz all keep resolving. Study-only terms are `T-*`.
 Ids are opaque, nothing derives meaning from the prefix; use `criterion_id`.
 
-Grading never reads this file. Nothing here reads DECA's PI list; terms stand on
-public-domain business concepts in our own wording, structure, and id scheme,
-see data/framework-notes.md.
+Grading never reads this file. Terms stand on public-domain business concepts in
+our own wording, structure, and id scheme, see data/framework-notes.md.
 """
 
 from __future__ import annotations

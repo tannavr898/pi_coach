@@ -11,6 +11,3 @@
 # Secrets — keys are injected as runtime env vars, never copied in.
 backend/.env
 backend/.env.*
-
-# Raw DECA source files (PDFs, exams). Runtime data is built into backend/app/data.
-backend/reference

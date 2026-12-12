@@ -163,17 +163,17 @@ class Sampling(BaseModel):
 
 
 class Bullet(BaseModel):
-    """One official-sheet line: a named item and its wording (a Solution element or a
+    """One role-play sheet line: a named item and its wording (a Solution element or a
     Career Competency)."""
     name: str
     text: str
 
 
 class ScenarioResponse(BaseModel):
-    # True when this role-play was built on the event's real DECA performance
-    # indicators and carries the official sheet sections below. False for events with
-    # no official list on file, which keep the framework criteria.
-    official: bool = False
+    # True when this role-play was built on the event's performance indicators and
+    # carries the sheet sections below. False for events with no indicator list,
+    # which keep the framework criteria.
+    pi_based: bool = False
     cluster: str = ""
     instructional_area: str = ""
     solution: list[Bullet] = []
