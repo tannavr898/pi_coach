@@ -177,6 +177,32 @@ function recordSeenScenario(id: string | null | undefined) {
   }
 }
 
+// Prep length. A first role-play starts on the short practice timer, after that
+// the full one. Only a choice the student made themselves is remembered.
+type PrepChoice = "quick" | "full";
+const QUICK_PREP_SECONDS = 180;
+const PREP_CHOICE_KEY = "pic-prep-choice";
+const HAS_PREPPED_KEY = "pic-has-prepped";
+
+function defaultPrepChoice(): PrepChoice {
+  try {
+    const picked = localStorage.getItem(PREP_CHOICE_KEY);
+    if (picked === "quick" || picked === "full") return picked;
+    // The scenario on screen is already in the seen list, so one entry is a first rep.
+    return localStorage.getItem(HAS_PREPPED_KEY) || seenScenarios().length > 1 ? "full" : "quick";
+  } catch {
+    return "quick";
+  }
+}
+
+function storeSetting(key: string, value: string): void {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    /* private mode */
+  }
+}
+
 // A shared Gauntlet card links back as `/?s=<scenario_id>`. Read once at startup;
 // consuming it strips the param so a refresh doesn't silently restart the run.
 function readChallengeId(): string | null {
@@ -259,6 +285,7 @@ export default function App() {
   // begins, and pauses between screens. `autoCountdown` is the 5-second nudge that
   // auto-starts it if they idle too long.
   const [presentRemaining, setPresentRemaining] = useState(0);
+  const [prepSeconds, setPrepSeconds] = useState(0);
   const [clockRunning, setClockRunning] = useState(false);
   const [autoCountdown, setAutoCountdown] = useState<number | null>(null);
   const [followupMode, setFollowupMode] = useState<ResponseMode>("type");
@@ -1677,8 +1704,12 @@ export default function App() {
             {stage === "ready" && scenario && (
               <ReadyScreen
                 scenario={scenario}
-                onStart={() => {
-                  track("prep_started", { event: eventId });
+                // The 2-minute rep has its own short timing, so it offers no choice.
+                offerQuick={!onboarding}
+                onStart={(seconds) => {
+                  track("prep_started", { event: eventId, prep_minutes: Math.round(seconds / 60) });
+                  storeSetting(HAS_PREPPED_KEY, "1");
+                  setPrepSeconds(seconds);
                   setStage("prep");
                 }}
               />
@@ -1695,6 +1726,7 @@ export default function App() {
             {stage === "prep" && scenario && (
               <PrepScreen
                 scenario={scenario}
+                seconds={prepSeconds || scenario.timing.prep_seconds}
                 onDone={(how) => {
                   track(how === "click" ? "present_now_clicked" : "prep_time_up", { event: eventId });
                   track("presentation_started", { event: eventId });
@@ -1959,7 +1991,7 @@ function DemoPreview() {
           <FeedbackScreen scenario={d.scenario} score={d.score} response={d.response} followupAnswer={d.followup} delivery={d.delivery}
             utterances={[]} audioBlob={null} onRestart={noop} onTryAgain={noop} priorSnapshot={before} />
         )}
-        {cfg.screen === "scenario" && <ReadyScreen scenario={d.scenario} onStart={noop} />}
+        {cfg.screen === "scenario" && <ReadyScreen scenario={d.scenario} offerQuick={false} onStart={noop} />}
         {cfg.screen === "onboarding" && <PreSessionScreen canRecord={CAN_RECORD} onStart={noop} onSkip={noop} />}
         {cfg.screen === "flashcards" && (
           <div className="p-6">
@@ -2525,7 +2557,7 @@ function ProductTour(props: {
       act: "The rep",
       caption:
         "Every role-play starts here: a real business situation, and the exact skills you'll be judged on. Read it twice: the actual ask is usually one sentence.",
-      render: demoStage(<ReadyScreen scenario={DEMO_SCENARIO} onStart={noop} />),
+      render: demoStage(<ReadyScreen scenario={DEMO_SCENARIO} offerQuick={false} onStart={noop} />),
     },
     {
       id: "respond",
@@ -4257,9 +4289,13 @@ function RepHead({ sub, title, clock }: { sub: ReactNode; title: ReactNode; cloc
   );
 }
 
-function ReadyScreen(props: { scenario: ScenarioResponse; onStart: () => void }) {
+function ReadyScreen(props: { scenario: ScenarioResponse; offerQuick: boolean; onStart: (prepSeconds: number) => void }) {
   const s = props.scenario;
-  const prepMin = Math.round(s.timing.prep_seconds / 60);
+  const [choice, setChoice] = useState<PrepChoice>(defaultPrepChoice);
+  const quick = props.offerQuick && choice === "quick";
+  const prepSeconds = quick ? QUICK_PREP_SECONDS : s.timing.prep_seconds;
+  const fullMin = Math.round(s.timing.prep_seconds / 60);
+  const prepMin = Math.round(prepSeconds / 60);
   const presentMin = Math.round(s.timing.present_seconds / 60);
   const targetMin = Math.round(s.timing.target_seconds / 60);
   const n = s.followup_questions.length;
@@ -4271,11 +4307,31 @@ function ReadyScreen(props: { scenario: ScenarioResponse; onStart: () => void })
         title={s.topic}
         blurb="Your scenario is written. Take a breath: the prep clock only starts when you press the button."
       >
-        <button className={BTN_PRIMARY} onClick={props.onStart}>
-          Start prep ({fmt(s.timing.prep_seconds)})
+        <button className={BTN_PRIMARY} onClick={() => props.onStart(prepSeconds)}>
+          Start prep ({fmt(prepSeconds)})
         </button>
       </PageHead>
       <div className="pic-bleed">
+        {props.offerQuick && (
+          <FormRow label="Prep timer">
+            <Segmented
+              value={choice}
+              onChange={(v) => {
+                setChoice(v as PrepChoice);
+                storeSetting(PREP_CHOICE_KEY, v);
+              }}
+              options={[
+                { value: "quick", label: "Quick practice, 3 min" },
+                { value: "full", label: `Full competition timer, ${fullMin} min` },
+              ]}
+            />
+            <p className="mt-2 text-[13px] text-slate-500 dark:text-slate-400">
+              {quick
+                ? `A short prep for practice. At competition you get ${fullMin} minutes.`
+                : "The same prep time you get at competition."}
+            </p>
+          </FormRow>
+        )}
         <FormRow label="Have ready">Pen and paper, or open notes. You'll outline your plan during prep.</FormRow>
         <FormRow label="Timing">
           <strong className="font-semibold">{prepMin} minutes</strong> to read and plan, then{" "}
@@ -4290,7 +4346,7 @@ function ReadyScreen(props: { scenario: ScenarioResponse; onStart: () => void })
         </FormRow>
         {s.team && (
           <FormRow label="Team event">
-            You get more time: {prepMin} minutes to prep and {presentMin} to present. If you record, we'll pick up both
+            You get more time: {fullMin} minutes to prep and {presentMin} to present. If you record, we'll pick up both
             partners' voices and show how the talking was split.
           </FormRow>
         )}
@@ -4308,8 +4364,8 @@ function ReadyScreen(props: { scenario: ScenarioResponse; onStart: () => void })
   );
 }
 
-function PrepScreen(props: { scenario: ScenarioResponse; onDone: (how: "click" | "time_up") => void }) {
-  const prep = props.scenario.timing.prep_seconds;
+function PrepScreen(props: { scenario: ScenarioResponse; seconds: number; onDone: (how: "click" | "time_up") => void }) {
+  const prep = props.seconds;
   const left = useCountdown(prep, true, () => props.onDone("time_up"));
   return (
     <div>
