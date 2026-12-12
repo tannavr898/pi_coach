@@ -58,7 +58,7 @@ from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, Header, HTTPE
 from fastapi.middleware.gzip import GZipMiddleware
 from starlette.concurrency import run_in_threadpool
 
-from . import admin_metrics, admin_samples, blitz, chapters, config, courses, db, delivery, diagnostic, email_routes, events, framework, interpret, llm, notify, pis, plan, progress, prompts, quiz, rubric, samples, scenario_bank, scenario_cache, seo, stats, study, taxonomy, terms, transcription, usage, video
+from . import admin_metrics, admin_samples, blitz, chapters, config, courses, db, delivery, diagnostic, email_routes, events, examples, framework, interpret, llm, notify, pis, plan, progress, prompts, quiz, rubric, scenario_bank, scenario_cache, seo, stats, study, taxonomy, terms, transcription, usage, video
 from .auth import current_user, optional_user, require_admin
 from pydantic import BaseModel
 from .ratelimit import daily_cap, daily_cap_completion, rate_limit, rate_limit_completion
@@ -290,20 +290,20 @@ def _criterion_view(c: dict, mode: Mode) -> Criterion:
     return Criterion(id=c["id"], domain=c["domain"], topic=c["topic"], name=c["name"])
 
 
-def _official_procedures(event: dict) -> list[str]:
-    """Participant instructions in the wording pattern of the official 2026 sheets,
-    with this event's real prep and presentation times."""
+def _procedures_for(event: dict) -> list[str]:
+    """Participant instructions for a role-play sheet, with this event's prep and
+    presentation times."""
     t = events.timing_for(event)
     prep, present = t["prep_seconds"] // 60, t["present_seconds"] // 60
     return [
-        "This event is presented to you through your review of the Solution, Career Competencies, "
-        "Performance Indicators and Event Situation.",
-        f"You have up to {prep} minutes to review this information and prepare your presentation. "
-        "You may make notes to use during your presentation.",
-        f"You will have up to {present} minutes to present to the judge(s).",
-        "You will be evaluated on your solution to the event situation, how you incorporate the "
-        "performance indicators of this event and how you demonstrate the career competencies.",
-        "Turn in all your notes and event materials when you have completed the event.",
+        "Read the Event Situation, the Performance Indicators, and the Solution and Career "
+        "Competencies notes below. Together they tell you what the judge needs from you.",
+        f"You get up to {prep} minutes to study the sheet and plan your presentation. "
+        "Jot down any notes you want to use while you present.",
+        f"You then have up to {present} minutes to present to the judge.",
+        "You will be scored on how well your solution fits the situation, how fully you work in "
+        "the performance indicators, and how you show the career competencies.",
+        "Hand in your notes and the event sheet when you finish.",
     ]
 
 
@@ -328,11 +328,11 @@ def _from_bank(banked: dict, event: dict, level: str, mode: Mode, topic: str = "
         level=level,
         mode=mode,
         criteria=[_criterion_view(c, mode) for c in criteria],
-        procedures=_official_procedures(event),
+        procedures=_procedures_for(event),
         situation=banked["situation"],
         hook=banked.get("hook", ""),
         followup_questions=banked["followup_questions"],
-        official=True,
+        pi_based=True,
         cluster=event["cluster"],
         instructional_area=banked.get("area", "") or _main_area(criteria),
         solution=[Bullet(**b) for b in pis.SOLUTION],
@@ -385,20 +385,20 @@ async def scenario(
         interp["topic"] = sampled["dims"]["subtopic"]["label"]
         interp["industry"] = sampled["dims"]["business_type"]["label"]
 
-    # Events with an official PI list generate against the real indicators; the rest
-    # (Finance, Personal Financial Literacy) keep the framework criteria.
-    official = pis.has_pis(event)
+    # Events with a PI list generate against those indicators; any others keep the
+    # framework criteria.
+    pi_based = pis.has_pis(event)
 
     # 1a) The hand-written bank comes first: free, instant, and accurate. Only when the
     # student typed no focus (a focus asks for something specific the bank can't know),
     # and only while there is something they haven't seen for this event and level.
-    if official and not req.request.strip():
+    if pi_based and not req.request.strip():
         banked = scenario_bank.pick(event["id"], req.level, req.seen)
         if banked is not None:
             log.info("SCENARIO bank id=%s", banked["id"])
             return _from_bank(banked, event, req.level, req.mode, interp["topic"])
 
-    if official:
+    if pi_based:
         pool = pis.candidate_pool(
             event, req.level, f'{interp["topic"]} {interp["industry"]} {req.request}'
         )
@@ -414,10 +414,10 @@ async def scenario(
     # answering a restaurant question with a gym scenario is a regression no cost
     # saving justifies. With no focus, anything under the key is a correct answer.
     focused = bool(req.request.strip())
-    # Official role-plays get their own key space so framework-era cached scenarios
-    # (criteria FW-xxx) are never served in place of one built on real PIs.
+    # PI-based role-plays get their own key space so framework-era cached scenarios
+    # (criteria FW-xxx) are never served in place of one built on PIs.
     cache_key = scenario_cache.build_key(
-        req.level, ["official-pi-v1"] if official else interp["domain_ids"], req.event
+        req.level, ["pi-v1"] if pi_based else interp["domain_ids"], req.event
     )
     context = scenario_cache.normalize_context(interp["industry"])
     uid = user["id"] if user else None
@@ -452,10 +452,10 @@ async def scenario(
     log.info("SCENARIO cache=miss key=%s focused=%s", cache_key, focused)
 
     # 2) Generate: the model selects the criteria from the pool AND writes the scenario.
-    if official:
+    if pi_based:
         system, user = prompts.build_pi_scenario_prompt(
             interp["topic"], interp["industry"], req.level, pool, event,
-            samples.pick(event, 1), samples.words_for(event, req.level),
+            examples.pick(event, 1), examples.words_for(event, req.level),
             params=sampled["labels"] if sampled else None,
         )
     else:
@@ -466,7 +466,7 @@ async def scenario(
     try:
         data = await run_in_threadpool(
             llm.complete_json, system, user, model=config.SCENARIO_MODEL,
-            max_tokens=3600 if official else 2400,
+            max_tokens=3600 if pi_based else 2400,
         )
     except llm.LLMNotConfigured as e:
         raise HTTPException(status_code=503, detail=str(e))
@@ -493,7 +493,7 @@ async def scenario(
 
     # The criteria selected here are the EXACT criteria scoring will grade against.
     criteria = interpret.resolve_selection(
-        [str(i) for i in data.get("pi_ids" if official else "criteria_ids", [])],
+        [str(i) for i in data.get("pi_ids" if pi_based else "criteria_ids", [])],
         pool, events.pi_count_for(event),
     )
     if not criteria:
@@ -514,16 +514,16 @@ async def scenario(
         level=req.level,
         mode=req.mode,
         criteria=[_criterion_view(c, req.mode) for c in criteria],
-        procedures=_official_procedures(event) if official else PROCEDURES,
+        procedures=_procedures_for(event) if pi_based else PROCEDURES,
         situation=situation,
         hook=hook,
         followup_questions=followups,
-        official=official,
-        cluster=event["cluster"] if official else "",
-        instructional_area=_main_area(criteria) if official else "",
-        solution=[Bullet(**b) for b in pis.SOLUTION] if official else [],
-        competencies=[Bullet(**b) for b in pis.CAREER_COMPETENCIES] if official else [],
-        judge_role=str(data.get("judge_role", "")).strip()[:120] if official else "",
+        pi_based=pi_based,
+        cluster=event["cluster"] if pi_based else "",
+        instructional_area=_main_area(criteria) if pi_based else "",
+        solution=[Bullet(**b) for b in pis.SOLUTION] if pi_based else [],
+        competencies=[Bullet(**b) for b in pis.CAREER_COMPETENCIES] if pi_based else [],
+        judge_role=str(data.get("judge_role", "")).strip()[:120] if pi_based else "",
         sampling=Sampling(signature=sampled["signature"], labels=sampled["labels"]) if sampled else None,
     )
 

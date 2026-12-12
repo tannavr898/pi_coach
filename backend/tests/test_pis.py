@@ -1,4 +1,4 @@
-"""Official DECA performance indicators: data integrity, generation and Blitz fit."""
+"""Performance indicators: data integrity, generation and Blitz fit."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ from collections import defaultdict
 
 from fastapi.testclient import TestClient
 
-from app import blitz, events, framework, llm, pis, samples
+from app import blitz, events, examples, framework, llm, pis
 from app.main import app
 
 client = TestClient(app)
@@ -22,7 +22,7 @@ def test_every_event_with_a_list_has_enough_indicators():
             assert len(pool) >= 20, (ev["id"], level, len(pool))
 
 
-def test_finance_events_use_official_pis():
+def test_finance_events_have_indicator_lists():
     for eid in ("accounting-applications", "business-finance", "financial-services-team", "personal-financial-literacy"):
         ev = events.get_event(eid)
         assert pis.has_pis(ev), eid
@@ -33,16 +33,16 @@ def test_pi_ids_resolve_like_criteria():
     sample = pis.eligible(events.get_event("principles-marketing"), "district")[0]
     got = framework.get_criteria([sample["id"], "FW-001", "nope"])
     assert [c["id"] for c in got] == [sample["id"], "FW-001"]
-    assert got[0]["name"] == sample["text"]  # official wording is the criterion name
+    assert got[0]["name"] == sample["text"]  # the indicator text is the criterion name
 
 
-def test_official_scenario_uses_real_pis(monkeypatch):
+def test_generated_scenario_uses_pi_pool(monkeypatch):
     ev = events.get_event("human-resources-management")
     pool = pis.candidate_pool(ev, "district", "ethics")
     ids = [c["id"] for c in pool[:5]]
 
     def fake(system, user, **kw):
-        assert "OFFICIAL SAMPLE" in user and "CANDIDATE PERFORMANCE INDICATORS" in user
+        assert "EXAMPLE (" in user and "CANDIDATE PERFORMANCE INDICATORS" in user
         return json.dumps({
             "pi_ids": ids,
             "situation": "You are to assume the role of HR director at ACME.\n\nBackground.\n\nThe plan should include:\n- one\n- two",
@@ -58,7 +58,7 @@ def test_official_scenario_uses_real_pis(monkeypatch):
     r = client.post("/api/scenario", json={"event": "human-resources-management", "level": "district", "mode": "competition", "seen": seen})
     assert r.status_code == 200, r.text
     d = r.json()
-    assert d["official"] is True
+    assert d["pi_based"] is True
     assert len(d["criteria"]) == 5
     assert all(c["id"] in pis._index() for c in d["criteria"])
     assert [b["name"] for b in d["solution"]] == ["Unique", "Practical", "Effective"]
@@ -67,16 +67,17 @@ def test_official_scenario_uses_real_pis(monkeypatch):
     assert d["instructional_area"]
 
 
-def test_samples_are_well_formed_and_calibrate_length():
-    allsamples = samples._all()
-    series = [s for s in allsamples if s["format"] == "series"]
-    assert len(series) >= 10
-    for s in series:
-        assert len(s["pis"]) == 5 and len(s["judge_questions"]) == 3, s["id"]
-    # the length guidance matches what DECA actually publishes
+def test_examples_come_from_our_bank_and_calibrate_length():
     ev = events.get_event("human-resources-management")
-    lo, hi = (int(x) for x in samples.words_for(ev, "district").split(" ")[0].split("-"))
-    avg = sum(s["situation_words"] for s in series) / len(series)
+    ex = examples.pick(ev, 2)
+    assert len(ex) == 2
+    for e in ex:
+        assert e["pis"] and e["situation"] and e["judge_questions"]
+    lo, hi = (int(x) for x in examples.words_for(ev, "district").split(" ")[0].split("-"))
+    from app import scenario_bank
+
+    series = [s for s in scenario_bank._all() if s["event"] == "human-resources-management" and s["level"] == "district"]
+    avg = sum(s["words"] for s in series) / len(series)
     assert lo - 60 <= avg <= hi + 60
 
 
@@ -109,7 +110,7 @@ def test_blitz_endpoint_returns_tags():
 
 def test_scenario_bank_is_valid():
     """Every hand-written bank scenario resolves to real PIs in its event's pool, has the
-    official shape, and is served first by the endpoint without any model call."""
+    the sheet shape, and is served first by the endpoint without any model call."""
     from app import scenario_bank
 
     rows = scenario_bank._all()
@@ -142,7 +143,7 @@ def test_endpoint_serves_the_bank_without_the_model(monkeypatch):
         r = client.post("/api/scenario", json={"event": "principles-marketing", "level": "district", "mode": "competition", "seen": seen})
         assert r.status_code == 200, r.text
         d = r.json()
-        assert d["official"] and d["scenario_id"].startswith("bank:")
+        assert d["pi_based"] and d["scenario_id"].startswith("bank:")
         assert len(d["criteria"]) == 4 and len(d["followup_questions"]) == 2
         seen.append(d["scenario_id"])
         got.append(d["scenario_id"])
@@ -154,7 +155,7 @@ def test_endpoint_serves_the_bank_without_the_model(monkeypatch):
 
 def _fake_score(ids):
     def fake(system, user, **kw):
-        # the grader must be shown the official PI wording, not a framework criterion
+        # the grader must be shown the PI wording, not a framework criterion
         assert pis.get_pis(ids[:1])[0]["name"] in user
         return json.dumps({
             "performance_indicators": [
@@ -178,7 +179,7 @@ def _fake_score(ids):
     return fake
 
 
-def test_full_loop_on_official_pis(monkeypatch):
+def test_full_loop_on_pi_events(monkeypatch):
     """Bank scenario -> score against the same real PIs -> a complete feedback payload.
     One principles event, one series event, one team event, one Finance event."""
     from app import scenario_bank
@@ -219,7 +220,7 @@ def test_every_event_still_produces_a_scenario(monkeypatch):
         assert r.status_code == 200, (ev["id"], r.text)
         d = r.json()
         assert len(d["criteria"]) == events.pi_count_for(ev), ev["id"]
-        assert d["official"] is True, ev["id"]
+        assert d["pi_based"] is True, ev["id"]
 
 
 def test_every_event_has_a_full_scenario_bank():

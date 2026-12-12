@@ -1,13 +1,12 @@
-"""Official DECA performance indicators (PIs), used with DECA's permission.
+"""Performance indicators (PIs): the skills a role-play is graded on.
 
-Loads pis.json (built offline by scripts/build_pis.py from the official list) and
-exposes pure, deterministic lookups. A PI is shaped like a framework criterion so
-the existing scoring, caching and feedback code handles it unchanged: the PI's
-official wording is `name`, its instructional area is `domain`, and its
-performance element is `topic`.
+Loads pis.json (our own wording, one indicator per skill) and exposes pure,
+deterministic lookups. A PI is shaped like a framework criterion so the existing
+scoring, caching and feedback code handles it unchanged: the indicator text is
+`name`, its instructional area is `domain`, and its performance element is `topic`.
 
-Events with no official PI list on file (Finance, Personal Financial Literacy)
-return no pool here and keep the framework path in main.py.
+An event with no indicator list returns no pool here and keeps the framework path
+in main.py.
 """
 
 from __future__ import annotations
@@ -35,17 +34,16 @@ _LEVELS = {
     ("team", "icdc"): {"SP", "MN"},
 }
 
-# The official "Solution" and "Career Competencies" sections printed on every
-# 2026 role-play sheet (verbatim wording).
+# The "Solution" and "Career Competencies" sections shown on every role-play sheet.
 SOLUTION = [
-    {"name": "Unique", "text": "Demonstrate original thinking, fresh perspectives and an insightful approach."},
-    {"name": "Practical", "text": "Develop an actionable/viable solution in a real-world context."},
-    {"name": "Effective", "text": "Develop a solution that achieves relevant outcomes."},
+    {"name": "Unique", "text": "Bring a fresh angle and an insight the judge would not expect."},
+    {"name": "Practical", "text": "Offer a plan that could really be carried out in this business."},
+    {"name": "Effective", "text": "Offer a plan that is likely to deliver the results the judge wants."},
 ]
 CAREER_COMPETENCIES = [
-    {"name": "Critical Thinking", "text": "Think critically to understand and solve problems."},
-    {"name": "Communication", "text": "Communicate clearly, effectively and with reason."},
-    {"name": "Decision Making", "text": "Consider the impacts of decisions."},
+    {"name": "Critical Thinking", "text": "Weigh the facts to understand the problem and work out how to solve it."},
+    {"name": "Communication", "text": "Explain your ideas clearly and back them with reasons."},
+    {"name": "Decision Making", "text": "Think through what each choice would lead to before you recommend it."},
 ]
 
 _STRONG = (
@@ -86,7 +84,7 @@ def _as_criterion(p: dict) -> dict:
         "strong_looks_like": _STRONG,
         "weak_looks_like": _WEAK,
         "coaches": "",
-        "official": True,
+        "pi_based": True,
     }
 
 
@@ -101,7 +99,7 @@ def get_pis(ids: list[str]) -> list[dict]:
 
 
 def has_pis(event: dict | None) -> bool:
-    """True when we hold an official PI list for this event."""
+    """True when we hold a PI list for this event."""
     return bool(event) and event.get("id") in _doc()["event_tags"]
 
 
@@ -126,8 +124,8 @@ def candidate_pool(event: dict, level: str, query: str, size: int = 60) -> list[
 
     The strongest lexical matches to the topic/focus come first so the model can
     build a coherent set; a random slice of everything else keeps variety and stops
-    the same indicators dominating. Official role-plays draw their indicators from
-    one instructional area, so the pool is also biased toward the best-matching one.
+    the same indicators dominating. A role-play draws its indicators from one
+    instructional area, so the pool is also biased toward the best-matching one.
     """
     pool = eligible(event, level)
     if not pool:

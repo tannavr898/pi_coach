@@ -1,10 +1,10 @@
 """The independent evaluation framework, the single source of truth for the
 criteria the app generates against and grades on.
 
-This replaces the old official-PI data layer. It loads framework.json (our own
-authored criteria, see backend/app/data/framework-notes.md) and exposes thin,
-deterministic lookups. Nothing here reads DECA's PI list; the framework stands on
-public-domain business concepts in our own wording, structure, and id scheme.
+It loads framework.json (our own authored criteria, see
+backend/app/data/framework-notes.md) and exposes thin, deterministic lookups. The
+framework stands on public-domain business concepts in our own wording, structure,
+and id scheme.
 """
 
 from __future__ import annotations
@@ -52,7 +52,7 @@ def get_criteria(ids: list[str]) -> list[dict]:
     """Resolve criterion ids against the framework, preserving order and
     skipping unknowns. This is the authoritative text, never trust the client
     (or the model) for criterion wording; always re-pin from here."""
-    from . import pis  # official PI ids resolve here too, so scoring/caching need no branch
+    from . import pis  # PI ids resolve here too, so scoring/caching need no branch
 
     idx = _index()
     out: list[dict] = []

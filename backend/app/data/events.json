@@ -1,6 +1,6 @@
 {
   "version": "1.0-independent",
-  "note": "Our own catalog of the role-play events students practice for, mapped to OUR framework domains (framework.json). The mapping is the obvious business-discipline mapping any educator would make (a marketing event exercises the Marketing domain). It is NOT DECA's licensed event-to-performance-indicator blueprint, contains no PI text or codes, and drives only which of our domains feed scenario generation. Focus suggestions are original prompts written by us.",
+  "note": "Our own catalog of the role-play events students practice for, mapped to OUR framework domains (framework.json). The mapping is the obvious business-discipline mapping any educator would make (a marketing event exercises the Marketing domain) and drives only which of our domains feed scenario generation. Focus suggestions are original prompts written by us.",
   "clusters": [
     "Marketing",
     "Finance",

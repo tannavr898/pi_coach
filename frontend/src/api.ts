@@ -79,9 +79,9 @@ export type Timing = {
 export type SheetItem = { name: string; text: string };
 
 export type ScenarioResponse = {
-  // True when built on the event's real DECA performance indicators; the fields
-  // below then carry the official sheet sections.
-  official?: boolean;
+  // True when built on the event's performance indicators; the fields
+  // below then carry the sheet sections.
+  pi_based?: boolean;
   cluster?: string;
   instructional_area?: string;
   solution?: SheetItem[];
