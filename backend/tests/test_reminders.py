@@ -168,7 +168,7 @@ def test_broadcasts_reach_only_people_who_opted_in():
 def test_typed_text_is_escaped():
     out = decide(snap(chapter={"posts": [post(title="<script>x</script>", due_hours=5)], "messages": []}))
     message = emails.render_reminder(out, "<b>Sam</b>", "tok")
-    assert "/email-preferences?t=tok" in message["text"]
+    assert "/account" in message["text"]
     assert "html" not in message
 
 
@@ -291,3 +291,32 @@ def test_dry_run_sends_and_writes_nothing(monkeypatch):
 def test_off_does_nothing(monkeypatch):
     monkeypatch.setattr(config, "EMAIL_MODE", "off")
     assert asyncio.run(email_jobs.run(NOW)) == {"mode": "off"}
+
+
+def test_results_count_returns_within_three_days(monkeypatch):
+    now = datetime(2026, 12, 10, 12, tzinfo=timezone.utc)
+
+    def at(days_ago):
+        return (now - timedelta(days=days_ago)).isoformat()
+
+    log = [
+        {"user_id": "a", "kind": "study", "status": "sent", "created_at": at(5)},
+        {"user_id": "b", "kind": "study", "status": "sent", "created_at": at(5)},
+        {"user_id": "c", "kind": "study", "status": "sent", "created_at": at(1)},
+        {"user_id": "d", "kind": "study", "status": "failed", "created_at": at(5)},
+    ]
+    tables = {"sessions": [{"user_id": "a", "created_at": at(4)}, {"user_id": "b", "created_at": at(1)},
+                           {"user_id": "c", "created_at": at(0.5)}]}
+
+    async def fake_log(_since):
+        return log
+
+    async def fake_rows(table, ids, select, **kw):
+        return tables.get(table, [])
+
+    monkeypatch.setattr(db, "email_log_since", fake_log)
+    monkeypatch.setattr(db, "rows_for_users", fake_rows)
+    out = asyncio.run(email_jobs.results(now))
+    study = out["kinds"][0]
+    # a came back inside 3 days; b came back too late; c's email is too new to count.
+    assert (study["sent"], study["failed"], study["matured"], study["returned"]) == (3, 1, 2, 1)

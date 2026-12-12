@@ -251,6 +251,16 @@ async def admin_status() -> dict:
     }
 
 
+@router.get("/api/admin/email/results", dependencies=_ADMIN)
+async def admin_results() -> dict:
+    """Emails sent by type over the last 30 days, and how many people came back within 3 days."""
+    _require_accounts()
+    try:
+        return await email_jobs.results(datetime.now(timezone.utc))
+    except httpx.HTTPError as exc:
+        raise _db_error("load email results", exc) from exc
+
+
 @router.get("/api/admin/email/audience", dependencies=_ADMIN)
 async def admin_audience(audience: Audience = "all") -> dict:
     _require_accounts()

@@ -16,8 +16,8 @@ Each question carries `term_ids`, which is the join to everything else: it is ho
 deck quiz gets deck questions, how a weak-terms quiz gets weak-term questions, and
 how a result folds back into study progress (app/study.py).
 
-Nothing here reads DECA's PI list; questions are authored blind from our own study
-cards (see data/framework-notes.md and scripts/gen_quiz.py).
+Questions are authored from our own study cards (see data/framework-notes.md and
+scripts/gen_quiz.py).
 """
 
 from __future__ import annotations

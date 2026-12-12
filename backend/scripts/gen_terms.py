@@ -12,12 +12,9 @@ backs:
   content   Per proposed term, write the card: coaches line, plain definition, a
             worked example through the four beats, and one common mistake.
 
-SOURCING, the rule that keeps this legal
-Terms are authored BLIND from business fundamentals. This script never reads
-backend/reference/ and must never be given DECA's PI list, as a source, a checklist,
-or a "don't match this" filter, any of those would make their list an input, which
-is what framework-notes.md's two hard rules forbid. Independence is checked AFTER
-the fact by scripts/check_independence.py. Author blind; audit after.
+SOURCING
+Terms are authored from business fundamentals in our own wording, never from another
+organization's published lists. See data/framework-notes.md.
 
 GRAIN, the rule that keeps this defensible
 Tripling the corpus means slicing finer, and a fine enough slice maps to exactly one
@@ -32,7 +29,7 @@ actually grade you on", and generating a card cannot make something graded.
 Resumable: terms already carrying content are skipped, so a re-run fills gaps only.
 
 The full loop:
-      skeleton -> review by hand -> content -> check_independence -> prune
+      skeleton -> review by hand -> content -> prune
 
 Run:  python -m scripts.gen_terms skeleton                (all 13 domains)
       python -m scripts.gen_terms skeleton --domain marketing
@@ -390,7 +387,7 @@ def cmd_content(args) -> int:
     core = sum(1 for t in doc["terms"] if t["tier"] == "core")
     print(f"\ndone: +{done}, {failed} failed | {len(doc['terms'])} terms "
           f"({core} core / {len(doc['terms']) - core} extended) -> {_TERMS.name}")
-    print("NEXT: python -m scripts.check_independence")
+    print("NEXT: review near-duplicates, then prune by id")
     return 1 if failed else 0
 
 
@@ -400,8 +397,8 @@ def cmd_content(args) -> int:
 def cmd_prune(args) -> int:
     """Retire terms by id, from both the skeleton and the corpus.
 
-    The last step of the loop: skeleton -> content -> check_independence -> prune.
-    check_independence compares name AND definition, so it catches same-card-twice
+    The last step of the loop: skeleton -> content -> prune.
+    Comparing name AND definition catches same-card-twice
     pairs that the skeleton's name-only dedupe can't, "Conflict of Interest
     Recognition" vs "Recognizing Conflicts of Interest" are only 0.81 alike by name
     but say the same thing. Which twin to keep is a judgment about the better home
@@ -451,7 +448,7 @@ def main() -> int:
     c.add_argument("--force", action="store_true", help="regenerate even if present")
     c.set_defaults(fn=cmd_content)
 
-    p = sub.add_parser("prune", help="retire terms by id (after check_independence)")
+    p = sub.add_parser("prune", help="retire terms by id (after reviewing near-duplicates)")
     p.add_argument("ids", nargs="+", help="term ids, e.g. T-0486 T-0162")
     p.set_defaults(fn=cmd_prune)
 

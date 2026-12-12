@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_note": "Our own study corpus. Terms are authored from public-domain business fundamentals in our own wording and structure. This file contains no DECA / MBA Research performance-indicator text, codes, groupings, or event mapping. `criterion_id` links a term to our framework.json criterion when one exists (tier=core); study-only terms are tier=extended. See framework-notes.md.",
+  "_note": "Our own study corpus. Terms are authored from public-domain business fundamentals in our own wording and structure. `criterion_id` links a term to our framework.json criterion when one exists (tier=core); study-only terms are tier=extended. See framework-notes.md.",
   "terms": [
     {
       "id": "FW-001",

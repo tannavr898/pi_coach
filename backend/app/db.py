@@ -799,6 +799,11 @@ async def rows_for_users(table: str, user_ids: list[str], select: str, *, column
     return out
 
 
+async def email_log_since(since_iso: str) -> list[dict]:
+    return await _get_all("email_log", {"created_at": f"gte.{since_iso}", "select": "user_id,kind,status,created_at",
+                                        "order": "created_at.asc"}, max_rows=100000)
+
+
 async def claim_email(row: dict) -> str | None:
     """Reserve a send. Returns the log id, or None if it was already claimed."""
     try:

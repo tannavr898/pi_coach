@@ -31,8 +31,7 @@ _OUT = _DATA / "terms.json"
 
 _NOTE = (
     "Our own study corpus. Terms are authored from public-domain business "
-    "fundamentals in our own wording and structure, this file contains no DECA / "
-    "MBA Research performance-indicator text, codes, groupings, or event mapping. "
+    "fundamentals in our own wording and structure. "
     "`criterion_id` links a term to our framework.json criterion when one exists "
     "(tier=core); study-only terms are tier=extended. See framework-notes.md."
 )

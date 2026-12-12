@@ -9,6 +9,7 @@ name: email-tick
 on:
   schedule:
     - cron: "17 * * * *" # hourly, off the top of the hour when GitHub is busiest
+    - cron: "47 * * * *" # backup: GitHub skips or delays scheduled runs, and a tick is safe to repeat
   workflow_dispatch: {}
 
 concurrency:

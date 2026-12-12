@@ -16,8 +16,8 @@ is fine, `===` starts a scenario):
     - second judge question
     HOOK: one punchy line under 20 words.
 
-Each `PIS:` line is a phrase close to the official indicator wording. The builder resolves
-it to the best-matching official PI id in that event's pool at that level and prints the
+Each `PIS:` line is an indicator id (or a phrase close to an indicator's wording). The
+builder resolves it to the best-matching PI id in that event's pool at that level and prints the
 match so the author can verify; a weak match fails the build.
 
 Run from backend/:  python -X utf8 scripts/build_scenario_bank.py [event-id ...]

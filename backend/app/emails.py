@@ -16,6 +16,10 @@ def preferences_url(token: str, off: str = "") -> str:
     return f"{config.SITE_URL}/email-preferences?t={token}" + (f"&off={off}" if off else "")
 
 
+def account_url() -> str:
+    return f"{config.SITE_URL}/account"
+
+
 def one_click_url(token: str, which: str) -> str:
     return f"{config.SITE_URL}/api/email/unsubscribe?t={token}&list={which}"
 
@@ -186,7 +190,7 @@ def _chapter_lines(section: dict | None) -> list[str]:
 
 def _finish(subject: str, blocks: list[list[str]], token: str, which: str, note: str) -> dict:
     """Blocks are groups of lines; a blank line goes between groups."""
-    footer = [note, f"Change how often, or stop these emails: {preferences_url(token)}"]
+    footer = [note, f"Change how often, or stop these emails: {account_url()}"]
     if config.MAILING_ADDRESS:
         footer.append(config.MAILING_ADDRESS)
     parts = ["\n".join(b) for b in blocks if b] + ["--\n" + "\n".join(footer)]
@@ -205,8 +209,8 @@ def render_reminder(email: dict, first_name: str, token: str) -> dict:
     lines = _chapter_lines(section)
     if lines:
         blocks.append((["From your chapter:"] if kind != "chapter" else []) + [f"- {x}" for x in lines])
-    # The introduction's link must work signed out: it is how someone says no.
-    url = preferences_url(token) if kind == "intro" else link(content["path"], kind)
+    # The introduction points at account settings, where reminders are changed.
+    url = account_url() if kind == "intro" else link(content["path"], kind)
     lead = content["lead"]
     blocks.append([f"{lead} {url}" if lead else url])
     if lines and kind != "chapter":

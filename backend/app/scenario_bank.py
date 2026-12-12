@@ -1,4 +1,4 @@
-"""Ready-made official-format role-plays, authored by hand (no model call).
+"""Ready-made sheet-format role-plays, authored by hand (no model call).
 
 Built offline by scripts/build_scenario_bank.py. Serving one is free and instant, so the
 endpoint tries the bank first for an event with no free-text focus, and only falls

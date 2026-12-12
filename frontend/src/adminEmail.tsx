@@ -8,9 +8,11 @@ import {
   adminEmailCancel,
   adminEmailPreview,
   adminEmailQueue,
+  adminEmailResults,
   adminEmailStatus,
   adminEmailTest,
   type EmailAudience,
+  type EmailResults,
   type EmailStatus,
 } from "./progress";
 import { BTN_PRIMARY, BTN_SECONDARY, BTN_SMALL, Card, InlineLoader } from "./ui";
@@ -28,7 +30,7 @@ const AUDIENCES: Record<EmailAudience, string> = {
 };
 const KINDS: Record<string, string> = {
   intro: "introductions", winback: "away notes", study: "study reminders", review: "review reminders",
-  plan_nudge: "plan nudges", recap: "weekly recaps", chapter: "chapter updates",
+  plan_nudge: "plan nudges", recap: "weekly recaps", chapter: "chapter updates", broadcast: "feature announcements",
 };
 const MODES: Record<string, string> = {
   off: "Off. Nothing is sent on a schedule.",
@@ -42,6 +44,7 @@ function errText(e: unknown): string {
 
 export function AdminEmail({ pass }: { pass: string }) {
   const [status, setStatus] = useState<EmailStatus | null>(null);
+  const [results, setResults] = useState<EmailResults | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [subject, setSubject] = useState("");
   const [body, setBody] = useState("");
@@ -56,6 +59,7 @@ export function AdminEmail({ pass }: { pass: string }) {
   const reload = useCallback(() => {
     setError(null);
     adminEmailStatus(pass).then(setStatus).catch((e) => setError(errText(e)));
+    adminEmailResults(pass).then(setResults).catch(() => setResults(null));
   }, [pass]);
   useEffect(() => { reload(); }, [reload]);
   useEffect(() => {
@@ -116,6 +120,43 @@ export function AdminEmail({ pass }: { pass: string }) {
         </div>
         <button type="button" className={`mt-3 ${BTN_SMALL}`} onClick={reload}>Refresh</button>
       </Card>
+
+      {results && (
+        <Card>
+          <h2 className={HEAD}>Results, last {results.days} days</h2>
+          {results.kinds.length === 0 ? (
+            <p className={`mt-2 ${TEXT}`}>Nothing has been sent yet.</p>
+          ) : (
+            <>
+              <div className="mt-2 overflow-x-auto">
+                <table className="w-full text-left text-sm">
+                  <thead className="text-xs text-slate-500 dark:text-slate-400">
+                    <tr>
+                      <th className="py-1.5 pr-3 font-medium">Email</th>
+                      <th className="py-1.5 pr-3 font-medium">Sent</th>
+                      <th className="py-1.5 pr-3 font-medium">Failed</th>
+                      <th className="py-1.5 font-medium">Came back within 3 days</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-200 text-slate-700 dark:divide-slate-800 dark:text-slate-300">
+                    {results.kinds.map((r) => (
+                      <tr key={r.kind}>
+                        <td className="py-1.5 pr-3 capitalize">{KINDS[r.kind] ?? r.kind}</td>
+                        <td className="py-1.5 pr-3">{r.sent}</td>
+                        <td className="py-1.5 pr-3">{r.failed}</td>
+                        <td className="py-1.5">{r.matured ? `${r.returned} of ${r.matured} (${Math.round((100 * r.returned) / r.matured)}%)` : "Too soon to tell"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
+                "Came back" means the person finished a role-play, quiz, Blitz, diagnostic or flashcard within 3 days after the email. Opens can't be measured in plain-text email. Only emails at least 3 days old are counted.
+              </p>
+            </>
+          )}
+        </Card>
+      )}
 
       <Card>
         <h2 className={HEAD}>New feature announcement</h2>

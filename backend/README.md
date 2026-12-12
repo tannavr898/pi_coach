@@ -82,14 +82,13 @@ uv run pytest
   is the single source of truth for what the app generates against and grades on.
   Authored from public-domain business concepts in our own wording, structure, and
   id scheme, see `app/data/framework-notes.md` for the domain map, grain logic,
-  and independence audit.
+  and how the study corpus links to it.
 - `app/data/events.json`, our own catalog of the role-play **events** students
   practice for. Each event carries its cluster, a short blurb, original focus
   suggestions, and a list of our framework `domain_ids`. That event→domain mapping
   is the obvious business-discipline mapping any educator would make (a marketing
-  event exercises the Marketing domain); it is **not** DECA's licensed
-  event-to-performance-indicator blueprint, contains no PI text or codes, and only
-  selects which of our domains feed generation. Event names are used descriptively
+  event exercises the Marketing domain), and only selects which of our domains feed
+  generation. Event names are used descriptively
   so students can pick what they compete in. A `kind` (principles/individual/team)
   drives the presentation clock (team events get a longer prep/present window,
   `events.timing_for`), and a `quantitative` flag turns on deterministic math
@@ -106,20 +105,16 @@ uv run pytest
   the shipped file and reports tier/position/padding drift.
 - `app/data/rubric.json`, the scoring scale: four generic quality levels
   (Novice / Developing / Proficient / Exemplary) and a 0-10 band per criterion.
-- `app/data/pis.json`, the official DECA performance indicators (built by
-  `scripts/build_pis.py` from `reference/pis-core-reference.json`, used with DECA's
-  permission). `pis.py` serves them in criterion shape, so scoring, caching and feedback
-  treat a PI like any other criterion; `framework.get_criteria` resolves both id shapes.
-  `events.json` ids map to PI pools via `pis.json` `event_tags`; events without a list
-  (Finance, Personal Financial Literacy) keep the framework path.
-- `app/data/sample_roleplays.json`, official samples (built by `scripts/build_samples.py`),
-  used only as few-shot style guides in `prompts.build_pi_scenario_prompt` and to
-  calibrate length. Never returned to a student.
-- `app/data/scenario_bank.json`, hand-written official-format role-plays (about 10 per event,
+- `app/data/pis.json`, our performance indicators (2,170 short skill statements in our own
+  wording, tagged by level, area and event pool). `pis.py` serves them in criterion shape, so
+  scoring, caching and feedback treat a PI like any other criterion; `framework.get_criteria`
+  resolves both id shapes. `events.json` ids map to PI pools via `pis.json` `event_tags`.
+- `app/examples.py` draws few-shot examples for live generation from our own scenario bank
+  (used only in `prompts.build_pi_scenario_prompt`, and to calibrate length). Never returned
+  to a student as the new role-play.
+- `app/data/scenario_bank.json`, hand-written sheet-format role-plays (about 10 per event,
   district/state/ICDC), served first by `/api/scenario` with no model call and never repeated
   while unseen ones remain. Author them as plain text in `scripts/scenario_bank_src/<event>.txt`
-  (PIs by official id) and build with `scripts/build_scenario_bank.py <event>`, which checks every
+  (PIs by id) and build with `scripts/build_scenario_bank.py <event>`, which checks every
   PI is in that event's pool, the PI and question counts, and the dash rule.
-- `scripts/build_exam_bank.py` extracts the official sample exams into a local, git-ignored reference file
-  used only to audit our own quiz questions. Exam items are never shipped or served.
 - `framework.json` and the study corpus stay our own and are what the study side uses.

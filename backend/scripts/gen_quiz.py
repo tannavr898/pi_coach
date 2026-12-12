@@ -30,11 +30,10 @@ which letter is correct, and models are bad at that in aggregate; the options ar
 shuffled and re-lettered on the way into the bank, so position tells a student
 nothing no matter what the model did.
 
-SOURCING, the rule that keeps this legal
-Questions are written BLIND from our own study cards and general business
-fundamentals. This script never reads backend/reference/, and must never be given
-any competition organization's published item bank or indicator list, as a source
-or as a checklist. See data/framework-notes.md and scripts/gen_terms.py.
+SOURCING
+Questions are written from our own study cards and general business fundamentals,
+never from another organization's published item bank. See data/framework-notes.md
+and scripts/gen_terms.py.
 
 Resumable: a (domain, topic, level) batch already in the bank is skipped, so a
 re-run fills gaps only, and the bank is checkpointed to disk every few batches so

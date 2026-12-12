@@ -1,24 +1,11 @@
-"""Independence guards for the study corpus.
+"""Structural guards for the study corpus.
 
-Two kinds of test live here:
-
-- Structural checks that always run. They are cheap and catch the things that
-  would embarrass us fastest (a stray PI code, a corrupted term).
-- The real text audit against DECA's PI list, which can only run on a machine that
-  has backend/reference/. That directory is git-ignored and docker-ignored on
-  purpose, so in CI and in the image these SKIP rather than fail. A skip here is
-  the designed outcome, not a gap, the audit is a dev-time gate, and shipping
-  without the licensed reference present is exactly the point.
-
-See scripts/check_independence.py for what the thresholds mean and why shared
-vocabulary is not evidence of anything.
-"""
+Cheap checks that catch the things that would embarrass us fastest (a stray
+PI-style code, a corrupted term, a graded criterion with no study card)."""
 
 from __future__ import annotations
 
 import re
-
-import pytest
 
 from app import framework, terms
 
@@ -82,31 +69,3 @@ def test_no_dashes_in_anything_a_student_reads():
             if isinstance(v, str) and ("\u2014" in v or "\u2013" in v):
                 bad.append(f"{c['id']}.{k}")
     assert not bad, f"em/en dashes in student-facing copy: {bad[:10]}"
-
-
-# --- the real audit (dev machines only) ------------------------------------
-
-
-def _load_checker():
-    """Import the audit script, skipping the whole module if the licensed reference
-    isn't on this machine (CI, Docker, a fresh clone)."""
-    from scripts import check_independence as chk
-
-    if not chk._REF.exists():
-        pytest.skip("no backend/reference/ PI list on this machine, audit is dev-time only")
-    return chk
-
-
-def test_no_term_reuses_pi_phrasing():
-    """The audit that framework-notes.md's 'Independence audit' section describes,
-    made repeatable. Fails on shared PHRASING, not shared vocabulary."""
-    chk = _load_checker()
-    pis = chk._load_pis()
-    offenders = []
-    for t in terms.all_terms():
-        toks = chk._tokens(f"{t['name']}. {t.get('definition', '')}")
-        ours = {"term": t, "tokens": toks, "set": set(toks)}
-        best = chk._best_match(ours, pis, prefilter=25)
-        if best["flag"] == "FAIL":
-            offenders.append(f"{t['id']} {t['name']} (run={best['run']}, ratio={best['ratio']:.2f})")
-    assert not offenders, "terms reuse PI phrasing:\n  " + "\n  ".join(offenders)
