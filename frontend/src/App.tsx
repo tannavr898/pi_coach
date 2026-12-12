@@ -25,7 +25,7 @@ import {
   getEvents,
   getPublicStats,
   getScenarioById,
-  postDelivery,
+  postDelivery, UnreachableError,
   postFeedback,
   postScenario,
   postScore,
@@ -97,7 +97,7 @@ const CAN_RECORD = typeof navigator !== "undefined" && !!navigator.mediaDevices 
 // and the judge's questions: the response clock counts it down, the follow-up
 // inherits the rest.
 
-type Stage = "presession" | "pick" | "loading" | "ready" | "prep" | "walkin" | "respond" | "followup" | "scoring" | "feedback";
+type Stage = "presession" | "pick" | "loading" | "ready" | "prep" | "respond" | "followup" | "scoring" | "feedback";
 
 // Stage ids read fine in code but are opaque in a PostHog breakdown, so the
 // abandonment funnel reports these instead. Two worth calling out: "respond" is
@@ -111,7 +111,6 @@ const STEP_LABEL: Record<Stage, string> = {
   loading: "loading",
   ready: "scenario",
   prep: "prep",
-  walkin: "walkin",
   respond: "present",
   followup: "followup",
   scoring: "scoring",
@@ -323,6 +322,11 @@ export default function App() {
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
   }, []);
+  // A new screen starts at the top. Without this, a button at the foot of a long
+  // page (prep) lands the reader at the foot of the next one, looking at the footer.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [stage, view]);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
   const nudge = useLandingNudge();
@@ -1141,7 +1145,10 @@ export default function App() {
       // Spoken follow-up: transcribe it too (content only, its delivery isn't graded).
       let followupForScoring = followupOverride ?? followupAnswer;
       if (followupOverride === undefined && followupMode === "speak" && followupAudio) {
-        const fd = await postDelivery(followupAudio, sc.timing.target_seconds);
+        const fd = await postDelivery(followupAudio, sc.timing.target_seconds).catch((e) => {
+          if (e instanceof UnreachableError) track("upload_failed", { event: eventId, part: "followup" });
+          throw e;
+        });
         if (scoreRunRef.current !== runId) return;
         followupForScoring = fd.transcript;
         setFollowupAnswer(fd.transcript);
@@ -1280,6 +1287,7 @@ export default function App() {
         // unreachable. Send them back to re-record (not on to the questions) with
         // the reason shown, instead of the old bare "HTTP 502".
         track("transcription_failed", { event: eventId, reason: errMsg(e).slice(0, 120) });
+        if (e instanceof UnreachableError) track("upload_failed", { event: eventId, part: "presentation" });
         setError(errMsg(e));
         setStage("respond");
         return;
@@ -1687,22 +1695,12 @@ export default function App() {
             {stage === "prep" && scenario && (
               <PrepScreen
                 scenario={scenario}
-                onStart={() => {
+                onDone={(how) => {
+                  track(how === "click" ? "present_now_clicked" : "prep_time_up", { event: eventId });
+                  track("presentation_started", { event: eventId });
                   setPresentRemaining(scenario.timing.present_seconds);
                   setClockRunning(false);
                   setAutoCountdown(null);
-                  setStage("walkin");
-                }}
-              />
-            )}
-
-            {stage === "walkin" && scenario && (
-              <WalkinScreen
-                scenario={scenario}
-                onEnter={() => {
-                  // They left the waiting room to face the judge, the last
-                  // step before they actually present.
-                  track("presentation_started", { event: eventId });
                   setStage("respond");
                 }}
               />
@@ -1735,6 +1733,7 @@ export default function App() {
                 onDisableVideo={() => { sampler.cancel(); setVideoOn(false); }}
                 onSignIn={() => openAuth("signup", "Create a free account to add video feedback to your reps. It's free while video is in beta.")}
                 onContinue={() => {
+                  track("continue_to_questions", { event: eventId, mode });
                   setClockRunning(false); // pause the window while moving to the questions
                   setStage("followup");
                 }}
@@ -4309,9 +4308,9 @@ function ReadyScreen(props: { scenario: ScenarioResponse; onStart: () => void })
   );
 }
 
-function PrepScreen(props: { scenario: ScenarioResponse; onStart: () => void }) {
+function PrepScreen(props: { scenario: ScenarioResponse; onDone: (how: "click" | "time_up") => void }) {
   const prep = props.scenario.timing.prep_seconds;
-  const left = useCountdown(prep, true, props.onStart);
+  const left = useCountdown(prep, true, () => props.onDone("time_up"));
   return (
     <div>
       <RepSidebar scenario={props.scenario} step={1} />
@@ -4329,7 +4328,7 @@ function PrepScreen(props: { scenario: ScenarioResponse; onStart: () => void }) 
         <CoverSheet scenario={props.scenario} embedded />
       </div>
       <div className={`mt-6 flex justify-end border-t pt-5 border-slate-200 dark:border-slate-800`}>
-        <button className={BTN_PRIMARY} onClick={props.onStart}>
+        <button className={BTN_PRIMARY} onClick={() => props.onDone("click")}>
           I'm done prepping, present now
         </button>
       </div>
@@ -4357,35 +4356,6 @@ function PresentClock({ remaining, running, total, autoCountdown }: {
     ? autoCountdown !== null ? "amber" : "indigo"
     : remaining === 0 ? "red" : wrapUp ? "amber" : "slate";
   return <TimerBar label={label} left={remaining} total={total} tone={tone} />;
-}
-
-// A quick breather between prep and presenting, so the participant walks in on
-// their own cue instead of being dropped straight into the clock.
-function WalkinScreen(props: { scenario: ScenarioResponse; onEnter: () => void }) {
-  const s = props.scenario;
-  return (
-    <div>
-      <RepSidebar scenario={s} step={2} />
-      <PageHead
-        sub="Prep is done"
-        title="You're up next"
-        blurb={
-          <>
-            Take a breath, gather your notes, and walk in when you're ready. The presentation clock
-            <strong className="font-semibold text-slate-800 dark:text-slate-200"> won't start until you begin speaking or typing</strong>, so there's no rush to press this.
-          </>
-        }
-      >
-        <button className={BTN_PRIMARY} onClick={props.onEnter}>
-          Enter the room
-        </button>
-      </PageHead>
-      <p className="max-w-[70ch] border-t border-slate-200 pt-5 text-sm leading-relaxed text-slate-600 dark:border-slate-800 dark:text-slate-300">
-        Open with a greeting and a firm handshake energy, state who you are and your recommendation up front, then
-        walk the judge through it. You've got {Math.round(s.timing.present_seconds / 60)} minutes for everything.
-      </p>
-    </div>
-  );
 }
 
 function RespondScreen(props: {
@@ -4419,8 +4389,13 @@ function RespondScreen(props: {
   const words = wordCount(props.value);
   const canContinue = props.mode === "type" ? !!props.value.trim() : !!props.audioBlob;
   // Starting to type or record starts the clock.
+  const typed = useRef(false);
   const handleType = (v: string) => {
     if (!props.running && v.trim()) props.onStart();
+    if (!typed.current && v.trim()) {
+      typed.current = true;
+      track("typing_started", { part: "presentation" });
+    }
     props.onChange(v);
   };
   return (
@@ -4445,6 +4420,10 @@ function RespondScreen(props: {
           <h2 className="font-display text-base font-semibold text-slate-900 dark:text-slate-100">Your presentation</h2>
           {CAN_RECORD && <ModeToggle mode={props.mode} onMode={props.onMode} />}
         </div>
+        <p className="mt-2 max-w-[70ch] text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          Open with a greeting, say who you are and your recommendation up front, then walk the judge through it.
+          The clock starts when you begin, or on its own if you wait too long.
+        </p>
 
         {props.mode === "type" ? (
           <>
@@ -4459,10 +4438,12 @@ function RespondScreen(props: {
         ) : (
           <div className="mt-3">
             <VoiceRecorder
+              part="presentation"
               audioBlob={props.audioBlob}
               onRecorded={props.onRecorded}
               onStart={props.onStart}
               onRecordingStart={props.onRecordingStart}
+              onTypeInstead={() => props.onMode("type")}
             />
             <div className="mt-3">
               <VideoOptIn
@@ -4506,10 +4487,12 @@ function ModeToggle({ mode, onMode }: { mode: ResponseMode; onMode: (m: Response
   );
 }
 
-function VoiceRecorder({ audioBlob, onRecorded, onStart, onRecordingStart }: { audioBlob: Blob | null; onRecorded: (b: Blob | null) => void; onStart?: () => void; onRecordingStart?: () => void }) {
+function VoiceRecorder({ part, audioBlob, onRecorded, onStart, onRecordingStart, onTypeInstead }: { part: "presentation" | "followup"; audioBlob: Blob | null; onRecorded: (b: Blob | null) => void; onStart?: () => void; onRecordingStart?: () => void; onTypeInstead: () => void }) {
   const [state, setState] = useState<"idle" | "recording" | "recorded">(audioBlob ? "recorded" : "idle");
   const [elapsed, setElapsed] = useState(0);
   const [err, setErr] = useState<string | null>(null);
+  const [blocked, setBlocked] = useState(false);
+  const startedAt = useRef(0);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
   const streamRef = useRef<MediaStream | null>(null);
@@ -4527,8 +4510,10 @@ function VoiceRecorder({ audioBlob, onRecorded, onStart, onRecordingStart }: { a
 
   async function start() {
     setErr(null);
+    setBlocked(false);
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      track("mic_permission_granted", { part });
       streamRef.current = stream;
       // iOS Safari records audio/mp4 (not webm); Chrome/Firefox prefer webm/opus.
       // Negotiate the first container the browser actually supports instead of
@@ -4543,12 +4528,15 @@ function VoiceRecorder({ audioBlob, onRecorded, onStart, onRecordingStart }: { a
       chunksRef.current = [];
       mr.ondataavailable = (e) => { if (e.data.size > 0) chunksRef.current.push(e.data); };
       mr.onstop = () => {
+        track("recording_stopped", { part, seconds: Math.round((Date.now() - startedAt.current) / 1000) });
         const blob = new Blob(chunksRef.current, { type: mr.mimeType || chosen || "audio/mp4" });
         onRecorded(blob);
         setState("recorded");
         stream.getTracks().forEach((t) => t.stop());
       };
       mr.start();
+      startedAt.current = Date.now();
+      track("recording_started", { part });
       recorderRef.current = mr;
       setElapsed(0);
       setState("recording");
@@ -4561,7 +4549,9 @@ function VoiceRecorder({ audioBlob, onRecorded, onStart, onRecordingStart }: { a
       // Distinguish the common failures so the message is actionable on mobile.
       const name = e instanceof DOMException ? e.name : "";
       if (name === "NotAllowedError" || name === "SecurityError") {
-        setErr("Microphone permission was blocked. Allow mic access for this site in your browser settings, then try again.");
+        track("mic_permission_denied", { part });
+        setBlocked(true);
+        setErr("Your browser is blocking the microphone for this site.");
       } else if (name === "NotFoundError" || name === "OverconstrainedError") {
         setErr("No microphone was found. Check that your device has a working mic and it isn't in use by another app.");
       } else if (typeof MediaRecorder === "undefined") {
@@ -4585,7 +4575,20 @@ function VoiceRecorder({ audioBlob, onRecorded, onStart, onRecordingStart }: { a
 
   return (
     <div className="rounded-lg border border-slate-200 px-4 py-4 dark:border-slate-800">
-      {err && <div className="mb-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs text-red-700">{err}</div>}
+      {err && (
+        <div className="mb-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 text-xs leading-relaxed text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-300">
+          <p>{err}</p>
+          {blocked && (
+            <ul className="mt-1.5 list-disc space-y-0.5 pl-4">
+              <li>Computer or Android: tap the icon at the left of the address bar, set Microphone to Allow, then press Start recording again.</li>
+              <li>iPhone or iPad: tap the menu in the address bar, open Website Settings, set Microphone to Allow, then reload.</li>
+            </ul>
+          )}
+          <button onClick={onTypeInstead} className="mt-2 font-semibold underline underline-offset-2">
+            Type your answer instead
+          </button>
+        </div>
+      )}
       {state === "idle" && (
         <button onClick={start} className="inline-flex items-center gap-2 rounded-lg bg-red-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-red-700">
           <span className="h-2.5 w-2.5 rounded-full bg-white" /> Start recording
@@ -4633,8 +4636,13 @@ function FollowupScreen(props: {
 }) {
   const qs = props.scenario.followup_questions;
   const canSubmit = props.mode === "type" ? !!props.value.trim() : !!props.audioBlob;
+  const typed = useRef(false);
   const handleType = (v: string) => {
     if (!props.running && v.trim()) props.onStart();
+    if (!typed.current && v.trim()) {
+      typed.current = true;
+      track("typing_started", { part: "followup" });
+    }
     props.onChange(v);
   };
   return (
@@ -4675,7 +4683,7 @@ function FollowupScreen(props: {
         ) : (
           <div className="mt-3">
             <div>
-              <VoiceRecorder audioBlob={props.audioBlob} onRecorded={props.onRecorded} onStart={props.onStart} />
+              <VoiceRecorder part="followup" audioBlob={props.audioBlob} onRecorded={props.onRecorded} onStart={props.onStart} onTypeInstead={() => props.onMode("type")} />
             </div>
             <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
               We transcribe your answer for grading. Delivery isn't scored on the follow-up: only your content.

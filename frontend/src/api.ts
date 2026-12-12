@@ -313,6 +313,9 @@ function timeoutMessage(kind: keyof typeof TIMEOUT_MS): string {
   return "That took too long to come back. Check your connection and try again.";
 }
 
+/** The request never got an answer: offline, a network fault, or a timeout. */
+export class UnreachableError extends Error {}
+
 /**
  * `fetch` with a deadline. Aborts on timeout and re-throws as a plain-English
  * Error, so callers never have to distinguish an AbortError from a real failure.
@@ -329,8 +332,8 @@ async function fetchWithTimeout(
   } catch (e) {
     // An abort we started is a timeout; anything else is a genuine network fault
     // (offline, DNS, TLS) and deserves its own wording.
-    if (controller.signal.aborted) throw new Error(timeoutMessage(kind));
-    throw new Error("We couldn't reach the server. Check your connection and try again.");
+    if (controller.signal.aborted) throw new UnreachableError(timeoutMessage(kind));
+    throw new UnreachableError("We couldn't reach the server. Check your connection and try again.");
   } finally {
     clearTimeout(timer);
   }
