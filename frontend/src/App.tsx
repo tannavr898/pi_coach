@@ -380,14 +380,6 @@ export default function App() {
   }, [stage, view]);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
-  const nudge = useLandingNudge();
-  // Any entry into the practice flow retires the landing nudge, enterPractice,
-  // the 2-minute rep, a challenge deep link, the tour handoff. Keyed on `view`
-  // rather than patched into each entry point, so a future one can't miss it.
-  useEffect(() => {
-    if (view === "practice") nudge.consume();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [view]);
   const { user: authUser, ready: authReady, loading: authLoading, signOut, oauthError, dismissOAuthError, recovery, clearRecovery } = useAuth();
   // A password-reset link signs them in; take them straight to where the new
   // password is set, wherever the link happened to land. Leaving that page
@@ -1177,16 +1169,29 @@ export default function App() {
     return () => window.clearTimeout(t);
   }, [stage, eventId, level, practiceMode]);
 
-  async function generate() {
-    if (!eventId) return;
+  // `pick` is the homepage picker's one-click path, which can't wait for the
+  // state it sets to land.
+  async function generate(pick?: { event: string; level: Level; mode: Mode }) {
+    const ev = pick?.event ?? eventId;
+    if (!ev) return;
     if (!guardRoleplay()) return; // signed-out cap: spending starts here (scenario gen)
+    const lv = pick?.level ?? level;
+    const md = pick?.mode ?? practiceMode;
+    if (pick) {
+      setEventId(ev);
+      setLevel(lv);
+      setPracticeMode(md);
+      setRequest("");
+      setOnboarding(false);
+      setView("practice");
+    }
     setError(null);
     scoreRunRef.current++; // cancel any background grade still in flight from a prior run
     lastGradeRef.current = null; // and its retry target, which belongs to that run
     setStage("loading");
     try {
-      const focus = request.trim();
-      const key = prefetchKey(eventId, level, practiceMode);
+      const focus = pick ? "" : request.trim();
+      const key = prefetchKey(ev, lv, md);
       let s: ScenarioResponse;
       if (!focus && prefetchRef.current?.key === key) {
         // Reuse the request fired while they filled the focus box; if that
@@ -1194,13 +1199,13 @@ export default function App() {
         try {
           s = await prefetchRef.current.promise;
         } catch {
-          s = await postScenario({ event: eventId, request: "", level, mode: practiceMode, avoid: recentCombos(eventId), seen: seenScenarios() });
+          s = await postScenario({ event: ev, request: "", level: lv, mode: md, avoid: recentCombos(ev), seen: seenScenarios() });
         }
       } else {
-        s = await postScenario({ event: eventId, request: focus, level, mode: practiceMode, avoid: recentCombos(eventId), seen: seenScenarios() });
+        s = await postScenario({ event: ev, request: focus, level: lv, mode: md, avoid: recentCombos(ev), seen: seenScenarios() });
       }
       prefetchRef.current = null; // consumed
-      if (s.sampling) recordCombo(eventId, s.sampling.signature); // remember this combo to vary the next
+      if (s.sampling) recordCombo(ev, s.sampling.signature); // remember this combo to vary the next
       // Remember the cached-pool id so we're never served this role-play again.
       // Locally for anonymous visitors; confirmed server-side for signed-in ones
       // so it survives a new device. Fire-and-forget, this must not delay the
@@ -1208,7 +1213,7 @@ export default function App() {
       recordSeenScenario(s.scenario_id);
       if (s.scenario_id) void confirmScenarioSeen(s.scenario_id).catch(() => {});
       bumpAnonRoleplays(); // this graded run counts against the signed-out cap
-      track("scenario_generated", { level, mode: practiceMode, event: eventId, focused: !!focus });
+      track("scenario_generated", { level: lv, mode: md, event: ev, focused: !!focus });
       setScenario(s);
       setResponseText("");
       setAudioBlob(null);
@@ -1647,6 +1652,11 @@ export default function App() {
           />
         ) : view === "home" ? (
           <LandingPage
+            events={events}
+            onPickEvent={(id) => {
+              track("event_selected", { event: id, from: "hero" });
+              void generate({ event: id, level: "district", mode: "competition" });
+            }}
             onStart={() => {
               track("practice_cta_clicked", { from: "landing" });
               track("cta_clicked", { cta: "ready_to_practice" });
@@ -1757,12 +1767,12 @@ export default function App() {
                   setEventId(id);
                   // Funnel entry: they committed to an event. Pairs with
                   // scenario_generated to expose "picked but never generated."
-                  if (id) track("event_selected", { event: id });
+                  if (id) track("event_selected", { event: id, from: "practice" });
                 }}
                 onRequest={setRequest}
                 onPracticeMode={setPracticeMode}
                 onLevel={setLevel}
-                onGenerate={generate}
+                onGenerate={() => void generate()}
                 onTips={() => goToView("tips")}
               />
             )}
@@ -1933,24 +1943,6 @@ export default function App() {
       </Shell>
       <SiteFooter />
       {feedbackOpen && <FeedbackModal onClose={() => setFeedbackOpen(false)} />}
-      {/* Landing only: a signed-in visitor gets HomePage here, and this is
-          cold-visitor copy. Suppressed for a capped visitor, whose "Try it"
-          would open the sign-up wall instead of a rep, a broken promise.
-          Outside <main> because it's fixed-position, which is also why
-          LandingPage itself needs no changes. */}
-      {nudge.open && view === "home" && !authUser && !roleplayCapReached && (
-        <RepNudge
-          onShown={nudge.markShown}
-          onStart={() => {
-            track("rep_nudge_clicked");
-            startFirstRep(); // the view effect retires the nudge from here
-          }}
-          onDismiss={() => {
-            track("rep_nudge_dismissed");
-            nudge.dismiss();
-          }}
-        />
-      )}
     </AppFrame>
   );
 }
@@ -3613,110 +3605,10 @@ function ProcessStrip() {
 // what the feedback looks like, then an email capture, and is one click away from
 // the setup form (onStart → view="practice").
 
-// --- landing nudge ---------------------------------------------------------
-// A corner toast offered once per session to a visitor who has been reading the
-// landing page a while without starting anything.
-const NUDGE_KEY = "pic-landing-nudge";
-const NUDGE_DELAY_MS = 30000;
-
-function nudgeSpent(): boolean {
-  try {
-    return sessionStorage.getItem(NUDGE_KEY) === "1";
-  } catch {
-    return false; // private mode, the nudge just isn't sticky across reloads
-  }
-}
-
-function spendNudge(): void {
-  try {
-    sessionStorage.setItem(NUDGE_KEY, "1");
-  } catch {
-    /* private mode, worst case it can offer itself again after a reload */
-  }
-}
-
-// Called from App, never from LandingPage: LandingPage unmounts on every nav
-// away (home → tips → home), which would take its timer with it and re-arm the
-// nudge each time they came back. App never unmounts, so one timeout covers the
-// whole visit. sessionStorage carries the "already offered" flag across a
-// reload, and only a reload, which is the intent: a new tab is a new visit.
-function useLandingNudge() {
-  const [open, setOpen] = useState(false);
-  const shownRef = useRef(false);
-
-  useEffect(() => {
-    if (nudgeSpent()) return;
-    const t = window.setTimeout(() => {
-      if (nudgeSpent()) return; // they started a rep while we were waiting
-      spendNudge(); // burn it the moment it's offered, seen or not
-      setOpen(true);
-    }, NUDGE_DELAY_MS);
-    // StrictMode runs this twice in dev; the cleanup clears the first timeout,
-    // so exactly one timer is ever pending.
-    return () => window.clearTimeout(t);
-  }, []);
-
-  return {
-    open,
-    // Fired from the toast's own mount rather than from the timer, so the event
-    // means "they saw it" and not "it became eligible", the 30s can elapse
-    // while they're off on /tips, where the toast doesn't render. One-shot:
-    // navigating away and back remounts the toast, which is not a second view.
-    markShown: () => {
-      if (shownRef.current) return;
-      shownRef.current = true;
-      track("rep_nudge_shown");
-    },
-    dismiss: () => setOpen(false),
-    // Starting a rep retires the nudge for the session and hides it if it's
-    // already up. Storage is the cancel channel: a pending timer re-reads the
-    // flag when it fires, so this also cancels a nudge that hasn't landed yet.
-    consume: () => {
-      spendNudge();
-      setOpen(false);
-    },
-  };
-}
-
-// Non-blocking by construction: fixed to a corner, no backdrop, no focus trap,
-// and `role="status"` rather than a dialog so it's announced without stealing
-// focus. z-40 sits above the sticky header (z-20) and the video gaze anchor
-// (z-30) but below modals (z-50), so it can never cover the auth dialog.
-function RepNudge({ onStart, onDismiss, onShown }: { onStart: () => void; onDismiss: () => void; onShown: () => void }) {
-  useEffect(() => {
-    onShown();
-    // Mount-only: onShown is idempotent, and re-running on identity changes
-    // would count re-renders as impressions.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-  return (
-    <div
-      role="status"
-      className="fixed right-4 z-40 w-[min(20rem,calc(100vw-2rem))] rounded-2xl border border-slate-200 bg-white p-4 shadow-lg dark:border-slate-800 dark:bg-slate-900"
-      style={{ bottom: "max(1rem, env(safe-area-inset-bottom))" }}
-    >
-      <button
-        onClick={onDismiss}
-        aria-label="Dismiss"
-        className="absolute right-2 top-2 rounded-lg px-2 py-1 text-slate-400 transition hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800 dark:hover:text-slate-300"
-      >
-        ✕
-      </button>
-      <p className="pr-6 text-sm leading-relaxed text-slate-700 dark:text-slate-200">
-        See what it catches, get an honest score on one 2-minute rep.
-      </p>
-      <button onClick={onStart} className={`${BTN_PRIMARY} mt-3 w-full`}>
-        Try it (2 min)
-      </button>
-    </div>
-  );
-}
-
-
-function LandingPage({ onStart, onQuickRep, onTips, supabaseEnabled, onSignIn, onSignup }: { onStart: () => void; onQuickRep: () => void; onTips: () => void; supabaseEnabled?: boolean; onSignIn?: () => void; onSignup?: () => void }) {
+function LandingPage({ events, onPickEvent, onStart, onQuickRep, onTips, supabaseEnabled, onSignIn, onSignup }: { events: EventSummary[]; onPickEvent: (id: string) => void; onStart: () => void; onQuickRep: () => void; onTips: () => void; supabaseEnabled?: boolean; onSignIn?: () => void; onSignup?: () => void }) {
   return (
     <div className="mx-auto max-w-6xl pb-6">
-      <HeroSection onStart={onStart} onQuickRep={onQuickRep} onTips={onTips} />
+      <HeroSection events={events} onPickEvent={onPickEvent} onStart={onStart} onQuickRep={onQuickRep} onTips={onTips} />
       <div className="mt-20 sm:mt-28">
         <FeatureGrid />
       </div>
@@ -3853,7 +3745,7 @@ function useInView(
   }, [ref, threshold, rootMargin, when]);
 }
 
-function HeroSection({ onStart, onQuickRep, onTips }: { onStart: () => void; onQuickRep: () => void; onTips: () => void }) {
+function HeroSection({ events, onPickEvent, onStart, onQuickRep, onTips }: { events: EventSummary[]; onPickEvent: (id: string) => void; onStart: () => void; onQuickRep: () => void; onTips: () => void }) {
   // Honor prefers-reduced-motion like the rest of the app: don't autoplay the
   // looping demo; show the poster and expose native controls so a reduced-motion
   // viewer can still choose to play it.
@@ -3901,17 +3793,15 @@ function HeroSection({ onStart, onQuickRep, onTips }: { onStart: () => void; onQ
         Rehearse the room before you're in it. Pick your event, get an original scenario, prep against a real
         timer, present out loud, and get honest feedback on every skill.
       </p>
-      <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-        <button onClick={onStart} className={`${BTN_PRIMARY} px-5 py-2.5 text-base`}>
-          Start a role-play
-        </button>
-        <button onClick={onQuickRep} className={`${BTN_SECONDARY} px-5 py-2.5 text-base`}>
+      <HeroPicker events={events} onPick={onPickEvent} onStart={onStart} />
+      <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
+        No account needed. Your first {FREE_ROLEPLAYS} role-plays are free. Short on time?{" "}
+        <button onClick={onQuickRep} className="font-semibold text-indigo-600 underline underline-offset-2 dark:text-indigo-400">
           Try a 2-minute rep
         </button>
-      </div>
-      <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
-        No account needed. Your first {FREE_ROLEPLAYS} role-plays are free.
       </p>
+
+      <FeedbackSample />
 
       {/* Native 16:9 mockup, no letterbox, so object-cover fills with no crop.
           Kept under ~1100px CSS so at 2x DPR it downscales from the 1920px source. */}
@@ -3937,6 +3827,90 @@ function HeroSection({ onStart, onQuickRep, onTips }: { onStart: () => void; onQ
 
       <HeroFacts stats={stats?.show ? stats : null} />
     </section>
+  );
+}
+
+// The events students pick most, offered as one click on the homepage.
+const HERO_EVENT_IDS = [
+  "principles-marketing",
+  "principles-entrepreneurship",
+  "business-finance",
+  "financial-services-team",
+  "food-marketing",
+  "accounting-applications",
+];
+
+function HeroPicker({ events, onPick, onStart }: { events: EventSummary[]; onPick: (id: string) => void; onStart: () => void }) {
+  const [other, setOther] = useState("");
+  const top = HERO_EVENT_IDS.flatMap((id) => events.filter((e) => e.id === id));
+  const clusters = [...new Set(events.map((e) => e.cluster))];
+  // The catalog is still loading, or failed: the plain button still works.
+  if (!top.length) {
+    return (
+      <div className="mt-8">
+        <button onClick={onStart} className={`${BTN_PRIMARY} px-5 py-2.5 text-base`}>
+          Start a role-play
+        </button>
+      </div>
+    );
+  }
+  return (
+    <div className="mx-auto mt-8 max-w-3xl">
+      <h2 className="font-display text-lg font-semibold text-slate-900 dark:text-slate-100">What event are you practicing?</h2>
+      <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">One click writes you a district-level role-play.</p>
+      <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {top.map((e) => (
+          <button
+            key={e.id}
+            onClick={() => onPick(e.id)}
+            className="min-h-11 rounded-xl border border-indigo-200 bg-white px-3 py-2.5 text-sm font-medium text-slate-800 shadow-sm transition hover:border-indigo-400 hover:bg-indigo-50 dark:border-indigo-900 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-indigo-700 dark:hover:bg-indigo-950"
+          >
+            {e.name}
+          </button>
+        ))}
+      </div>
+      <div className="mt-2 flex gap-2">
+        <div className="relative min-w-0 flex-1">
+        <select
+          value={other}
+          onChange={(ev) => setOther(ev.target.value)}
+          aria-label="All events"
+          className={SELECT_CLS}
+        >
+          <option value="">All {events.length} events…</option>
+          {clusters.map((cluster) => (
+            <optgroup key={cluster} label={cluster}>
+              {events.filter((e) => e.cluster === cluster).map((e) => (
+                <option key={e.id} value={e.id}>{e.name}</option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+        <span className="pointer-events-none absolute inset-y-0 right-3 flex items-center text-slate-400">▾</span>
+        </div>
+        <button className={BTN_PRIMARY} disabled={!other} onClick={() => onPick(other)}>
+          Start
+        </button>
+      </div>
+    </div>
+  );
+}
+
+// One skill's worth of feedback from the demo run, high enough on the page to be
+// seen without reading down to the full breakdown.
+function FeedbackSample() {
+  const r = DEMO_SCORE.scores[0];
+  return (
+    <figure className="mx-auto mt-10 max-w-2xl rounded-xl border border-slate-200 bg-white p-4 text-left dark:border-slate-800 dark:bg-slate-900">
+      <figcaption className="flex flex-wrap items-baseline justify-between gap-2">
+        <span className="text-sm font-semibold text-slate-900 dark:text-slate-100">Example feedback: {r.name}</span>
+        <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
+          {r.level.charAt(0).toUpperCase() + r.level.slice(1)}, {r.points}/{r.max_points}
+        </span>
+      </figcaption>
+      <blockquote className="mt-2 text-sm italic text-slate-600 dark:text-slate-300">"{r.evidence[0]}"</blockquote>
+      <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-200">{richText(r.feedback)}</p>
+    </figure>
   );
 }
 
