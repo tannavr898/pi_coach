@@ -4490,9 +4490,21 @@ function RespondScreen(props: {
               onChange={(e) => handleType(e.target.value)}
             />
             <div className="mt-2 font-mono text-xs text-slate-500 dark:text-slate-400">{words} words</div>
+            {CAN_RECORD && (
+              <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+                Typed answers get content feedback, but no delivery feedback.
+              </p>
+            )}
           </>
         ) : (
           <div className="mt-3">
+            <p className="mb-2 text-sm text-slate-600 dark:text-slate-300">
+              Can't talk right now?{" "}
+              <button onClick={() => props.onMode("type")} className="font-semibold text-indigo-600 underline underline-offset-2 dark:text-indigo-400">
+                Type your answer
+              </button>{" "}
+              instead. You'll get content feedback, but no delivery feedback.
+            </p>
             <VoiceRecorder
               part="presentation"
               audioBlob={props.audioBlob}
