@@ -1,6 +1,6 @@
 """Performance indicators (PIs): the skills a role-play is graded on.
 
-Loads pis.json (our own wording, one indicator per skill) and exposes pure,
+Loads pis.json and exposes pure,
 deterministic lookups. A PI is shaped like a framework criterion so the existing
 scoring, caching and feedback code handles it unchanged: the indicator text is
 `name`, its instructional area is `domain`, and its performance element is `topic`.

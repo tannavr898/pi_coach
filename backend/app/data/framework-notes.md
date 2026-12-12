@@ -12,7 +12,7 @@ without touching logic.
   meaning and stay stable as the framework is edited.
 
 A second layer, `pis.json`, holds the performance indicators that most events draw
-from (see "Performance indicators" below). It is written in our own wording too.
+from (see "Performance indicators" below).
 
 ## The domains (coverage)
 

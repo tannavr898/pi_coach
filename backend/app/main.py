@@ -189,7 +189,7 @@ app.include_router(email_routes.router)
 # return visit feel instant: serve the old answer, refresh in the background.
 STATIC_CACHE = "public, max-age=600, stale-while-revalidate=86400"
 
-# Standard participant-facing procedures (our own wording, original material).
+# Standard participant-facing procedures (original material).
 PROCEDURES = [
     "You have up to 10 minutes to review the situation and prepare. You may make notes to use during your presentation.",
     "You then have up to 10 minutes to present to the judge.",

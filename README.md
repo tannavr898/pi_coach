@@ -9,8 +9,7 @@ judge score.
 
 The app trains the substance DECA judges reward using our **own evaluation
 framework** (`backend/app/data/framework.json`) and our own performance indicators
-(`backend/app/data/pis.json`), all authored in our own wording from public-domain
-business concepts. See [`backend/app/data/framework-notes.md`](./backend/app/data/framework-notes.md)
+(`backend/app/data/pis.json`), all authored from public-domain business concepts. See [`backend/app/data/framework-notes.md`](./backend/app/data/framework-notes.md)
 for how they are built.
 
 See [`roadmap.txt`](./roadmap.txt) for the full plan and the reasoning behind
@@ -67,7 +66,7 @@ playback).
   `GET /api/rubric` (scoring levels). Backed by the Anthropic API and a
   transcription provider (AssemblyAI) for voice.
 - **Guardrails:** role-plays are built on our own performance indicators
-  (`backend/app/data/pis.json`, written in our own wording) in a familiar sheet format, with
+  (`backend/app/data/pis.json`) in a familiar sheet format, with
   original situations; keys stay server-side; per-IP rate limit on the paid endpoints;
   output labelled practice coaching, never an official competition score, and the
   not-affiliated disclaimer stays.
